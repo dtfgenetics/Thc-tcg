@@ -1,0 +1,318 @@
+{
+  "status": "archived source and proof metadata; not a release",
+  "source": "Recovered Genetic Wars production artifacts, 2026-12-13",
+  "files": [
+    {
+      "path": "Genetic_Wars_Compact_Print/Compact_Print_QA.json",
+      "size": 16304,
+      "sha256": "2e48145d18860b42889587ecdf0539b877a32de34b49b9d10745207a73f79470",
+      "git_blob": "5e2653287202c1ca115e52be3f727467fa1e5339"
+    },
+    {
+      "path": "Genetic_Wars_Compact_Print/build_compact.py",
+      "size": 3991,
+      "sha256": "a95ee2afadf100c1bbf6f0acb45771bf1b8ba3b8d777420de1c9204d3655e0d4",
+      "git_blob": "ad0efaa1843b1b748c6e3146a21e90a7de427fae"
+    },
+    {
+      "path": "Genetic_Wars_Duo_008/QA.json",
+      "size": 2801,
+      "sha256": "4d538db85cb36d03c7521d741afec1d8bd349960429a7f24113819bf3ab3ce24",
+      "git_blob": "df2aa561fc2a8bcb1f79ed8c23af15ce0f62aae0"
+    },
+    {
+      "path": "Genetic_Wars_Duo_008/build_duo.py",
+      "size": 6189,
+      "sha256": "1f58f4dde11dc8711699fbf6d752ba42ef98e4426f5e40f44ecd667542f82ac9",
+      "git_blob": "a0f304fc57a2645b0f52ce22cebecf49e9572ecb"
+    },
+    {
+      "path": "Genetic_Wars_Duo_009/QA.json",
+      "size": 2776,
+      "sha256": "f172a32a24293361702740142308d04ef8e05415ae9e409f728474ef0f572055",
+      "git_blob": "6463727b6d4c9abbf0f4ac01e321409e28f02f6e"
+    },
+    {
+      "path": "Genetic_Wars_Duo_009/build_duo.py",
+      "size": 6181,
+      "sha256": "04dbae57be88a4b682b443e17cb1c0f88fe271768b6104f721a990a660494e4b",
+      "git_blob": "6f67a25c08fe853c2f972995675afed04b156141"
+    },
+    {
+      "path": "Genetic_Wars_Duo_010/QA.json",
+      "size": 2781,
+      "sha256": "85ebbca48fbf0c71d76cd5cd04a6ac0148f13738142b538de697b8abd00bf5f0",
+      "git_blob": "7e37d93f679227582f464807770ae43282f78171"
+    },
+    {
+      "path": "Genetic_Wars_Duo_010/build_duo.py",
+      "size": 6170,
+      "sha256": "4484cf44cc50ab0fb3be8101418706c2818204a22a13f3944133f0231cdaf12e",
+      "git_blob": "1273cf9acd12dc21f117e4ff4077977bf0f084f3"
+    },
+    {
+      "path": "Genetic_Wars_Duo_011/QA.json",
+      "size": 2787,
+      "sha256": "4cd2b38cfe44b6e2ea27046201bd43d51dc8bc9e75708e099d73f29529ce88f7",
+      "git_blob": "1826e24a11d0ce50322c4b439c00ce4714882343"
+    },
+    {
+      "path": "Genetic_Wars_Duo_011/build_duo.py",
+      "size": 6181,
+      "sha256": "847c2ab9a3faeadf5de63b31bcd2d86a6e7977a2408fd075111df273d974c3e7",
+      "git_blob": "c2e91ddbfe96064e6d9e572868df0a82b0714fda"
+    },
+    {
+      "path": "Genetic_Wars_Duo_012/QA.json",
+      "size": 2788,
+      "sha256": "78586e31d2b87cd8b6eec57987f1061223c5ce739fe783110458a6033fd1b59d",
+      "git_blob": "386f44493015ab20764b48d82b716d4df6904615"
+    },
+    {
+      "path": "Genetic_Wars_Duo_012/build_duo.py",
+      "size": 6207,
+      "sha256": "706958896b6847be1613865ab939981a2f5f8bdaeae8a07317dc5705a6152201",
+      "git_blob": "adb6eaaad51c845972973608f1b25275a083df13"
+    },
+    {
+      "path": "Genetic_Wars_Duo_013/QA.json",
+      "size": 2797,
+      "sha256": "97a341d5fa56f60b770d62580100978fcb9195e8657c07462078c691242111dc",
+      "git_blob": "81a71ba703dd0299fd44b29305c3e1a049f776dd"
+    },
+    {
+      "path": "Genetic_Wars_Duo_013/build_duo.py",
+      "size": 6176,
+      "sha256": "9de38e1057e52008dcd0f890d11c4b31cc4a312fe0a2eb52ff6d6ec74b3a87d5",
+      "git_blob": "305146eb0b8a87ea9668d20bf9b5f868dd16e022"
+    },
+    {
+      "path": "Genetic_Wars_Duo_014/QA.json",
+      "size": 2791,
+      "sha256": "62c108bb0ff5320538e26d6812f1b91ffaaf0d85844116d52c5bb81d08fdbb55",
+      "git_blob": "634a99647c4a684f08a752f0cbbea407afbb56bd"
+    },
+    {
+      "path": "Genetic_Wars_Duo_014/build_duo.py",
+      "size": 6182,
+      "sha256": "68084d89107beec18204d0350af7fa5a04656d6d6d8ae2d368e03cf478dd2c6e",
+      "git_blob": "6c9746c5781317326e2764d5864c117eb5d1c235"
+    },
+    {
+      "path": "Genetic_Wars_Duo_015/QA.json",
+      "size": 2801,
+      "sha256": "c00ef8daa64b3e75b3246427a3c7f9775b2486971b62c846d0417d448175c558",
+      "git_blob": "07119dc49a2f4b4fb27289d5183063007344b092"
+    },
+    {
+      "path": "Genetic_Wars_Duo_015/build_duo.py",
+      "size": 6205,
+      "sha256": "0618c1bd5725a6f65c14ea7fc17b46f89d07226fa96a217aacb5ba8560df6bad",
+      "git_blob": "617f89b55393ee3512aefcbbad5249c2a5a557ee"
+    },
+    {
+      "path": "Genetic_Wars_Duo_016/QA.json",
+      "size": 2797,
+      "sha256": "f460070a373ff5a18f8147c7012060a8db5c26954604ce45ce5bdfcf86854bdd",
+      "git_blob": "becd3e1ef3100a42751676f583feed148fb86ca8"
+    },
+    {
+      "path": "Genetic_Wars_Duo_016/build_duo.py",
+      "size": 6201,
+      "sha256": "4bceb5a94234341ba7be9a0d61b135e86e6e6708e3b5597cbf6435a58af76faa",
+      "git_blob": "941cc90a3b51ec8eb9f59da39f3bc3c60a6e7981"
+    },
+    {
+      "path": "Genetic_Wars_Duo_017/QA.json",
+      "size": 2854,
+      "sha256": "7b97c68da7bba9c377898bf81d7f96be413e3af0bff7fc59705884833bcd2c37",
+      "git_blob": "0764fa8ebc44c2965da4823dea87fbc5fa936899"
+    },
+    {
+      "path": "Genetic_Wars_Duo_017/build_duo.py",
+      "size": 6205,
+      "sha256": "6b6073e909546a27c2d28fce9d03b3d0414d6ae24443843e3e66d64e04b7c4be",
+      "git_blob": "08f130fa093cb75a0561a8f9cf3b03141d646966"
+    },
+    {
+      "path": "Genetic_Wars_Duo_018/QA.json",
+      "size": 2898,
+      "sha256": "777b58dc9767e3531392234de53c2c85097dbcf0310d36bba04410b2f42f99cc",
+      "git_blob": "8a77bbd986450f3a998ba350d6d0592f482f7f8b"
+    },
+    {
+      "path": "Genetic_Wars_Duo_018/build_duo.py",
+      "size": 6191,
+      "sha256": "555c9a23f4dc97e3863fe2567eb4b7347172d583be8f47e858dd4b58c5c81390",
+      "git_blob": "0443bfd42f32c9f080d7c8aa30102747b8f70ed1"
+    },
+    {
+      "path": "Genetic_Wars_Duo_019/QA.json",
+      "size": 2883,
+      "sha256": "8df5a40ee0dded50be60d08d38e199c55bab3cc834465af0b8f6ce99374493ba",
+      "git_blob": "7ae2957688a74d9ceaadc0aea85b2ffe4a0edae4"
+    },
+    {
+      "path": "Genetic_Wars_Duo_019/build_duo.py",
+      "size": 6180,
+      "sha256": "94c3f82de8ee563afaaffca0a0cf22856bff5b26c203f29bd49afcf4b7edc95f",
+      "git_blob": "92b98480bbaa4becffc794122e77c1d77e5a3ac3"
+    },
+    {
+      "path": "Genetic_Wars_Duo_020/QA.json",
+      "size": 2845,
+      "sha256": "d89e6f1e811ae7b290a6bea1383b402a5c0ec6064a64c5c44e5a84bf2bbe0716",
+      "git_blob": "742e47dd45174d9eb1fa27fbd70577f600acb5dc"
+    },
+    {
+      "path": "Genetic_Wars_Duo_020/build_duo.py",
+      "size": 6194,
+      "sha256": "b5c157b117f2667aa7b15bc2c92791a8e13be538be6a3943e2796935297c133f",
+      "git_blob": "2b213480279d7173f65fe2fc8257aabae6c5b0b0"
+    },
+    {
+      "path": "Genetic_Wars_Duo_021/QA.json",
+      "size": 2930,
+      "sha256": "1615ae4fb2f67b5a6398e49ec528e99555f1ca3d7f4328259b4f7b32d261214a",
+      "git_blob": "c2b872375b809fa1bb6fab56162e5f6f07b9ef21"
+    },
+    {
+      "path": "Genetic_Wars_Duo_021/build_duo.py",
+      "size": 6180,
+      "sha256": "9c5bd00e6d3f938c4cdc47e3429dbb31ee84cb24e1a76a953f39388ab4039de1",
+      "git_blob": "b36c5a6bb9ee8e9f6c07e632ad6d7f41db741f00"
+    },
+    {
+      "path": "Genetic_Wars_Duo_022/QA.json",
+      "size": 2935,
+      "sha256": "981899223018d93fe190c5249bcdd7973ab0cee53c52cdebd55f23bcecc01c7b",
+      "git_blob": "9de3fb1f738fada0576a1aec3de97bcc4113f6fc"
+    },
+    {
+      "path": "Genetic_Wars_Duo_022/build_duo.py",
+      "size": 6194,
+      "sha256": "8d0cf47a22537d002d9c3a0ab3a88de799d0d12450183eeb44e9777c5d576f72",
+      "git_blob": "5a794936eeed770018f5404d978f6766492a008d"
+    },
+    {
+      "path": "Genetic_Wars_Duo_023/QA.json",
+      "size": 2793,
+      "sha256": "dbdb8f4c37632caeb62392a61fc4612b611132ec9cee507e4ac5b50efea4ddb6",
+      "git_blob": "8ab7dca501dcf705b5cc0aec8db247b3b1607b88"
+    },
+    {
+      "path": "Genetic_Wars_Duo_023/build_duo.py",
+      "size": 6197,
+      "sha256": "5d375a47fa8ffef3027f26fa113fd72ab171ac6e6c2202dd275b1ad0818b7e5a",
+      "git_blob": "37bac9d7af897e1612dced58d6bcaf91a98508de"
+    },
+    {
+      "path": "Genetic_Wars_Duo_024/QA.json",
+      "size": 3245,
+      "sha256": "304aec76d1d286db6ee2be7e16b821493da13d0d982e2fb348fe3367aef0f649",
+      "git_blob": "30d4e810efd883e5cf7caedd391dae864d7122cf"
+    },
+    {
+      "path": "Genetic_Wars_Duo_024/build_duo.py",
+      "size": 6198,
+      "sha256": "0b7184b872fab4c0e53df0a3e1bdb0fff546f514c7f21ec00b4e6ab59d92ebd7",
+      "git_blob": "cf9e0152d6504c13d41189022ce36648f6663e2f"
+    },
+    {
+      "path": "Genetic_Wars_Duo_025/QA.json",
+      "size": 3228,
+      "sha256": "c82347980e7d24323ec0a306f25346725abcfc10c212929fc88399f2d17be5dc",
+      "git_blob": "a3674c227a5f309d6198381db5f115d749c91f0b"
+    },
+    {
+      "path": "Genetic_Wars_Duo_025/build_duo.py",
+      "size": 6183,
+      "sha256": "7fa4cd86bc4c87ae9e26778ebb9ce12252116289f62d1ce0666cd107a859e968",
+      "git_blob": "85764e5695dc6d551e0dcc532a86c540a472945b"
+    },
+    {
+      "path": "Genetic_Wars_Duo_026/QA.json",
+      "size": 3229,
+      "sha256": "95ec04dbe2f8def5f33d91a9c8e734aa218536a5a23c8fd0155b5590a4dc3208",
+      "git_blob": "82ca7e960c12d02b3b00dfea3c8de1bcdc21d965"
+    },
+    {
+      "path": "Genetic_Wars_Duo_026/build_duo.py",
+      "size": 6189,
+      "sha256": "12f2906212c5af3ce025f484419dddf191e96bfe96f95eb95ffd46863e2de021",
+      "git_blob": "9c84dca4e05d8dc2da54b845758097ef81812359"
+    },
+    {
+      "path": "Genetic_Wars_Duo_027/QA.json",
+      "size": 3234,
+      "sha256": "2265b9b877dfe328e2c2eeb5a0d1f6ec1f219517483355ca639e5f4edbbe8a7a",
+      "git_blob": "8102d449f10366b76a66afbc92c533c2feeabe5d"
+    },
+    {
+      "path": "Genetic_Wars_Duo_027/build_duo.py",
+      "size": 6196,
+      "sha256": "dcb5f3c4a6b8e8f2be524bf196d002e9b9265748eaadb557cbf8324ce910e3bd",
+      "git_blob": "3812454965a8ca8284c56c6324489f62275b19b8"
+    },
+    {
+      "path": "Genetic_Wars_Duo_028/QA.json",
+      "size": 3260,
+      "sha256": "c37189c7a0a8cbe7fcff960432c29fff97dfc483758a002f582d287661fc60f5",
+      "git_blob": "508f82b86901adaf9cf1faf04a6d0a34101e5a40"
+    },
+    {
+      "path": "Genetic_Wars_Duo_028/build_duo.py",
+      "size": 6188,
+      "sha256": "6442c02ae096804cae0f8fbc5718dfd6475ba7b0e4cc71a8f4759dc41e838096",
+      "git_blob": "c982e3434dc94f134467a194adb7b0e55838749e"
+    },
+    {
+      "path": "Genetic_Wars_Foundational_Print/QA_manifest.json",
+      "size": 20889,
+      "sha256": "c92f60b84af62aa14f9236c80d4208d564c1431a115ce98cd1f701aa875ca660",
+      "git_blob": "79882f69a8ed352084d0f2d99701af1d889c3a39"
+    },
+    {
+      "path": "Genetic_Wars_Foundational_Print/README.txt",
+      "size": 887,
+      "sha256": "b59f35a2496f8d853cc4fd5047f6a48fc595d76336c25683cf9167d3c5d55f64",
+      "git_blob": "3a747fe4e273c011b0f714e91e203644b50b1277"
+    },
+    {
+      "path": "Genetic_Wars_Foundational_Print/build_cards.py",
+      "size": 13263,
+      "sha256": "31727a8e37bd3ae4860e31a4980757816f51741de33264ee4639d730e94e7b94",
+      "git_blob": "782d6a52c77dad49be6c0a0b34dc5117b3773dbe"
+    },
+    {
+      "path": "Genetic_Wars_Reference_Models/AGENT_README.md",
+      "size": 1838,
+      "sha256": "28333a5e6719cdc2ec7f6ccf5d394248b2114b3714bcb2b6e5fb0834a78796c8",
+      "git_blob": "9dc77386e2f57ca111dc73f1760a9bef40de74a3"
+    },
+    {
+      "path": "Genetic_Wars_Reference_Models/build_reference.py",
+      "size": 6286,
+      "sha256": "d1b880407d5ea772a68d707082089ad05807eb31c51bd2b87c1246093330f814",
+      "git_blob": "944b9b3fd518216229275a5431f3a60293076dc4"
+    },
+    {
+      "path": "Genetic_Wars_Reference_Models/reference_contract.json",
+      "size": 16211,
+      "sha256": "2d5ba116510c1580be895b31cb98c7867cc6c2f46816688915731668dcf6040a",
+      "git_blob": "ba5a45629061b0cad25156598781012b510b18a9"
+    },
+    {
+      "path": "gw_size_proof/build_print_sheet.py",
+      "size": 4402,
+      "sha256": "76a0b5ac8856e65ebbd8033858902b2e190cfb9a144d19b98d606f2654c43c54",
+      "git_blob": "c165e8de242fbb3d5fd321a6cc86a28ee50b6a67"
+    },
+    {
+      "path": "gw_size_proof/manifest.json",
+      "size": 3875,
+      "sha256": "3a3f2cdd77ac38a48e759c0326970154893defb437f4be2bdf47681cb77ff2a0",
+      "git_blob": "aaf4ab39c7085b6921e5d3a1871c6b624da3b0e0"
+    }
+  ]
+}

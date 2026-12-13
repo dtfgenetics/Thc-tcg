@@ -1,0 +1,17 @@
+name: Genetic Wars Print Archive
+on:
+  push:
+    paths: ['packages/print/**', '.github/workflows/tcg-print-archive.yml']
+  pull_request:
+    paths: ['packages/print/**', '.github/workflows/tcg-print-archive.yml']
+permissions:
+  contents: read
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python packages/print/verify_archive.py

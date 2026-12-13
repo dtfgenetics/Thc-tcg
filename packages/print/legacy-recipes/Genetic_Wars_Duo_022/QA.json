@@ -1,0 +1,169 @@
+{
+  "id": "ENV-022",
+  "name": "Crystal Confection",
+  "effect": "Each matching Sweet or Frost type grants +100 ATK and +100 DEF.",
+  "types": [
+    "sweet",
+    "frost"
+  ],
+  "type_bonuses": {
+    "sweet": {
+      "atk": 100,
+      "def": 100
+    },
+    "frost": {
+      "atk": 100,
+      "def": 100
+    }
+  },
+  "trim_px": [
+    1500,
+    2100
+  ],
+  "bleed_px": [
+    1650,
+    2250
+  ],
+  "export_ppi": 600,
+  "native_background_effective_ppi": 330.0,
+  "native_frame_ppi": 424,
+  "emblems": [
+    {
+      "type": "sweet",
+      "rect": [
+        105,
+        440,
+        725,
+        1060
+      ],
+      "source_sha256": "619170f4b063c1d8161c8ac835ab502d34917307657ef3f95cf199fce370bf4a",
+      "composite_verified": true
+    },
+    {
+      "type": "frost",
+      "rect": [
+        775,
+        440,
+        1395,
+        1060
+      ],
+      "source_sha256": "4cc692b6184bcd7b454c389d0c3a202bc808972201d29d1822c16d7b4c560529",
+      "composite_verified": true
+    }
+  ],
+  "text_boxes": [
+    {
+      "text": "THC",
+      "bounds": [
+        597,
+        78,
+        903,
+        186
+      ],
+      "font_px": 140
+    },
+    {
+      "text": "CRYSTAL CONFECTION",
+      "bounds": [
+        160,
+        1132,
+        1340,
+        1213
+      ],
+      "font_px": 101
+    },
+    {
+      "text": "DUO ENVIRONMENT",
+      "bounds": [
+        371,
+        1299,
+        1129,
+        1347
+      ],
+      "font_px": 63
+    },
+    {
+      "text": "All revealed strains:",
+      "bounds": [
+        453,
+        1376,
+        1046,
+        1423
+      ],
+      "font_px": 58
+    },
+    {
+      "text": "Each matching Sweet or Frost type",
+      "bounds": [
+        228,
+        1430,
+        1272,
+        1489
+      ],
+      "font_px": 58
+    },
+    {
+      "text": "grants +100 ATK and +100 DEF.",
+      "bounds": [
+        264,
+        1491,
+        1235,
+        1550
+      ],
+      "font_px": 58
+    },
+    {
+      "text": "PER MATCHING TYPE",
+      "bounds": [
+        463,
+        1551,
+        1037,
+        1591
+      ],
+      "font_px": 49
+    },
+    {
+      "text": "+100 ATK",
+      "bounds": [
+        154,
+        1652,
+        688,
+        1728
+      ],
+      "font_px": 94
+    },
+    {
+      "text": "+100 DEF",
+      "bounds": [
+        813,
+        1652,
+        1345,
+        1728
+      ],
+      "font_px": 94
+    },
+    {
+      "text": "GENETIC WARS TCG",
+      "bounds": [
+        398,
+        1842,
+        1102,
+        1897
+      ],
+      "font_px": 69
+    },
+    {
+      "text": "ENV-022",
+      "bounds": [
+        1101,
+        1956,
+        1382,
+        2003
+      ],
+      "font_px": 59
+    }
+  ],
+  "status": "dimensionally verified visual proof; owner and physical print approval pending",
+  "bleed_method": "edge extension; printer-specific acceptance pending",
+  "background_source": "feathered blend of existing landscape and crop of original emblem interior (background only; full emblems unchanged)"
+}

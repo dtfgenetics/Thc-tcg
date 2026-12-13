@@ -1,0 +1,1007 @@
+{
+  "status": "corrected design proofs; physical proof and visual owner approval pending",
+  "game_source_commit": "58f115a3913d4485c37f951dc73d8adfa9276d3d",
+  "trim_inches": [
+    2.5,
+    3.5
+  ],
+  "trim_px": [
+    1500,
+    2100
+  ],
+  "bleed_master_px": [
+    1650,
+    2250
+  ],
+  "safe_rect_trim_xywh": [
+    75,
+    75,
+    1350,
+    1950
+  ],
+  "ppi_export": 600,
+  "sheet_inches": [
+    8.5,
+    11
+  ],
+  "sheet_px": [
+    5100,
+    6600
+  ],
+  "color": "sRGB embedded in PNGs",
+  "limitations": [
+    "600 PPI export does not add native artwork detail.",
+    "Bleed is continuous edge extension; match commercial printer requirements before ordering.",
+    "Physical printer scaling and visual owner approval remain unverified.",
+    "Frame and typography rebuilt from earlier artwork and deterministic plates."
+  ],
+  "cards": [
+    {
+      "id": "ENV-001",
+      "name": "Tropical Paradise",
+      "effect": "All revealed Tropical strains gain +300 ATK and +100 DEF.",
+      "atk": 300,
+      "def": 100,
+      "type": "tropical",
+      "emblem_sha256": "efa8da0287c3f57af59f56fc4b931e90d40f2a6f5fd62dca090a17a8797d5900",
+      "emblem_rect_xywh": [
+        340,
+        235,
+        820,
+        820
+      ],
+      "emblem_composite_verified": true,
+      "source_background": "Earlier original unlettered landscape sheet quadrant",
+      "source_background_pixels": [
+        768,
+        512
+      ],
+      "background_effective_ppi": 330.0,
+      "frame_effective_ppi": 424,
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "bleed_px": [
+        1650,
+        2250
+      ],
+      "text_boxes": [
+        {
+          "text": "THC",
+          "bounds": [
+            597,
+            78,
+            903,
+            186
+          ],
+          "font_px": 140
+        },
+        {
+          "text": "TROPICAL PARADISE",
+          "bounds": [
+            186,
+            1131,
+            1313,
+            1214
+          ],
+          "font_px": 105
+        },
+        {
+          "text": "ENVIRONMENT",
+          "bounds": [
+            464,
+            1299,
+            1035,
+            1347
+          ],
+          "font_px": 63
+        },
+        {
+          "text": "All revealed Tropical strains",
+          "bounds": [
+            261,
+            1414,
+            1239,
+            1482
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "gain +300 ATK and +100 DEF.",
+          "bounds": [
+            217,
+            1495,
+            1282,
+            1564
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "+300 ATK",
+          "bounds": [
+            154,
+            1652,
+            688,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "+100 DEF",
+          "bounds": [
+            813,
+            1652,
+            1345,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "GENETIC WARS TCG",
+          "bounds": [
+            398,
+            1842,
+            1102,
+            1897
+          ],
+          "font_px": 69
+        },
+        {
+          "text": "ENV-001",
+          "bounds": [
+            1101,
+            1956,
+            1382,
+            2003
+          ],
+          "font_px": 59
+        }
+      ],
+      "trim_sha256": "a67db859eece225e56bfb1d84f90aa3850d08ee460e5e5dfc71b0a13f3cd9ddf",
+      "bleed_sha256": "04b905ce2c77dc443202977400129596cb965f2abe9d10235550bc864111d5ef",
+      "file": "ENV-001_Tropical_Paradise.png",
+      "sheet_xy_px": [
+        300,
+        150
+      ]
+    },
+    {
+      "id": "ENV-002",
+      "name": "Berry Highlands",
+      "effect": "All revealed Berry strains gain +200 ATK and +200 DEF.",
+      "atk": 200,
+      "def": 200,
+      "type": "berry",
+      "emblem_sha256": "fb50a4f5fc15efeac05c28584826fdfe48fc2aa1a8831387e34a089932fbe0c5",
+      "emblem_rect_xywh": [
+        340,
+        235,
+        820,
+        820
+      ],
+      "emblem_composite_verified": true,
+      "source_background": "Earlier original unlettered landscape sheet quadrant",
+      "source_background_pixels": [
+        768,
+        512
+      ],
+      "background_effective_ppi": 330.0,
+      "frame_effective_ppi": 424,
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "bleed_px": [
+        1650,
+        2250
+      ],
+      "text_boxes": [
+        {
+          "text": "THC",
+          "bounds": [
+            597,
+            78,
+            903,
+            186
+          ],
+          "font_px": 140
+        },
+        {
+          "text": "BERRY HIGHLANDS",
+          "bounds": [
+            223,
+            1131,
+            1277,
+            1214
+          ],
+          "font_px": 105
+        },
+        {
+          "text": "ENVIRONMENT",
+          "bounds": [
+            464,
+            1299,
+            1035,
+            1347
+          ],
+          "font_px": 63
+        },
+        {
+          "text": "All revealed Berry strains",
+          "bounds": [
+            306,
+            1413,
+            1193,
+            1482
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "gain +200 ATK and +200 DEF.",
+          "bounds": [
+            217,
+            1495,
+            1282,
+            1564
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "+200 ATK",
+          "bounds": [
+            154,
+            1652,
+            688,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "+200 DEF",
+          "bounds": [
+            813,
+            1652,
+            1345,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "GENETIC WARS TCG",
+          "bounds": [
+            398,
+            1842,
+            1102,
+            1897
+          ],
+          "font_px": 69
+        },
+        {
+          "text": "ENV-002",
+          "bounds": [
+            1101,
+            1956,
+            1382,
+            2003
+          ],
+          "font_px": 59
+        }
+      ],
+      "trim_sha256": "ce26c5c973ce511fbcac87c7c45cc6eab3609969646eac39c51db5cb7e62090a",
+      "bleed_sha256": "6dffe708d3dd14b6d80cbf2ac9420c674d132e36a28c48360d16d780746324ee",
+      "file": "ENV-002_Berry_Highlands.png",
+      "sheet_xy_px": [
+        1800,
+        150
+      ]
+    },
+    {
+      "id": "ENV-003",
+      "name": "Candy Kingdom",
+      "effect": "All revealed Sweet strains gain +100 ATK and +300 DEF.",
+      "atk": 100,
+      "def": 300,
+      "type": "sweet",
+      "emblem_sha256": "619170f4b063c1d8161c8ac835ab502d34917307657ef3f95cf199fce370bf4a",
+      "emblem_rect_xywh": [
+        340,
+        235,
+        820,
+        820
+      ],
+      "emblem_composite_verified": true,
+      "source_background": "Earlier original unlettered landscape sheet quadrant",
+      "source_background_pixels": [
+        768,
+        512
+      ],
+      "background_effective_ppi": 330.0,
+      "frame_effective_ppi": 424,
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "bleed_px": [
+        1650,
+        2250
+      ],
+      "text_boxes": [
+        {
+          "text": "THC",
+          "bounds": [
+            597,
+            78,
+            903,
+            186
+          ],
+          "font_px": 140
+        },
+        {
+          "text": "CANDY KINGDOM",
+          "bounds": [
+            271,
+            1131,
+            1228,
+            1214
+          ],
+          "font_px": 105
+        },
+        {
+          "text": "ENVIRONMENT",
+          "bounds": [
+            464,
+            1299,
+            1035,
+            1347
+          ],
+          "font_px": 63
+        },
+        {
+          "text": "All revealed Sweet strains",
+          "bounds": [
+            297,
+            1420,
+            1203,
+            1475
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "gain +100 ATK and +300 DEF.",
+          "bounds": [
+            217,
+            1495,
+            1282,
+            1564
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "+100 ATK",
+          "bounds": [
+            154,
+            1652,
+            688,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "+300 DEF",
+          "bounds": [
+            813,
+            1652,
+            1345,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "GENETIC WARS TCG",
+          "bounds": [
+            398,
+            1842,
+            1102,
+            1897
+          ],
+          "font_px": 69
+        },
+        {
+          "text": "ENV-003",
+          "bounds": [
+            1101,
+            1956,
+            1382,
+            2003
+          ],
+          "font_px": 59
+        }
+      ],
+      "trim_sha256": "aa7c0c80f0c1c25441ac5917d54fdb30f32be9ef89ceb7e67da349af4a3a55dc",
+      "bleed_sha256": "703b2911e252edc3d2b000ef7fc210ec32b2be7e71761d90a98f31f0b14acef3",
+      "file": "ENV-003_Candy_Kingdom.png",
+      "sheet_xy_px": [
+        3300,
+        150
+      ]
+    },
+    {
+      "id": "ENV-004",
+      "name": "Gas Wasteland",
+      "effect": "All revealed Gas strains gain +400 ATK.",
+      "atk": 400,
+      "def": 0,
+      "type": "gas",
+      "emblem_sha256": "4a7d496dd9ddcf63ae541c2f1a5b25ca03b4642b40a9953a53744538b8e8166a",
+      "emblem_rect_xywh": [
+        340,
+        235,
+        820,
+        820
+      ],
+      "emblem_composite_verified": true,
+      "source_background": "Earlier original unlettered landscape sheet quadrant",
+      "source_background_pixels": [
+        768,
+        512
+      ],
+      "background_effective_ppi": 330.0,
+      "frame_effective_ppi": 424,
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "bleed_px": [
+        1650,
+        2250
+      ],
+      "text_boxes": [
+        {
+          "text": "THC",
+          "bounds": [
+            597,
+            78,
+            903,
+            186
+          ],
+          "font_px": 140
+        },
+        {
+          "text": "GAS WASTELAND",
+          "bounds": [
+            279,
+            1131,
+            1221,
+            1214
+          ],
+          "font_px": 105
+        },
+        {
+          "text": "ENVIRONMENT",
+          "bounds": [
+            464,
+            1299,
+            1035,
+            1347
+          ],
+          "font_px": 63
+        },
+        {
+          "text": "All revealed Gas strains",
+          "bounds": [
+            338,
+            1420,
+            1161,
+            1475
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "gain +400 ATK.",
+          "bounds": [
+            477,
+            1496,
+            1022,
+            1564
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "+400 ATK",
+          "bounds": [
+            154,
+            1652,
+            688,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "+0 DEF",
+          "bounds": [
+            878,
+            1652,
+            1279,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "GENETIC WARS TCG",
+          "bounds": [
+            398,
+            1842,
+            1102,
+            1897
+          ],
+          "font_px": 69
+        },
+        {
+          "text": "ENV-004",
+          "bounds": [
+            1101,
+            1956,
+            1382,
+            2003
+          ],
+          "font_px": 59
+        }
+      ],
+      "trim_sha256": "f86691208eaba5585b2fda225c5fdbf3653610f02025c0433280600b1429273d",
+      "bleed_sha256": "9fcb873e1dae49cfa1f5978558e64b7fb5d2571e487018264c64d6e3d5dcf283",
+      "file": "ENV-004_Gas_Wasteland.png",
+      "sheet_xy_px": [
+        300,
+        2250
+      ]
+    },
+    {
+      "id": "ENV-005",
+      "name": "Frozen Tundra",
+      "effect": "All revealed Frost strains gain +400 DEF.",
+      "atk": 0,
+      "def": 400,
+      "type": "frost",
+      "emblem_sha256": "4cc692b6184bcd7b454c389d0c3a202bc808972201d29d1822c16d7b4c560529",
+      "emblem_rect_xywh": [
+        340,
+        235,
+        820,
+        820
+      ],
+      "emblem_composite_verified": true,
+      "source_background": "Landscape crop of approved original emblem; intact emblem placed separately",
+      "source_background_pixels": [
+        780,
+        520
+      ],
+      "background_effective_ppi": 335.1,
+      "frame_effective_ppi": 424,
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "bleed_px": [
+        1650,
+        2250
+      ],
+      "text_boxes": [
+        {
+          "text": "THC",
+          "bounds": [
+            597,
+            78,
+            903,
+            186
+          ],
+          "font_px": 140
+        },
+        {
+          "text": "FROZEN TUNDRA",
+          "bounds": [
+            282,
+            1131,
+            1217,
+            1214
+          ],
+          "font_px": 105
+        },
+        {
+          "text": "ENVIRONMENT",
+          "bounds": [
+            464,
+            1299,
+            1035,
+            1347
+          ],
+          "font_px": 63
+        },
+        {
+          "text": "All revealed Frost strains",
+          "bounds": [
+            312,
+            1420,
+            1188,
+            1475
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "gain +400 DEF.",
+          "bounds": [
+            478,
+            1496,
+            1022,
+            1564
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "+0 ATK",
+          "bounds": [
+            219,
+            1652,
+            623,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "+400 DEF",
+          "bounds": [
+            813,
+            1652,
+            1345,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "GENETIC WARS TCG",
+          "bounds": [
+            398,
+            1842,
+            1102,
+            1897
+          ],
+          "font_px": 69
+        },
+        {
+          "text": "ENV-005",
+          "bounds": [
+            1101,
+            1956,
+            1382,
+            2003
+          ],
+          "font_px": 59
+        }
+      ],
+      "trim_sha256": "89e43ab8290758ad5f1a4d59c5b2524c1696033b7ebd71329c26fdfff7a9ad14",
+      "bleed_sha256": "85acb830f96e6224958bf2d4914144e2353521b1d1a1962aa61d4da2988414df",
+      "file": "ENV-005_Frozen_Tundra.png",
+      "sheet_xy_px": [
+        1800,
+        2250
+      ]
+    },
+    {
+      "id": "ENV-006",
+      "name": "Ancient Mountains",
+      "effect": "All revealed Earth strains gain +100 ATK and +300 DEF.",
+      "atk": 100,
+      "def": 300,
+      "type": "earth",
+      "emblem_sha256": "8c4a7bd4612c494690a6ab57b6ca19850aedece63b276da055c5a013de7dfa10",
+      "emblem_rect_xywh": [
+        340,
+        235,
+        820,
+        820
+      ],
+      "emblem_composite_verified": true,
+      "source_background": "Landscape crop of approved original emblem; intact emblem placed separately",
+      "source_background_pixels": [
+        780,
+        520
+      ],
+      "background_effective_ppi": 335.1,
+      "frame_effective_ppi": 424,
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "bleed_px": [
+        1650,
+        2250
+      ],
+      "text_boxes": [
+        {
+          "text": "THC",
+          "bounds": [
+            597,
+            78,
+            903,
+            186
+          ],
+          "font_px": 140
+        },
+        {
+          "text": "ANCIENT MOUNTAINS",
+          "bounds": [
+            158,
+            1132,
+            1342,
+            1214
+          ],
+          "font_px": 104
+        },
+        {
+          "text": "ENVIRONMENT",
+          "bounds": [
+            464,
+            1299,
+            1035,
+            1347
+          ],
+          "font_px": 63
+        },
+        {
+          "text": "All revealed Earth strains",
+          "bounds": [
+            306,
+            1420,
+            1193,
+            1475
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "gain +100 ATK and +300 DEF.",
+          "bounds": [
+            217,
+            1495,
+            1282,
+            1564
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "+100 ATK",
+          "bounds": [
+            154,
+            1652,
+            688,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "+300 DEF",
+          "bounds": [
+            813,
+            1652,
+            1345,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "GENETIC WARS TCG",
+          "bounds": [
+            398,
+            1842,
+            1102,
+            1897
+          ],
+          "font_px": 69
+        },
+        {
+          "text": "ENV-006",
+          "bounds": [
+            1101,
+            1956,
+            1382,
+            2003
+          ],
+          "font_px": 59
+        }
+      ],
+      "trim_sha256": "1c4c161e2cf02d6c563ad94c795484c8d5d0635311f92f823022190e6339fe16",
+      "bleed_sha256": "49ad53680bac4dd827a0e316ccf5810e6feb0f502bd138ab26f176a404612fcc",
+      "file": "ENV-006_Ancient_Mountains.png",
+      "sheet_xy_px": [
+        3300,
+        2250
+      ]
+    },
+    {
+      "id": "ENV-007",
+      "name": "Evergreen Sanctuary",
+      "effect": "All revealed Forest strains gain +200 ATK and +200 DEF.",
+      "atk": 200,
+      "def": 200,
+      "type": "forest",
+      "emblem_sha256": "a546e8324219f3560349961ac334412348fac423ab01fb21e3a49b7f4c1e7ea4",
+      "emblem_rect_xywh": [
+        340,
+        235,
+        820,
+        820
+      ],
+      "emblem_composite_verified": true,
+      "source_background": "Landscape crop of approved original emblem; intact emblem placed separately",
+      "source_background_pixels": [
+        780,
+        520
+      ],
+      "background_effective_ppi": 335.1,
+      "frame_effective_ppi": 424,
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "bleed_px": [
+        1650,
+        2250
+      ],
+      "text_boxes": [
+        {
+          "text": "THC",
+          "bounds": [
+            597,
+            78,
+            903,
+            186
+          ],
+          "font_px": 140
+        },
+        {
+          "text": "EVERGREEN SANCTUARY",
+          "bounds": [
+            160,
+            1136,
+            1339,
+            1210
+          ],
+          "font_px": 92
+        },
+        {
+          "text": "ENVIRONMENT",
+          "bounds": [
+            464,
+            1299,
+            1035,
+            1347
+          ],
+          "font_px": 63
+        },
+        {
+          "text": "All revealed Forest strains",
+          "bounds": [
+            293,
+            1420,
+            1206,
+            1475
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "gain +200 ATK and +200 DEF.",
+          "bounds": [
+            217,
+            1495,
+            1282,
+            1564
+          ],
+          "font_px": 68
+        },
+        {
+          "text": "+200 ATK",
+          "bounds": [
+            154,
+            1652,
+            688,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "+200 DEF",
+          "bounds": [
+            813,
+            1652,
+            1345,
+            1728
+          ],
+          "font_px": 94
+        },
+        {
+          "text": "GENETIC WARS TCG",
+          "bounds": [
+            398,
+            1842,
+            1102,
+            1897
+          ],
+          "font_px": 69
+        },
+        {
+          "text": "ENV-007",
+          "bounds": [
+            1101,
+            1956,
+            1382,
+            2003
+          ],
+          "font_px": 59
+        }
+      ],
+      "trim_sha256": "9938f900bd0242209d6f32ff83f8075ca9ac349006766c87abdf3d50652cab4c",
+      "bleed_sha256": "03d4b1fb23a0327d885c2ed296d16768213e114c9fbdd3ca5334e06376d44005",
+      "file": "ENV-007_Evergreen_Sanctuary.png",
+      "sheet_xy_px": [
+        300,
+        4350
+      ]
+    }
+  ],
+  "pdf_verification": {
+    "page_points": [
+      612,
+      792
+    ],
+    "page_count": 1,
+    "verified_image_rectangles_points": [
+      [
+        36.0,
+        18.0,
+        216.0,
+        270.0
+      ],
+      [
+        216.0,
+        18.0,
+        396.0,
+        270.0
+      ],
+      [
+        396.0,
+        18.0,
+        576.0,
+        270.0
+      ],
+      [
+        36.0,
+        270.0,
+        216.0,
+        522.0
+      ],
+      [
+        216.0,
+        270.0,
+        396.0,
+        522.0
+      ],
+      [
+        396.0,
+        270.0,
+        576.0,
+        522.0
+      ],
+      [
+        36.0,
+        522.0,
+        216.0,
+        774.0
+      ]
+    ],
+    "all_cards_exact_180x252_points": true,
+    "embedded_image_pixels": [
+      1500,
+      2100
+    ],
+    "pdf_color": "DeviceRGB; individual PNG masters contain sRGB ICC"
+  }
+}

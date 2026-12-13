@@ -8,6 +8,7 @@ Independent digital and printable trading card game. This repository is the sole
 - [Project charter](docs/genetic-wars/project-charter.md): historical product and content decisions.
 - [Contribution rules](CONTRIBUTING.md) and [agent instructions](AGENTS.md).
 - [Artwork and print audit](catalog/card-release-audit-20261213.json): candidates are not released.
+- [Print production tools](packages/print/README.md): archived 600 PPI production recipes and proof metadata.
 - [Exact baseline recovery](docs/GENESIS_BASELINE.md): local bundle provenance and import instructions.
 
 ## Run the code that actually exists
