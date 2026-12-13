@@ -20,5 +20,5 @@ const counts=validateArtwork(manifest,cards,roster,readAsset);
 const approval=parse('catalog/approved-playtest-cards.json');
 const result=integratedPreview({html:read('vendor/genesis-1.6/index.html').toString('utf8'),engine:read('vendor/genesis-1.6/engine.js').toString('utf8'),cards,roster,manifest,approval});
 const html=result.html;
-try{mkdirSync(temp,{recursive:true});for(const e of [...manifest.artwork,...manifest.emblems]){const file=resolve(temp,e.path);mkdirSync(dirname(file),{recursive:true});writeFileSync(file,readAsset(e.path));}writeFileSync(resolve(temp,'index.html'),html);renameSync(temp,out);}catch(e){rmSync(temp,{recursive:true,force:true});throw e;}
+try{mkdirSync(temp,{recursive:true});for(const e of [...manifest.artwork,...(manifest.supportArtwork??[]),...manifest.emblems]){const file=resolve(temp,e.path);mkdirSync(dirname(file),{recursive:true});writeFileSync(file,readAsset(e.path));}writeFileSync(resolve(temp,'index.html'),html);renameSync(temp,out);}catch(e){rmSync(temp,{recursive:true,force:true});throw e;}
 console.log(JSON.stringify({counts:{...counts,playableArtwork:counts.playableArtwork+result.added,previewArtwork:counts.previewArtwork-result.added},registeredEffects:result.registeredEffects,output:out,mode:'local prototype; no release approval'},null,2));
