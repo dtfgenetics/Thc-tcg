@@ -4,6 +4,7 @@ on:
     paths:
       - 'packages/catalog/**'
       - 'catalog/artwork-editions.json'
+      - 'catalog/approved-playtest-cards.json'
       - 'scripts/build-artwork-preview.mjs'
       - 'vendor/genesis-1.6-runtime/**'
       - '.github/workflows/artwork-integration.yml'
@@ -12,6 +13,7 @@ on:
     paths:
       - 'packages/catalog/**'
       - 'catalog/artwork-editions.json'
+      - 'catalog/approved-playtest-cards.json'
       - 'scripts/build-artwork-preview.mjs'
       - '.github/workflows/artwork-integration.yml'
 permissions:
@@ -24,4 +26,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test packages/catalog/artwork.test.mjs packages/engine/runtime-import.test.mjs
+      - run: node --test packages/catalog/artwork.test.mjs packages/catalog/approved-playtest.test.mjs packages/engine/runtime-import.test.mjs
