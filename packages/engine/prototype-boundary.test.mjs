@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 import {createPrototypeMatch,playerView,applyPrototypeCommand} from './prototype-boundary.mjs';
-const require=createRequire(import.meta.url),g=require('../../vendor/genesis-1.6-runtime/engine.js');
+const require=createRequire(import.meta.url),g=require('../../vendor/genesis-1.6/engine.js');
 const rng=(min)=>min;
 const make=(eligible=[false,false])=>createPrototypeMatch({matchId:'m1',decks:[g.starter,g.starterTwo],rng,eligible});
 const command=(s,action)=>({protocol:1,matchId:s.matchId,commandId:'cmd'+s.version,expectedVersion:s.version,action});

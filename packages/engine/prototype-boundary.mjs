@@ -4,7 +4,7 @@
 import {createRequire} from 'node:module';
 import {parseCommand} from '../protocol/commands.mjs';
 const require=createRequire(import.meta.url);
-const g=require('../../vendor/genesis-1.6-runtime/engine.js');
+const g=require('../../vendor/genesis-1.6/engine.js');
 const fail=(ok,code='ILLEGAL_ACTION')=>{if(!ok)throw new Error(code);};
 const validSeat=seat=>seat===0||seat===1;
 const id=(v,seat,zone,i)=>['v'+v,seat,zone,i].join('_');
@@ -49,6 +49,8 @@ export function playerView(session,seat){
  return {matchId,version:v,seat,turn:s.turn,active:s.active,phase:s.phase,result:s.done,players,
   environment:s.environment?{cardId:s.environment.id,owner:s.environment.owner}:null,
   pending:s.pending?{kind:s.pending.kind,priority:s.pending.priority,passes:s.pending.passes,
+   attacker:s.pending.kind==='attack'&&s.p[s.active].field.includes(s.pending.a)?id(v,s.active,'field',s.p[s.active].field.indexOf(s.pending.a)):null,
+   target:s.pending.kind==='attack'&&s.p[1-s.active].field.includes(s.pending.target)?id(v,1-s.active,'field',s.p[1-s.active].field.indexOf(s.pending.target)):null,
    stack:s.pending.stack.map(x=>({kind:x.kind,owner:x.owner,cardId:x.id}))}:null};
 }
 function abilityTarget(session,seat,cardId,token){

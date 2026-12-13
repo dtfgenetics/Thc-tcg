@@ -28,5 +28,8 @@
     }
   ],
   "localBundleHead": "58f115a3913d4485c37f951dc73d8adfa9276d3d",
-  "localBundleImported": false
+  "localBundleImported": true,
+  "localBundlePath": "vendor/genesis-1.6",
+  "localBundleTree": "571d931be5b3f656e1d1abcd909bfa75a78ddf06",
+  "localBundleTrackedFiles": 46
 }

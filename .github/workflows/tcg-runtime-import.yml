@@ -5,9 +5,27 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: node --test packages/engine/runtime-import.test.mjs
+      - run: node games/genetic-wars/content/verify-emblems.mjs vendor/genesis-1.6
+      - name: Stage scratch copy of frozen source
+        run: cp -R vendor/genesis-1.6 "$RUNNER_TEMP/genesis"
+      - name: Original regressions and build
+        run: cd "$RUNNER_TEMP/genesis" && npm run check
+      - name: Renderer dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-dejavu-core
+          python -m pip install -r "$RUNNER_TEMP/genesis/requirements.txt"
+      - name: Original renderer and catalog integrity tests
+        run: cd "$RUNNER_TEMP/genesis" && python -m unittest test_render.py && python sync_catalog.py
+      - name: Confirm frozen tree unchanged
+        run: git diff --exit-code -- vendor/genesis-1.6

@@ -2,7 +2,7 @@
 Updated 2026-12-13. Source of truth for current repository scope, not a claim of release.
 
 ## What landed
-PR #2 merged at a269f96358ba23a995ca648d05e00edb52627948; both Genetic Wars Core and Genetic Wars Protocol push workflows passed on that exact main commit. PR #1 recorded the print/release intake audit. The complete recovered Genesis 1.6 executable source and binary emblems have NOT been imported at this point. See GENESIS_BASELINE.md for verified source and reproducible recovery. The import script was tested in a clean temporary repository: all 46 files staged with the exact original Git tree hash; a repeat import was rejected. Do not confuse prototype validation with production qualification.
+PR #2 merged at a269f96358ba23a995ca648d05e00edb52627948; both Genetic Wars Core and Genetic Wars Protocol push workflows passed on that exact main commit. PR #1 recorded the print/release intake audit. The complete recovered Genesis 1.6 tree (46 files, including all seven original PNGs) is integrated at vendor/genesis-1.6. The tree matches 571d931be5b3f656e1d1abcd909bfa75a78ddf06 exactly. See GENESIS_BASELINE.md for verified source and reproducible recovery. The import script was tested in a clean temporary repository: all 46 files staged with the exact original Git tree hash; a repeat import was rejected. Do not confuse prototype validation with production qualification.
 
 | Current path | Function | Why it exists |
 |---|---|---|
@@ -22,7 +22,7 @@ PR #2 merged at a269f96358ba23a995ca648d05e00edb52627948; both Genetic Wars Core
 ## Intended boundaries (not yet built unless shown above)
 apps/web: presentation and user input. apps/server: authenticated seat, command ordering, transaction, secure randomness, timeouts and personalized view. packages/engine: deterministic mechanics, no transport or database. packages/protocol: commands/events and projections. packages/catalog: canonical released versioned data. packages/print: original PNGs and proof composition. db/migrations: durable account, inventory, deck and match records. Preserve existing games/genetic-wars modules until extraction has tests; never create a second competing rules engine.
 
-## Legacy engine reading order after import
+## Legacy engine reading order
 vendor/genesis-1.6/README.md and RULES.md describe the historical alpha. rules.json configures constraints. cards.json is executable card projection; master.json contains roster/visual metadata; effects.json records effect definitions. engine.js holds turn, state mutation, equipment, pressure, combat, environment and victory. test.js and genesis-match.test.js cover engine behavior; canonical-environment.test.js covers type arithmetic; validate-contract.js checks asset integrity; sync-genesis-expansion.js and expand-environments.js build or verify projections; build.js embeds data and engine into index.html from ui.html; render_card.py composes proofs; sync_catalog.py builds derived SQLite. SQLite is not the future multiplayer database. Do not edit generated index.html or catalog.sqlite by hand. Historical README's repo-not-confirmed statement is superseded by this repo but preserved verbatim in baseline.
 
 ## Known risks / open decisions
@@ -34,7 +34,7 @@ vendor/genesis-1.6/README.md and RULES.md describe the historical alpha. rules.j
 - No hosting provider, public domain, payment, peer trading or production DB provisioned. No production credentials in source.
 
 ## First work tickets / acceptance
-1. M0 import exact bundle and all 46 tracked files including seven PNGs; verify source commit/tree, manifest, run baseline checks; PR separate from refactors.
+1. M0 exact source migration: verify the frozen subtree hash and full regression workflow. No duplicate runtime directory; preserve this baseline verbatim.
 2. M1 engine adapter: stable per-match IDs, explicit RNG, authorization boundary, clone/rollback preserving references, parity tests; command parser is not sufficient.
 3. M1 player views: test hidden information, spectators denied by default, redacted replays; only server may use raw state.
 4. M2 data: versioned PostgreSQL migrations, account/inventory/deck ownership, transactional idempotency, release-only deck validation.
