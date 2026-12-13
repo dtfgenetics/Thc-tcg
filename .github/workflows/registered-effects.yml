@@ -1,0 +1,25 @@
+name: Registered effects
+on:
+  pull_request:
+    paths:
+      - 'packages/engine/registered-effects*'
+      - 'scripts/build-effects-playtest.mjs'
+      - 'vendor/genesis-1.6-runtime/**'
+      - '.github/workflows/registered-effects.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'packages/engine/registered-effects*'
+      - 'scripts/build-effects-playtest.mjs'
+      - '.github/workflows/registered-effects.yml'
+permissions:
+  contents: read
+jobs:
+  effects:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test packages/engine/registered-effects.test.mjs packages/engine/runtime-import.test.mjs
