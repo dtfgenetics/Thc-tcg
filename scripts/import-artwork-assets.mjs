@@ -14,6 +14,6 @@ const vendor=realpathSync(resolve(root,'vendor/genesis-1.6'));
 const buffers=new Map();
 const counts=validateArtwork(manifest,cards,roster,path=>{const data=safeRead(path.startsWith('assets/environment/')?vendor:source,path);buffers.set(path,data);return data;});
 // Preflight all destination collisions before any write. Identical files are idempotent.
-for(const e of manifest.artwork){const target=resolve(root,e.path);if(existsSync(target)&&!safeRead(root,e.path).equals(buffers.get(e.path)))throw Error('Conflicting existing asset: '+e.path);}
-let imported=0;for(const e of manifest.artwork){const target=resolve(root,e.path);if(existsSync(target))continue;mkdirSync(dirname(target),{recursive:true});writeFileSync(target,buffers.get(e.path),{flag:'wx'});imported++;}
+for(const e of [...manifest.artwork,...(manifest.supportArtwork??[])]){const target=resolve(root,e.path);if(existsSync(target)&&!safeRead(root,e.path).equals(buffers.get(e.path)))throw Error('Conflicting existing asset: '+e.path);}
+let imported=0;for(const e of [...manifest.artwork,...(manifest.supportArtwork??[])]){const target=resolve(root,e.path);if(existsSync(target))continue;mkdirSync(dirname(target),{recursive:true});writeFileSync(target,buffers.get(e.path),{flag:'wx'});imported++;}
 console.log(JSON.stringify({imported,verified:counts,scope:'Review artwork only; inspect git diff before committing'},null,2));
