@@ -1,0 +1,25 @@
+{
+  "source": "dtfgenetics/Thc",
+  "files": [
+    {
+      "path": "docs/genetic-wars/genesis-56-proposal.json",
+      "sourceCommit": "a69076e2378513bd1833acdeb07b2492be55b4c9",
+      "blob": "db598468a60d332bef9a187fd59edfd5f2ee2d8d"
+    },
+    {
+      "path": "docs/genetic-wars/genesis-84-proposal.json",
+      "sourceCommit": "a69076e2378513bd1833acdeb07b2492be55b4c9",
+      "blob": "c467a5915b25dd059802d8da0dec5c6efab28b4a"
+    },
+    {
+      "path": "games/genetic-wars/content/breeder-submission.example.json",
+      "sourceCommit": "0abfef3fd11de2dfc58f1cd8bdd9c620ac825d60",
+      "blob": "eb6bb850d08bab0534444c1c360ab2c4bda15c3e"
+    },
+    {
+      "path": ".github/workflows/genetic-wars-core.yml",
+      "sourceCommit": "0abfef3fd11de2dfc58f1cd8bdd9c620ac825d60",
+      "blob": "c37a74d1ce4493a5ee1f1f53205faf187b98ea33"
+    }
+  ]
+}
