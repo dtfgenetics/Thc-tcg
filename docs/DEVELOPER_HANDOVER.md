@@ -2,7 +2,7 @@
 Updated 2026-12-13. Source of truth for current repository scope, not a claim of release.
 
 ## What landed
-PR #2 merged at a269f96358ba23a995ca648d05e00edb52627948; both Genetic Wars Core and Genetic Wars Protocol push workflows passed on that exact main commit. PR #1 recorded the print/release intake audit. The complete recovered Genesis 1.6 executable source and binary emblems have NOT been imported at this point. See GENESIS_BASELINE.md for verified source and reproducible recovery. Do not confuse prototype validation with production qualification.
+PR #2 merged at a269f96358ba23a995ca648d05e00edb52627948; both Genetic Wars Core and Genetic Wars Protocol push workflows passed on that exact main commit. PR #1 recorded the print/release intake audit. The complete recovered Genesis 1.6 executable source and binary emblems have NOT been imported at this point. See GENESIS_BASELINE.md for verified source and reproducible recovery. The import script was tested in a clean temporary repository: all 46 files staged with the exact original Git tree hash; a repeat import was rejected. Do not confuse prototype validation with production qualification.
 
 | Current path | Function | Why it exists |
 |---|---|---|
@@ -34,7 +34,7 @@ vendor/genesis-1.6/README.md and RULES.md describe the historical alpha. rules.j
 - No hosting provider, public domain, payment, peer trading or production DB provisioned. No production credentials in source.
 
 ## First work tickets / acceptance
-1. M0 import exact bundle and all 41 tracked files including seven PNGs; verify source commit/tree, manifest, run baseline checks; PR separate from refactors.
+1. M0 import exact bundle and all 46 tracked files including seven PNGs; verify source commit/tree, manifest, run baseline checks; PR separate from refactors.
 2. M1 engine adapter: stable per-match IDs, explicit RNG, authorization boundary, clone/rollback preserving references, parity tests; command parser is not sufficient.
 3. M1 player views: test hidden information, spectators denied by default, redacted replays; only server may use raw state.
 4. M2 data: versioned PostgreSQL migrations, account/inventory/deck ownership, transactional idempotency, release-only deck validation.
