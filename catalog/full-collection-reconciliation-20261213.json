@@ -1,0 +1,5413 @@
+{
+  "version": 1,
+  "scope": "Correction worklist, not release or a claim of complete image recovery",
+  "sourceVersions": {
+    "master": "1.6-alpha",
+    "roster": "genesis-140-proposal.10",
+    "audit": "2026-12-13"
+  },
+  "policy": "Preserve originals. One immutable collector ID per registered identity; artwork variants separate. Render exact verified PNGs from runtime types. Secondary Chimera types require approval; no changes to base game rules. Do not substitute candidate catalog ancestry for documented parents. Unverified credits remain held.",
+  "counts": {
+    "registered": 140,
+    "historicalAuditRows": 57,
+    "currentAppearanceRows": 68,
+    "uniqueCurrentSourceImages": 12
+  },
+  "cards": [
+    {
+      "collectorId": "001",
+      "gameplayId": "S01",
+      "name": "6 Thousand Dollar Snake",
+      "generation": "F1 Reg",
+      "types": [
+        "tropical"
+      ],
+      "atk": 2400,
+      "def": 1800,
+      "ability": "Venom Strike",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 400 for this battle.",
+      "lineage": "Blue Mango F3 × Cali Orange",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Parent roles not established.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "002",
+      "gameplayId": "S02",
+      "name": "Blue Cali Glue",
+      "generation": "F1 Reg",
+      "types": [
+        "gas"
+      ],
+      "atk": 1600,
+      "def": 2400,
+      "ability": "Resin Trap",
+      "text": "Awaken — One enemy cannot attack during its next turn.",
+      "lineage": "Cali Glue × Blueberry Butcher",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Also Blue Glue; not a separate card.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "003",
+      "gameplayId": "S03",
+      "name": "Blue Bubblegum",
+      "generation": "F1 Reg",
+      "types": [
+        "sweet"
+      ],
+      "atk": 1700,
+      "def": 2100,
+      "ability": "Bubble Shield",
+      "text": "Bubble Shield — Once per field stay, prevent combat destruction and resulting LP damage.",
+      "lineage": "Bubblelicious × Blueberry Butcher",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Also Blueberry Bubblegum.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "004",
+      "gameplayId": "S04",
+      "name": "Blue Mango",
+      "generation": "F3 Reg",
+      "types": [
+        "tropical"
+      ],
+      "atk": 2000,
+      "def": 2200,
+      "ability": "Regeneration",
+      "text": "End — Restore 400 LP.",
+      "lineage": "Blue Mango F2 × Blue Mango F2",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Individual parent IDs unavailable.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "005",
+      "gameplayId": "S05",
+      "name": "Berry Blue",
+      "generation": "F2",
+      "types": [
+        "berry"
+      ],
+      "atk": 1700,
+      "def": 2300,
+      "ability": "Deep Freeze",
+      "text": "Awaken — One enemy loses 600 ATK through its next turn.",
+      "lineage": "Blueberry Butcher × Blueberry Butcher",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Both parents from Irie line.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "006",
+      "gameplayId": "S06",
+      "name": "Blue Frequency",
+      "generation": "F1 Reg",
+      "types": [
+        "berry"
+      ],
+      "atk": 2400,
+      "def": 1800,
+      "ability": "Frequency Pulse",
+      "text": "Strike — Gain 400 ATK if another Frequency strain is allied.",
+      "lineage": "Frequency Shift × Blueberry Butcher",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Frequency Shift is Irie stock.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "007",
+      "gameplayId": "S07",
+      "name": "Zestberry",
+      "generation": "F1",
+      "types": [
+        "tropical"
+      ],
+      "atk": 2400,
+      "def": 1600,
+      "ability": "Citrus Surge",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": "Blue Mango F2 × Cali Orange",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Parent roles unknown.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "008",
+      "gameplayId": "S08",
+      "name": "Green Poison",
+      "generation": "F2 Fem",
+      "types": [
+        "gas"
+      ],
+      "atk": 2200,
+      "def": 2000,
+      "ability": "Poison Cloud",
+      "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "lineage": null,
+      "breederCredit": "DTF-worked catalog edition; original breeder unverified",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "DTF edition listed; source accession and pedigree unknown. Sweet Seeds has a separate Green Poison release; do not transfer its genealogy.",
+        "print_ready": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "009",
+      "gameplayId": "S09",
+      "name": "Mighty Mango",
+      "generation": "F1 BX1",
+      "types": [
+        "tropical"
+      ],
+      "atk": 2400,
+      "def": 1600,
+      "ability": "Titan Smash",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": "Blue Mango F2 × Somango XXL",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Mighty Mango BX1; do not merge with conflicting older BX1 proposal.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "010",
+      "gameplayId": "S10",
+      "name": "Mango Bubbles",
+      "generation": "F1",
+      "types": [
+        "sweet"
+      ],
+      "atk": 1900,
+      "def": 2300,
+      "ability": "Bubble Burst",
+      "text": "Fall — When destroyed by combat, deal 400 LP damage to your opponent.",
+      "lineage": "Blue Bubblegum F1 × Blue Mango F2",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Mother Blue Bubblegum F1; father Blue Mango F2.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "011",
+      "gameplayId": "S11",
+      "name": "Berry Lemonade",
+      "generation": "F1",
+      "types": [
+        "berry"
+      ],
+      "atk": 2300,
+      "def": 1900,
+      "ability": "Acid Burst",
+      "text": "Awaken — One enemy loses 400 DEF until turn end.",
+      "lineage": "Lemon OG Haze × Blueberry Butcher",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Nirvana parent and Irie parent.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "012",
+      "gameplayId": "S12",
+      "name": "Blue Widow",
+      "generation": "F1 Fem",
+      "types": [
+        "gas"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Widow’s Web",
+      "text": "Guard — Reduce the attacker’s ATK by 600 once per field stay.",
+      "lineage": null,
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "DTF Genetics breeder credit confirmed by owner for this edition. Exact parental lineage remains unverified.",
+        "print_ready": false,
+        "breeder_confirmation": {
+          "status": "owner_confirmed",
+          "source": "Owner confirmation in Genetic Wars card production discussion",
+          "date": "2026-12-13",
+          "scope": "Blue Widow F1 Fem edition; no claim of original Blue Widow cultivar origin"
+        }
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "013",
+      "gameplayId": "S21",
+      "name": "Blue Dream Auto",
+      "generation": "F2 Auto",
+      "types": [
+        "berry"
+      ],
+      "atk": 1800,
+      "def": 2000,
+      "ability": "Dreamwalk",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": "DTF-worked F2 edition; original breeder unverified",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "DTF F2 auto edition documented by prior context; do not copy generic Blue Dream pedigree.",
+        "print_ready": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "014",
+      "gameplayId": "S13",
+      "name": "Northern Lights Auto",
+      "generation": "Auto Fem",
+      "types": [
+        "frost"
+      ],
+      "atk": 1800,
+      "def": 2400,
+      "ability": "Aurora Shield",
+      "text": "Guard — Reduce incoming combat LP damage by 400.",
+      "lineage": null,
+      "breederCredit": "Breeder unverified",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "Auto edition listed; original stock and pedigree unresolved.",
+        "print_ready": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "015",
+      "gameplayId": "S16",
+      "name": "Rainbow Bubblegum",
+      "generation": "F1",
+      "types": [
+        "sweet"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Prismatic Barrier",
+      "text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "lineage": "Blue Bubblegum F1 × Rainbow Belts F1",
+      "breederCredit": "AMFIBEON × DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Collaboration; parental roles unknown.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "016",
+      "gameplayId": "S22",
+      "name": "Blue Mango",
+      "generation": "F1 Reg",
+      "types": [
+        "tropical"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Ancestral Roar",
+      "text": "Strike — Gain 400 ATK if another Mango strain is allied.",
+      "lineage": "Somango XXL × Blueberry Butcher",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Mother Somango XXL; father Blueberry Butcher.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "017",
+      "gameplayId": "S23",
+      "name": "Blue Mango",
+      "generation": "F2 Reg",
+      "types": [
+        "tropical"
+      ],
+      "atk": 1900,
+      "def": 2300,
+      "ability": "Royal Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": "Blue Mango F1 × Blue Mango F1",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Regular edition in owner pedigree chart.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "018",
+      "gameplayId": "S24",
+      "name": "Blue Mango",
+      "generation": "F4 Reg",
+      "types": [
+        "tropical"
+      ],
+      "atk": 2300,
+      "def": 2100,
+      "ability": "Ancient Renewal",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": "Blue Mango F3 × Blue Mango F3",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Regular edition in owner pedigree chart.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "019",
+      "gameplayId": "S25",
+      "name": "Blue Bubblegum",
+      "generation": "F2",
+      "types": [
+        "sweet"
+      ],
+      "atk": 2000,
+      "def": 2000,
+      "ability": "Illusion Guard",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": "Blue Bubblegum F1 × Blue Bubblegum F1",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Individual parent IDs unavailable.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "020",
+      "gameplayId": "S26",
+      "name": "Blue Mango F3 × Agent Orange",
+      "generation": "F1 Reg",
+      "types": [
+        "tropical"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Solar Strike",
+      "text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "lineage": "Blue Mango F3 × Agent Orange",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Agent Orange growshop clone; original breeder unknown.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "021",
+      "gameplayId": "S27",
+      "name": "Skunk #1",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Pungent Strike",
+      "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Sensi Seeds",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://sensiseeds.com/en/about-sensi-seeds/"
+        ],
+        "note": "Breeder catalog/history association; original creator not automatically established.",
+        "print_ready": false,
+        "catalog_association": "Sensi Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "022",
+      "gameplayId": "S28",
+      "name": "White Widow",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 2000,
+      "def": 2100,
+      "ability": "Ice Web",
+      "text": "Guard — Reduce the attacker’s ATK by 600 once per field stay.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Kerala × Manga Rosa",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/us/products/white-widow-regular"
+        ],
+        "note": "Candidate edition: Regular; breeder states Kerala × Manga Rosa. Do not attribute historic original White Widow to Nirvana.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Nirvana Seeds",
+        "reported_pedigree": "Kerala × Manga Rosa",
+        "pedigree_scope": "Named candidate release, not generic cultivar.",
+        "candidate_edition": "Regular"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "023",
+      "gameplayId": "S29",
+      "name": "White Rhino",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Glacial Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "White Widow × Canadian indica (specific accession unknown)",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/white-rhino/nirvana-seeds/genealogy"
+        ],
+        "note": "Historical Nirvana release documented; original breeder and exact edition remain open.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Nirvana Seeds",
+        "production_research": {
+          "candidate_breeder_credit": "Nirvana Seeds",
+          "candidate_edition": "F1; regular or feminized edition not selected",
+          "reported_ancestry": "White Widow × Canadian indica (specific accession unknown)",
+          "evidence_grade": "archived_breeder_description",
+          "source_urls": [
+            "https://seedfinder.eu/en/strain-info/white-rhino/nirvana-seeds"
+          ],
+          "reviewed_on": "2026-12-13",
+          "original_breeder_not_established": true,
+          "edition_approved": false,
+          "credit_approved": false
+        }
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "024",
+      "gameplayId": "S30",
+      "name": "Ice",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 2000,
+      "def": 2100,
+      "ability": "Frost Bind",
+      "text": "Awaken — One enemy loses 600 ATK through its next turn.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Afghan, Shiva, Northern Lights and special Skunk ancestry; crossing order unspecified",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/ice/nirvana-seeds/genealogy"
+        ],
+        "note": "Historical Nirvana release documented; no parent formula accepted in this pass.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Nirvana Seeds",
+        "production_research": {
+          "candidate_breeder_credit": "Nirvana Seeds",
+          "candidate_edition": "Regular or feminized edition not selected",
+          "reported_ancestry": "Afghan, Shiva, Northern Lights and special Skunk ancestry; crossing order unspecified",
+          "evidence_grade": "archived_breeder_description",
+          "source_urls": [
+            "https://seedfinder.eu/en/strain-info/ice/nirvana-seeds"
+          ],
+          "reviewed_on": "2026-12-13",
+          "original_breeder_not_established": true,
+          "edition_approved": false,
+          "credit_approved": false
+        }
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "025",
+      "gameplayId": "S31",
+      "name": "Hindu Kush",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Mountain Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Hindu Kush regional population, selected within its own gene pool",
+      "catalogAssociation": "Sensi Seeds",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://sensiseeds.com/en/about-sensi-seeds/"
+        ],
+        "note": "Breeder catalog/history association; original creator not automatically established.",
+        "print_ready": false,
+        "catalog_association": "Sensi Seeds",
+        "production_research": {
+          "candidate_breeder_credit": "Sensi Seeds",
+          "candidate_edition": "Regular",
+          "reported_ancestry": "Hindu Kush regional population, selected within its own gene pool",
+          "evidence_grade": "first_party",
+          "source_urls": [
+            "https://sensiseeds.com/en/blog/sensi-seeds-strain-story-by-green-born-identity-g-b-i-hindu-kush/"
+          ],
+          "reviewed_on": "2026-12-13",
+          "original_breeder_not_established": true,
+          "edition_approved": false,
+          "credit_approved": false
+        }
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "026",
+      "gameplayId": "S32",
+      "name": "Afghan Kush",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "Stone Renewal",
+      "text": "End — Restore 400 LP.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Northern Afghanistan Hindu Kush regional ancestry; exact parents undisclosed",
+      "catalogAssociation": "World of Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://phenoindex.com/en/genetics/afghan-kush/"
+        ],
+        "note": "Candidate World of Seeds release; several breeders use name. Do not assign a binary cross to regional stock.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "World of Seeds",
+        "production_research": {
+          "candidate_breeder_credit": "World of Seeds",
+          "candidate_edition": "Edition not selected",
+          "reported_ancestry": "Northern Afghanistan Hindu Kush regional ancestry; exact parents undisclosed",
+          "evidence_grade": "secondary",
+          "source_urls": [
+            "https://phenoindex.com/en/genetics/afghan-kush/"
+          ],
+          "reviewed_on": "2026-12-13",
+          "original_breeder_not_established": true,
+          "edition_approved": false,
+          "credit_approved": false
+        }
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "027",
+      "gameplayId": "S33",
+      "name": "Hash Plant",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 2000,
+      "def": 2200,
+      "ability": "Amber Bulwark",
+      "text": "Guard — Reduce incoming combat LP damage by 400.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Reported ancestry proportions: 75% original Hash Plant, 25% Northern Lights #1; not a direct binary cross",
+      "catalogAssociation": "Sensi Seeds",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://sensiseeds.com/en/about-sensi-seeds/"
+        ],
+        "note": "Breeder catalog/history association; original creator not automatically established.",
+        "print_ready": false,
+        "catalog_association": "Sensi Seeds",
+        "production_research": {
+          "candidate_breeder_credit": "Sensi Seeds",
+          "candidate_edition": "Regular",
+          "reported_ancestry": "Reported ancestry proportions: 75% original Hash Plant, 25% Northern Lights #1; not a direct binary cross",
+          "evidence_grade": "first_party",
+          "source_urls": [
+            "https://sensiseeds.com/en/regular/hash-plant"
+          ],
+          "reviewed_on": "2026-12-13",
+          "original_breeder_not_established": true,
+          "edition_approved": false,
+          "credit_approved": false
+        }
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "028",
+      "gameplayId": "S34",
+      "name": "Master Kush",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 2200,
+      "def": 1900,
+      "ability": "Stonebreaker",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Hindu Kush × Skunk #1",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/us/products/master-kush-regular"
+        ],
+        "note": "Selected candidate regular release; not a claim of original cultivar creation.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Regular",
+        "reported_pedigree": "Hindu Kush × Skunk #1",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false,
+        "production_research": {
+          "candidate_breeder_credit": "Nirvana Seeds",
+          "candidate_edition": "Regular",
+          "reported_ancestry": "Hindu Kush × Skunk #1",
+          "evidence_grade": "first_party",
+          "source_urls": [
+            "https://nirvanashop.com/us/products/master-kush-regular"
+          ],
+          "reviewed_on": "2026-12-13",
+          "original_breeder_not_established": true,
+          "edition_approved": false,
+          "credit_approved": false
+        }
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "029",
+      "gameplayId": "S35",
+      "name": "Jack Herer",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 2100,
+      "def": 1900,
+      "ability": "Thorn Mark",
+      "text": "Awaken — One enemy loses 400 DEF until turn end.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Haze, Northern Lights #5 and Shiva Skunk; exact crossing order not asserted",
+      "catalogAssociation": "Sensi Seeds",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://sensiseeds.com/en/about-sensi-seeds/"
+        ],
+        "note": "Breeder catalog/history association; original creator not automatically established.",
+        "print_ready": false,
+        "catalog_association": "Sensi Seeds",
+        "production_research": {
+          "candidate_breeder_credit": "Sensi Seeds",
+          "candidate_edition": "Regular",
+          "reported_ancestry": "Haze, Northern Lights #5 and Shiva Skunk; exact crossing order not asserted",
+          "evidence_grade": "first_party",
+          "source_urls": [
+            "https://sensiseeds.com/en/blog/jack-herer-feminized-grow-report/"
+          ],
+          "reviewed_on": "2026-12-13",
+          "original_breeder_not_established": true,
+          "edition_approved": false,
+          "credit_approved": false
+        }
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "030",
+      "gameplayId": "S36",
+      "name": "Pine Tar Kush",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "Root Snare",
+      "text": "Awaken — One enemy cannot attack during its next turn.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Pakistani regional heritage; Tom Hill documented as a line preserver",
+      "catalogAssociation": "Tom Hill",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/pine-tar-kush/tom-hill"
+        ],
+        "note": "Historical Tom Hill line documented; Pakistani-origin details and edition need independent verification.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Tom Hill",
+        "production_research": {
+          "candidate_breeder_credit": "Tom Hill",
+          "candidate_edition": "Historical line; specific edition unknown",
+          "reported_ancestry": "Pakistani regional heritage; Tom Hill documented as a line preserver",
+          "evidence_grade": "secondary",
+          "source_urls": [
+            "https://humboldtcsi.com/product/pine-tar-kush-ibl/"
+          ],
+          "reviewed_on": "2026-12-13",
+          "original_breeder_not_established": true,
+          "edition_approved": false,
+          "credit_approved": false
+        }
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "031",
+      "gameplayId": "S37",
+      "name": "Trainwreck",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Wild Charge",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Reported Thai, Mexican and Afghani ancestry; exact crossing order and original breeder unconfirmed",
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "historical_identity_only",
+        "source_urls": [
+          "https://www.hendrx.farm/cultivar/trainwreck-1976/"
+        ],
+        "note": "Arcata heirloom identity documented by nursery; exact parents and original breeder not settled.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "production_research": {
+          "candidate_breeder_credit": null,
+          "candidate_edition": "Arcata heritage clone candidate",
+          "reported_ancestry": "Reported Thai, Mexican and Afghani ancestry; exact crossing order and original breeder unconfirmed",
+          "evidence_grade": "preserver_history",
+          "source_urls": [
+            "https://www.hendrx.farm/cultivar/trainwreck-1976/"
+          ],
+          "reviewed_on": "2026-12-13",
+          "original_breeder_not_established": true,
+          "edition_approved": false,
+          "credit_approved": false
+        }
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "032",
+      "gameplayId": "S38",
+      "name": "Dutch Treat",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Forest Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Exact parentage unknown",
+      "catalogAssociation": "East Island Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/dutch-treat/east-island-seeds"
+        ],
+        "note": "Candidate catalog release, not proof of origin; other releases exist.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "East Island Seeds",
+        "production_research": {
+          "candidate_breeder_credit": "East Island Seeds",
+          "candidate_edition": "Historical edition; exact seed type not selected",
+          "reported_ancestry": "Exact parentage unknown",
+          "evidence_grade": "archived_breeder_description",
+          "source_urls": [
+            "https://seedfinder.eu/en/strain-info/dutch-treat/east-island-seeds"
+          ],
+          "reviewed_on": "2026-12-13",
+          "original_breeder_not_established": true,
+          "edition_approved": false,
+          "credit_approved": false
+        }
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "033",
+      "gameplayId": "S101",
+      "name": "Blueberry Butcher",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Butcher’s Edge",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": "Irie Genetics",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": "Blueberry Cookies × Jack the Ripper (breeder catalog; exact accession unverified)",
+      "catalogAssociation": "Irie Genetics",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://iriegenetics.com/genetics/regular/blueberry-butcher-2/"
+        ],
+        "note": "DTF parent source also confirmed.",
+        "print_ready": false,
+        "catalog_association": "Irie Genetics",
+        "reported_pedigree": "Blueberry Cookies × Jack the Ripper",
+        "pedigree_scope": "Named breeder release only; verify intended game edition before printing."
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "034",
+      "gameplayId": "S102",
+      "name": "Frequency Shift",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Phase Shield",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": "Irie Genetics",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": "New York City Diesel × Golden Goat (breeder catalog; exact accession unverified)",
+      "catalogAssociation": "Irie Genetics",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://iriegenetics.com/genetics/feminized/frequency-shift/"
+        ],
+        "note": "Current catalog is feminized; do not infer historical DTF accession.",
+        "print_ready": false,
+        "catalog_association": "Irie Genetics",
+        "reported_pedigree": "New York City Diesel × Golden Goat",
+        "pedigree_scope": "Named breeder release only; verify intended game edition before printing."
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "035",
+      "gameplayId": "S103",
+      "name": "Blueberry",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Mystic Harvest",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Dutch Passion",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://dutch-passion.com/en/outdoor-seeds"
+        ],
+        "note": "Catalog association; selected edition and original ancestry still open.",
+        "print_ready": false,
+        "catalog_association": "Dutch Passion"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "036",
+      "gameplayId": "S104",
+      "name": "Grape Ape",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 1900,
+      "def": 2300,
+      "ability": "Violet Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Apothecary Genetics",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/grape-ape/apothecary-genetics"
+        ],
+        "note": "Named release exists; distinguish other catalog editions and Granddaddy Purple.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Apothecary Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "037",
+      "gameplayId": "S105",
+      "name": "Bubblelicious",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Sugar Rush",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": "Nirvana Seeds",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": null,
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://nirvanashop.com/us/products/bubblelicious-regular"
+        ],
+        "note": "Both regular and feminized releases exist; exact DTF parent accession not established.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "038",
+      "gameplayId": "S106",
+      "name": "Rainbow Belts F1",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Spectrum Strike",
+      "text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Archive Seed Bank",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/rainbow-belts/archive-seed-bank"
+        ],
+        "note": "Secondary genealogy/catalog reference; original breeder and edition not yet established.",
+        "print_ready": false,
+        "catalog_association": "Archive Seed Bank"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "039",
+      "gameplayId": "S107",
+      "name": "Wedding Cake",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Celebration",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Seed Junky Genetics",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/wedding-cake/seed-junky-genetics/genealogy"
+        ],
+        "note": "Named breeder record; no exact parent formula accepted here.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Seed Junky Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "040",
+      "gameplayId": "S108",
+      "name": "Gelato",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Sugar Shatter",
+      "text": "Awaken — One enemy loses 400 DEF until turn end.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Thin Mint GSC × Sunset Sherbet",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Named Nirvana release only.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Thin Mint GSC × Sunset Sherbet",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "041",
+      "gameplayId": "S109",
+      "name": "Gorilla Glue #4",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 1900,
+      "def": 2300,
+      "ability": "Amber Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": "Original clone: GG Strains; DTF parent stock: Nirvana Seeds",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "Nirvana source stock confirmed in owner chart, but Nirvana Original Glue release is not proof of original GG4 clone identity.",
+        "print_ready": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "042",
+      "gameplayId": "S110",
+      "name": "Cali Glue",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Resin Cleanse",
+      "text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "lineage": "Cali Orange × Gorilla Glue #4",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Mother Cali Orange; father Nirvana Gorilla Glue #4.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "043",
+      "gameplayId": "S111",
+      "name": "Sour Diesel",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Diesel Charge",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Chemdog × Super Skunk",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Named Nirvana release only; historical Sour Diesel clone ancestry not established.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Chemdog × Super Skunk",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "044",
+      "gameplayId": "S112",
+      "name": "Chemdog",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Chemical Barrier",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "OG Kush × Sour Diesel × Afghan",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Three contributors as published; crossing order unspecified.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "OG Kush × Sour Diesel × Afghan",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "045",
+      "gameplayId": "S113",
+      "name": "White Russian",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Frozen Blade",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "AK-47 × White Widow",
+      "catalogAssociation": "Serious Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.seriousseeds.com/cannabis-seeds/white-russian"
+        ],
+        "note": "Breeder states AK-47 × White Widow.",
+        "print_ready": false,
+        "catalog_association": "Serious Seeds",
+        "reported_pedigree": "AK-47 × White Widow",
+        "pedigree_scope": "Named breeder release only; verify intended game edition before printing."
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "046",
+      "gameplayId": "S114",
+      "name": "Snow White",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Snow Renewal",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/snow-white/nirvana-seeds"
+        ],
+        "note": "Historical Nirvana release documented.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Nirvana Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "047",
+      "gameplayId": "S115",
+      "name": "Snowcap",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Avalanche",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "historical_identity_only",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/snowcap/unknown-or-legendary"
+        ],
+        "note": "Historical identity only; breeder and parents unknown.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "048",
+      "gameplayId": "S116",
+      "name": "White Fire OG",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Frostfire Strike",
+      "text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Specific Nirvana catalog release exists; selection and original origin are separate.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "049",
+      "gameplayId": "S117",
+      "name": "Black Domina",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Obsidian Edge",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Sensi Seeds",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://sensiseeds.com/en/regular"
+        ],
+        "note": "Black Domina listed.",
+        "print_ready": false,
+        "catalog_association": "Sensi Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "050",
+      "gameplayId": "S118",
+      "name": "LA Confidential",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Silent Guard",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "DNA Genetics",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://dnagenetics.com/classic-weed-strains/"
+        ],
+        "note": "Company identifies its releases; Tangie and clone origin details separate.",
+        "print_ready": false,
+        "catalog_association": "DNA Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "051",
+      "gameplayId": "S119",
+      "name": "Bubba Kush",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Earthquake",
+      "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "historical_identity_only",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/bubba-kush/clone-only-strains"
+        ],
+        "note": "Clone identity documented; named seed reproductions differ.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "052",
+      "gameplayId": "S120",
+      "name": "Pakistani Chitral Kush",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Ancient Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "ACE Seeds / Cannabiogen",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/pakistan-chitral-kush/cannabiogen/genealogy"
+        ],
+        "note": "Secondary genealogy/catalog reference; original breeder and edition not yet established.",
+        "print_ready": false,
+        "catalog_association": "ACE Seeds / Cannabiogen"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "053",
+      "gameplayId": "S121",
+      "name": "Original Haze IBL S1",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Ancient Shelter",
+      "text": "Guard — Reduce incoming combat LP damage by 400.",
+      "lineage": null,
+      "breederCredit": "Original breeder / S1 producer unverified",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "Owner listed S1 Fem; actual source accession and parentage still missing.",
+        "print_ready": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "054",
+      "gameplayId": "S122",
+      "name": "Durban Poison",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Wild Venom",
+      "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Dutch Passion",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://dutch-passion.com/en/outdoor-seeds"
+        ],
+        "note": "Catalog association; selected edition and original ancestry still open.",
+        "print_ready": false,
+        "catalog_association": "Dutch Passion"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "055",
+      "gameplayId": "S123",
+      "name": "Super Silver Haze",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 1900,
+      "def": 2300,
+      "ability": "Silver Canopy",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Skunk #1 × Northern Lights × Haze",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Named Nirvana release; original Super Silver Haze breeding credit remains separate.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Skunk #1 × Northern Lights × Haze",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "056",
+      "gameplayId": "S124",
+      "name": "Kali Mist",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Mist Strike",
+      "text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Serious Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.seriousseeds.com/cannabis-seeds/kali-mist"
+        ],
+        "note": "Breeder-specific history; exact parent identities not established.",
+        "print_ready": false,
+        "catalog_association": "Serious Seeds",
+        "candidate_edition": "Named cultivar release",
+        "reported_pedigree": null,
+        "pedigree_scope": "Exact parents not disclosed in reviewed source",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "057",
+      "gameplayId": "S125",
+      "name": "Somango XXL",
+      "generation": null,
+      "types": [
+        "tropical"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "Canopy Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": "Nirvana Seeds",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": "Somango × Critical 47 (breeder catalog)",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Owner source matches breeder-listed Somango XXL.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "reported_pedigree": "Somango × Critical 47",
+        "pedigree_scope": "Named breeder release only; verify intended game edition before printing."
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "058",
+      "gameplayId": "S126",
+      "name": "Cali Orange",
+      "generation": "F2 Fem",
+      "types": [
+        "tropical"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Citrus Barrier",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": "DTF-worked F2 Fem; source Nirvana Seeds",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "DTF F2 Fem edition recorded; original Nirvana source known, individual parents unverified.",
+        "print_ready": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "059",
+      "gameplayId": "S127",
+      "name": "Agent Orange",
+      "generation": "S1 Fem",
+      "types": [
+        "tropical"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Solar Renewal",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": null,
+      "breederCredit": "DTF-worked S1 Fem; growshop clone, original breeder unverified",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "DTF S1 Fem edition recorded; growshop clone source, original breeder unknown.",
+        "print_ready": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "060",
+      "gameplayId": "S128",
+      "name": "Tangie",
+      "generation": null,
+      "types": [
+        "tropical"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Sunscale Shield",
+      "text": "Guard — Reduce incoming combat LP damage by 400.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "DNA Genetics",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://dnagenetics.com/classic-weed-strains/"
+        ],
+        "note": "Company identifies its releases; Tangie and clone origin details separate.",
+        "print_ready": false,
+        "catalog_association": "DNA Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "061",
+      "gameplayId": "S129",
+      "name": "Blackberry Kush",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Blackthorn Edge",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "United Cannabis Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/blackberry-kush/united-cannabis-seeds"
+        ],
+        "note": "One named release exists; candidate only, original breeder unresolved.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "United Cannabis Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "062",
+      "gameplayId": "S130",
+      "name": "Granddaddy Purple",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "Amethyst Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Purple Urkle × Big Bud",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Named Nirvana release only.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Purple Urkle × Big Bud",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "063",
+      "gameplayId": "S131",
+      "name": "Purple Punch",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Counter Punch",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Larry OG × Grand Daddy Purps",
+      "catalogAssociation": "Purple Caper Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/purple-punch/purple-caper-seeds"
+        ],
+        "note": "Catalog reproduction reports Larry OG × Grand Daddy Purps; not evidence of original breeder.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Purple Caper Seeds",
+        "reported_pedigree": "Larry OG × Grand Daddy Purps",
+        "pedigree_scope": "Named candidate release, not generic cultivar."
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "064",
+      "gameplayId": "S132",
+      "name": "Blueberry Muffin",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Hearth Renewal",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Humboldt Seed Company",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/blueberry-muffin/humboldt-seed-company"
+        ],
+        "note": "Secondary genealogy/catalog reference; original breeder and edition not yet established.",
+        "print_ready": false,
+        "catalog_association": "Humboldt Seed Company"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "065",
+      "gameplayId": "S133",
+      "name": "Runtz",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Candy Charge",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Zkittlez × Gelato",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Named Nirvana release only.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Zkittlez × Gelato",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "066",
+      "gameplayId": "S134",
+      "name": "The Original Z",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Prism Shield",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Dying Breed Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/the-original-z/dying-breed-seeds/genealogy"
+        ],
+        "note": "Database links named cultivar to this breeder; original parent formula not accepted as complete.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Dying Breed Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "067",
+      "gameplayId": "S135",
+      "name": "Candyland",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Candy Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Grand Daddy Purp",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/candyland/grand-daddy-purp"
+        ],
+        "note": "Named catalog release; pedigree remains pending.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Grand Daddy Purp"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "068",
+      "gameplayId": "S136",
+      "name": "Ice Cream Cake",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Vanilla Cleanse",
+      "text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Wedding Cake × Gelato",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Named Nirvana release only.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Wedding Cake × Gelato",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "069",
+      "gameplayId": "S137",
+      "name": "OG Kush",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Obsidian Rush",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Chemdawg × Lemon Thai × Hindu Kush",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Nirvana release only, no resolution of disputed historical OG Kush origin.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Chemdawg × Lemon Thai × Hindu Kush",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "070",
+      "gameplayId": "S138",
+      "name": "Motorbreath",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Fume Guard",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Pisces Genetics",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/motorbreath/pisces-genetics/genealogy"
+        ],
+        "note": "Named breeder record; exact edition and pedigree still pending.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Pisces Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "071",
+      "gameplayId": "S139",
+      "name": "GMO",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Alchemical Cleanse",
+      "text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Mamiko Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/gmo-cookies/mamiko-seeds"
+        ],
+        "note": "GMO Cookies source line documented; distinguish selection credit. Supporting source https://seedfinder.eu/en/strain-info/gmo/apothecary-genetics attributes selection to Skunkmasterflex.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Mamiko Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "072",
+      "gameplayId": "S140",
+      "name": "Headband",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Vapor Snare",
+      "text": "Awaken — One enemy cannot attack during its next turn.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Apothecary Genetics",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/headband/apothecary-genetics"
+        ],
+        "note": "Candidate named release; other Headband versions exist.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Apothecary Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "073",
+      "gameplayId": "S141",
+      "name": "Snow Lotus",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Lotus Edge",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Bodhi Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/snow-lotus/bodhi-seeds"
+        ],
+        "note": "Secondary genealogy/catalog reference; original breeder and edition not yet established.",
+        "print_ready": false,
+        "catalog_association": "Bodhi Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "074",
+      "gameplayId": "S142",
+      "name": "The White",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "White Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "historical_identity_only",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/the-white/clone-only-strains"
+        ],
+        "note": "Historical clone documented; no original breeder or verified parents.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "075",
+      "gameplayId": "S143",
+      "name": "Jack Frost",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Winter Bind",
+      "text": "Awaken — One enemy loses 600 ATK through its next turn.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Loompa Farms",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/jack-frost/loompa-farms"
+        ],
+        "note": "Named release documented; not original creator claim.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Loompa Farms"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "076",
+      "gameplayId": "S144",
+      "name": "White Queen",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Glacial Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "White Queen name ambiguous; identify breeder edition or replace candidate only after approval.",
+        "print_ready": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "077",
+      "gameplayId": "S145",
+      "name": "Mazar",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Sandstone Strike",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Skunk #1 × Afghani",
+      "catalogAssociation": "Dutch Passion",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://dutch-passion.com/en/blog/top-5-old-school-feminised-seeds-from-the-90-s-n1157"
+        ],
+        "note": "Named candidate version.",
+        "print_ready": false,
+        "catalog_association": "Dutch Passion",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Skunk #1 × Afghani",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "078",
+      "gameplayId": "S146",
+      "name": "Chocolate Thai",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Bronze Shield",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "historical_identity_only",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/chocolate-thai/unknown-or-legendary"
+        ],
+        "note": "Historical identity documented; exact source population not established.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "079",
+      "gameplayId": "S147",
+      "name": "Black Afghan",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Obsidian Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "historical_identity_only",
+        "source_urls": [
+          "https://www.thcfarmer.com/strains/black-afghan.1230/"
+        ],
+        "note": "Name documented but no breeder-stated parentage; do not conflate with Black Afghani.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "080",
+      "gameplayId": "S148",
+      "name": "Purple Kush",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Temple Renewal",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "historical_identity_only",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/purple-kush/clone-only-strains"
+        ],
+        "note": "Clone identity documented; other releases differ.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "081",
+      "gameplayId": "S149",
+      "name": "1996 Haze × Blue Mango F2",
+      "generation": "Fem",
+      "types": [
+        "forest"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Canopy Shield",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": "DTF Genetics (documented cross; confirm edition credit)",
+      "creditStatus": "documented distinction; check scope",
+      "candidateLineage": "1996 Haze × Blue Mango F2",
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "Documented cross name; direct parent identifiers and original Haze accession unknown.",
+        "print_ready": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "082",
+      "gameplayId": "S150",
+      "name": "Pine OG",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "Evergreen Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": null,
+      "evidence": {
+        "status": "historical_identity_only",
+        "source_urls": [
+          "https://www.medicaljane.com/review/pine-og-strain-an-og-phenotype-that-could-help-memory/"
+        ],
+        "note": "Historical name/OG phenotype report only. Parentage and breeder not verified.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "083",
+      "gameplayId": "S151",
+      "name": "Romulan",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Woodland Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Romulan Genetics",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/strain-info/romulan/romulan-genetics"
+        ],
+        "note": "Named breeder edition documented; several other Romulan releases.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Romulan Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "084",
+      "gameplayId": "S152",
+      "name": "Amnesia Haze",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Mist Cleanse",
+      "text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Thai × Cambodian × Laotian × Jamaican Haze × Afghani-Hawaiian polyhybrid",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Composite published ancestry, not a binary pedigree.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Thai × Cambodian × Laotian × Jamaican Haze × Afghani-Hawaiian polyhybrid",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "085",
+      "gameplayId": null,
+      "name": "Zestberry F1 × Blue Mango F3",
+      "generation": null,
+      "types": [
+        "tropical"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Suncrest Strike",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "DTF Genetics",
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "Prior generated Mango Zestberry card concept is not proof of a completed owner cross.",
+        "print_ready": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "086",
+      "gameplayId": "S154",
+      "name": "Blue Mango",
+      "generation": "F2 Fem",
+      "types": [
+        "tropical"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "Sapphire Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": "Blue Mango F1 × Blue Mango F1",
+      "breederCredit": "DTF Genetics",
+      "creditStatus": "owner record",
+      "candidateLineage": null,
+      "catalogAssociation": "DTF Genetics",
+      "evidence": {
+        "status": "owner_documented",
+        "source_urls": [],
+        "note": "Documented feminized edition; not a new filial generation.",
+        "print_ready": false,
+        "source_document": "DTF owner-approved V5 pedigree register and pedigree fan-chart index.html"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "087",
+      "gameplayId": null,
+      "name": "eftooesone",
+      "generation": null,
+      "types": [
+        "tropical"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Mango Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Wanheda",
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "Prior owner context attributes eftooesone to Wanheda, derived from Blue Mango F2; S1 not established. Hold exact generation.",
+        "print_ready": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "088",
+      "gameplayId": "S156",
+      "name": "Papaya",
+      "generation": null,
+      "types": [
+        "tropical"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Golden Barrier",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Citral × Ice",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Specific Nirvana catalog release exists; selection and original origin are separate.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "reported_pedigree": "Citral × Ice",
+        "pedigree_scope": "Named breeder release only; verify intended game edition before printing."
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "089",
+      "gameplayId": "S157",
+      "name": "Mandarin Sunset",
+      "generation": null,
+      "types": [
+        "tropical"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Sunset Charge",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "ETHOS Genetics",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://ethosgenetics.com/about"
+        ],
+        "note": "Breeder identifies these as its creations.",
+        "print_ready": false,
+        "catalog_association": "ETHOS Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "090",
+      "gameplayId": "S158",
+      "name": "Pineapple Chunk",
+      "generation": null,
+      "types": [
+        "tropical"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Pineapple Shield",
+      "text": "Guard — Reduce incoming combat LP damage by 400.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Sweet Pineapple × (Cheese/Skunk #1 line)",
+      "catalogAssociation": "Barney's Farm",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.barneysfarm.com/pineapple-chunk-15"
+        ],
+        "note": "Breeder describes its Cheese/Skunk #1 line; do not infer an undocumented internal cross order.",
+        "print_ready": false,
+        "catalog_association": "Barney's Farm",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Sweet Pineapple × (Cheese/Skunk #1 line)",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "091",
+      "gameplayId": "S159",
+      "name": "Golden Goat BX",
+      "generation": null,
+      "types": [
+        "tropical"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Golden Renewal",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Irie Genetics",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://iriegenetics.com/genetics/regular/golden-goat-bx/"
+        ],
+        "note": "Backcross to original Golden Goat female; selected Golden Goat-dominant male from a Daybreaker cross. No accession IDs.",
+        "print_ready": false,
+        "catalog_association": "Irie Genetics",
+        "candidate_edition": "BX1",
+        "reported_pedigree": null,
+        "pedigree_scope": "Exact parents not disclosed in reviewed source",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "092",
+      "gameplayId": "S160",
+      "name": "Lemon OG Haze",
+      "generation": null,
+      "types": [
+        "tropical"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Citrus Cleanse",
+      "text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "LV Lemon Skunk × OG Kush × Haze 1",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Catalog version; exact DTF founding parent accession still unknown.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "LV Lemon Skunk × OG Kush × Haze 1",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "093",
+      "gameplayId": "S161",
+      "name": "Blue Mystic",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Midnight Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "edition_mismatch_or_parent_mention",
+        "source_urls": [
+          "https://nirvanashop.com/us/products/blue-mystic-autoflower"
+        ],
+        "note": "Direct current source confirms autoflower edition; candidate only, don't silently change generic card.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Autoflower"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "094",
+      "gameplayId": "S162",
+      "name": "Member Berry",
+      "generation": "RBX1",
+      "types": [
+        "berry"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Berry Strike",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Skunk Berry × Mandarin Sunset",
+      "catalogAssociation": "ETHOS Genetics",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.ethosgenetics.com/genetics/member-berry-rbx1"
+        ],
+        "note": "Named exact RBX1 release.",
+        "print_ready": false,
+        "catalog_association": "ETHOS Genetics",
+        "reported_pedigree": "Skunk Berry × Mandarin Sunset",
+        "pedigree_scope": "Named breeder release only; verify intended game edition before printing."
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "095",
+      "gameplayId": "S163",
+      "name": "Planet of the Grapes",
+      "generation": "RBX",
+      "types": [
+        "berry"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Violet Charge",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Grape Diamonds × (Chem D × i95)",
+      "catalogAssociation": "ETHOS Genetics",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://ethosgenetics.com/genetics/planet-of-the-grapes-rbx"
+        ],
+        "note": "Exact RBX release.",
+        "print_ready": false,
+        "catalog_association": "ETHOS Genetics",
+        "reported_pedigree": "Grape Diamonds × (Chem D × i95)",
+        "pedigree_scope": "Named breeder release only; verify intended game edition before printing."
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "096",
+      "gameplayId": "S164",
+      "name": "Grape Diamonds",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "Diamond Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Grape Diamonds × Pink Grapefruit",
+      "catalogAssociation": "ETHOS Genetics",
+      "evidence": {
+        "status": "edition_mismatch_or_parent_mention",
+        "source_urls": [
+          "https://www.ethosgenetics.com/genetics/grape-diamonds-r2"
+        ],
+        "note": "Direct R2 release documented; both parents described as Memberberry phenotypes. Candidate edition requires approval.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "ETHOS Genetics",
+        "reported_pedigree": "Grape Diamonds × Pink Grapefruit",
+        "pedigree_scope": "Named candidate release, not generic cultivar.",
+        "candidate_edition": "R2"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "097",
+      "gameplayId": "S165",
+      "name": "Strawberry Cough",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Crimson Renewal",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Dutch Passion",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://dutch-passion.com/en/sitemap"
+        ],
+        "note": "Catalog name/edition review; 105 may be BX1 or auto, not generic.",
+        "print_ready": false,
+        "catalog_association": "Dutch Passion"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "098",
+      "gameplayId": "S166",
+      "name": "Purple Sunset",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Twilight Barrier",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "(Purple Punch × Mandarin Sunset) × (Purple Punch × Mandarin Cookies) × Mandarin Sunset",
+      "catalogAssociation": "ETHOS Genetics",
+      "evidence": {
+        "status": "edition_mismatch_or_parent_mention",
+        "source_urls": [
+          "https://www.ethosgenetics.com/genetics/purple-sunset-rbx2"
+        ],
+        "note": "Direct RBX2 release documented. Preserve published expression without imposing unreported crossing order.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "ETHOS Genetics",
+        "reported_pedigree": "(Purple Punch × Mandarin Sunset) × (Purple Punch × Mandarin Cookies) × Mandarin Sunset",
+        "pedigree_scope": "Named candidate release, not generic cultivar.",
+        "candidate_edition": "RBX2"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "099",
+      "gameplayId": "S167",
+      "name": "Raspberry Cough",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Crimson Victory",
+      "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Cambodian IBL × Ice × Haze #1",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Three contributors; crossing order not specified.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Cambodian IBL × Ice × Haze #1",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "100",
+      "gameplayId": "S168",
+      "name": "Blackberry",
+      "generation": null,
+      "types": [
+        "berry"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Midnight Shield",
+      "text": "Guard — Reduce incoming combat LP damage by 400.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/database/breeder/nirvana-seeds"
+        ],
+        "note": "Secondary genealogy/catalog reference; original breeder and edition not yet established.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "101",
+      "gameplayId": "S169",
+      "name": "Bubble Gum",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "Candy Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Serious Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.seriousseeds.com/cannabis-seeds/bubble-gum"
+        ],
+        "note": "Breeder explicitly acknowledges disputed original ancestry and multiple breeder versions.",
+        "print_ready": false,
+        "catalog_association": "Serious Seeds",
+        "candidate_edition": "Named cultivar release",
+        "reported_pedigree": null,
+        "pedigree_scope": "Exact parents not disclosed in reviewed source",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "102",
+      "gameplayId": "S170",
+      "name": "Mandarin Cookies",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Cookieblade Strike",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Forum Cut Cookies × Mandarin Sunset",
+      "catalogAssociation": "ETHOS Genetics",
+      "evidence": {
+        "status": "edition_mismatch_or_parent_mention",
+        "source_urls": [
+          "https://ethosgenetics.com/genetics/mandarin-cookies-multipack"
+        ],
+        "note": "Breeder describes V3 within multipack; generic card must specify edition.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "ETHOS Genetics",
+        "reported_pedigree": "Forum Cut Cookies × Mandarin Sunset",
+        "pedigree_scope": "Named candidate release, not generic cultivar.",
+        "candidate_edition": "V3"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "103",
+      "gameplayId": "S171",
+      "name": "ETHOS Apex",
+      "generation": "R1",
+      "types": [
+        "sweet"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Prism Charge",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Lilac Diesel #10 × Mandarin Cookies",
+      "catalogAssociation": "ETHOS Genetics",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://ethosgenetics.com/genetics/ethos-apex-r1"
+        ],
+        "note": "103 exact R1; 102 named parent only, no selected Mandarin Cookies edition.",
+        "print_ready": false,
+        "catalog_association": "ETHOS Genetics",
+        "reported_pedigree": "Lilac Diesel #10 × Mandarin Cookies",
+        "pedigree_scope": "Named breeder release only; verify intended game edition before printing."
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "104",
+      "gameplayId": "S172",
+      "name": "Sugar Bomb Punch",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Sugar Victory",
+      "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Dutch Passion",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://dutch-passion.com/en/sitemap"
+        ],
+        "note": "Catalog name/edition review; 105 may be BX1 or auto, not generic.",
+        "print_ready": false,
+        "catalog_association": "Dutch Passion"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "105",
+      "gameplayId": "S173",
+      "name": "Slush Mint Cake",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Mint Barrier",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Slurmint × Ice Cream Cake",
+      "catalogAssociation": "Dutch Passion",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://dutch-passion.com/en/cannabis-seeds/slush-mint-cake"
+        ],
+        "note": "Original feminized release; distinct from BX1 regular.",
+        "print_ready": false,
+        "catalog_association": "Dutch Passion",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Slurmint × Ice Cream Cake",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "106",
+      "gameplayId": "S174",
+      "name": "Strawberry Cookies",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Rose Shield",
+      "text": "Guard — Reduce incoming combat LP damage by 400.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Strawberry Cough F1 × Thin Mint Cookies",
+      "catalogAssociation": "Super Sativa Seed Club",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://dutch-passion.com/en/cannabis-seeds/strawberry-cookies"
+        ],
+        "note": "Dutch Passion is catalog host; listing identifies Super Sativa Seed Club family. Verify original breeder credit.",
+        "print_ready": false,
+        "catalog_association": "Super Sativa Seed Club",
+        "candidate_edition": "Catalog release",
+        "reported_pedigree": "Strawberry Cough F1 × Thin Mint Cookies",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "107",
+      "gameplayId": "S175",
+      "name": "Grandpa's Cookies",
+      "generation": "#8",
+      "types": [
+        "sweet"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Confectioner Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "ETHOS Genetics",
+      "evidence": {
+        "status": "edition_mismatch_or_parent_mention",
+        "source_urls": [
+          "https://ethosgenetics.com/genetics/end-game-5-multipack"
+        ],
+        "note": "Confirmed #8 selection named as parent only; no independent standalone release established.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "ETHOS Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "108",
+      "gameplayId": "S176",
+      "name": "Vanilla Kush",
+      "generation": null,
+      "types": [
+        "sweet"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Vanilla Renewal",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Afghan line × Kashmir stock",
+      "catalogAssociation": "Barney's Farm",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.barneysfarm.com/vanilla-kush-25"
+        ],
+        "note": "Regional parent stocks; exact accession IDs unavailable.",
+        "print_ready": false,
+        "catalog_association": "Barney's Farm",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Afghan line × Kashmir stock",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "109",
+      "gameplayId": null,
+      "name": "Green Mango",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Emerald Strike",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "DTF Genetics",
+      "evidence": {
+        "status": "owner_or_identity_review",
+        "source_urls": [],
+        "note": "Prior assistant-described concept only; no owner-confirmed completed cross.",
+        "print_ready": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "110",
+      "gameplayId": "S178",
+      "name": "Lilac Diesel",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "Lilac Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "ETHOS Genetics",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://ethosgenetics.com/about"
+        ],
+        "note": "Breeder identifies these as its creations.",
+        "print_ready": false,
+        "catalog_association": "ETHOS Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "111",
+      "gameplayId": "S179",
+      "name": "CrescendO",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Industrial Charge",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "ETHOS Genetics",
+      "evidence": {
+        "status": "edition_mismatch_or_parent_mention",
+        "source_urls": [
+          "https://www.ethosgenetics.com/genetics/crescendo-multipack"
+        ],
+        "note": "Breeder documents different selections including Cr2 and CR16. Pick exact selection before assigning pedigree.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "ETHOS Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "112",
+      "gameplayId": "S180",
+      "name": "Super Skunk",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Smog Barrier",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Skunk #1 × Afghani",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Named Nirvana release; original Super Skunk lineage credit separate.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Skunk #1 × Afghani",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "113",
+      "gameplayId": "S181",
+      "name": "Swiss Cheese",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Amber Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/database/breeder/nirvana-seeds"
+        ],
+        "note": "Secondary genealogy/catalog reference; original breeder and edition not yet established.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "114",
+      "gameplayId": "S182",
+      "name": "AK-48",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Iron Victory",
+      "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Colombian Gold × Thai × Mexican × Afghani",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Published composite founder ancestry; no binary parent formula asserted.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Colombian Gold × Thai × Mexican × Afghani",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "115",
+      "gameplayId": "S183",
+      "name": "AK-47",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Obsidian Shield",
+      "text": "Guard — Reduce incoming combat LP damage by 400.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Serious Seeds",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://www.seriousseeds.com/cannabis-seeds/ak-47"
+        ],
+        "note": "Origin claimed by breeder; no invented two-parent formula.",
+        "print_ready": false,
+        "catalog_association": "Serious Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "116",
+      "gameplayId": "S184",
+      "name": "Chronic",
+      "generation": null,
+      "types": [
+        "gas"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Resin Renewal",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "(Northern Lights/Skunk) × (Northern Lights/AK-47)",
+      "catalogAssociation": "Serious Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.seriousseeds.com/cannabis-seeds/chronic"
+        ],
+        "note": "Original 1990s Chronic did not contain AK-47.",
+        "print_ready": false,
+        "catalog_association": "Serious Seeds",
+        "candidate_edition": "Post-2000 release",
+        "reported_pedigree": "(Northern Lights/Skunk) × (Northern Lights/AK-47)",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "117",
+      "gameplayId": "S185",
+      "name": "Snow Bud",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "Snowcrest Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Dutch Passion",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://dutch-passion.com/en/sitemap"
+        ],
+        "note": "Catalog name/edition review; 105 may be BX1 or auto, not generic.",
+        "print_ready": false,
+        "catalog_association": "Dutch Passion"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "118",
+      "gameplayId": "S186",
+      "name": "SnowStorm 2",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Blizzard Strike",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Dutch Passion",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://dutch-passion.com/en/sitemap"
+        ],
+        "note": "Catalog name/edition review; 105 may be BX1 or auto, not generic.",
+        "print_ready": false,
+        "catalog_association": "Dutch Passion"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "119",
+      "gameplayId": "S187",
+      "name": "Tundra #2",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Tundra Barrier",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Dutch Passion",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://dutch-passion.com/en/sitemap"
+        ],
+        "note": "Catalog name/edition review; 105 may be BX1 or auto, not generic.",
+        "print_ready": false,
+        "catalog_association": "Dutch Passion"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "120",
+      "gameplayId": "S188",
+      "name": "White Gold",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Golden Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "White Label",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://sensiseeds.com/en/cannabis-seeds/outdoor?pagenumber=2"
+        ],
+        "note": "White Label catalog version; not generic name ownership.",
+        "print_ready": false,
+        "catalog_association": "White Label"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "121",
+      "gameplayId": "S189",
+      "name": "White Skunk",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Frostclaw Charge",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "White Label",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://sensiseeds.com/en/cannabis-seeds/outdoor?pagenumber=2"
+        ],
+        "note": "White Label catalog version; not generic name ownership.",
+        "print_ready": false,
+        "catalog_association": "White Label"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "122",
+      "gameplayId": "S190",
+      "name": "Silver Haze",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Silver Victory",
+      "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Sensi Seeds",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://sensiseeds.com/en/cannabis-seeds/indoor"
+        ],
+        "note": "Silver Haze catalog version.",
+        "print_ready": false,
+        "catalog_association": "Sensi Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "123",
+      "gameplayId": "S191",
+      "name": "White Chapel",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Ice Renewal",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Golden Goat × Jack the Ripper",
+      "catalogAssociation": "Irie Genetics",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://iriegenetics.com/genetics/regular/white-chapel/"
+        ],
+        "note": "Breeder identifies Golden Goat and Jack the Ripper.",
+        "print_ready": false,
+        "catalog_association": "Irie Genetics",
+        "reported_pedigree": "Golden Goat × Jack the Ripper",
+        "pedigree_scope": "Named breeder release only; verify intended game edition before printing."
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "124",
+      "gameplayId": "S192",
+      "name": "Chrystal",
+      "generation": null,
+      "types": [
+        "frost"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Crystal Shield",
+      "text": "Guard — Reduce incoming combat LP damage by 400.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "secondary_catalog_association",
+        "source_urls": [
+          "https://seedfinder.eu/en/database/breeder/nirvana-seeds"
+        ],
+        "note": "Secondary genealogy/catalog reference; original breeder and edition not yet established.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "125",
+      "gameplayId": "S193",
+      "name": "Critical Kush",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Stonebreaker Strike",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Critical Mass × OG Kush",
+      "catalogAssociation": "Barney's Farm",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.barneysfarm.com/critical-kush-23"
+        ],
+        "note": "Regular release also exists; proposed candidate is feminized.",
+        "print_ready": false,
+        "catalog_association": "Barney's Farm",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Critical Mass × OG Kush",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "126",
+      "gameplayId": "S194",
+      "name": "LSD",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Sandstone Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Mazar-I-Sharif Afghan Indica × Skunk #1",
+      "catalogAssociation": "Barney's Farm",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.barneysfarm.com/lsd-10"
+        ],
+        "note": "Named candidate release.",
+        "print_ready": false,
+        "catalog_association": "Barney's Farm",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Mazar-I-Sharif Afghan Indica × Skunk #1",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "127",
+      "gameplayId": "S195",
+      "name": "Ayahuasca Purple",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "Amethyst Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Red River Delta × Master Kush",
+      "catalogAssociation": "Barney's Farm",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.barneysfarm.com/ayahuasca-purple-18"
+        ],
+        "note": "Named candidate release.",
+        "print_ready": false,
+        "catalog_association": "Barney's Farm",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Red River Delta × Master Kush",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "128",
+      "gameplayId": "S196",
+      "name": "Aurora Indica",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Amber Barrier",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Afghani × Northern Lights",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Named Nirvana release.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Afghani × Northern Lights",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "129",
+      "gameplayId": "S197",
+      "name": "Kosher Kush",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Temple Charge",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "DNA Genetics",
+      "evidence": {
+        "status": "breeder_catalog_association",
+        "source_urls": [
+          "https://dnagenetics.com/classic-weed-strains/"
+        ],
+        "note": "Company identifies its releases; Tangie and clone origin details separate.",
+        "print_ready": false,
+        "catalog_association": "DNA Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "130",
+      "gameplayId": "S198",
+      "name": "Warlock",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Obsidian Victory",
+      "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Afghani/Skunk hybrid",
+      "catalogAssociation": "Serious Seeds / Magus Genetics",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.seriousseeds.com/cannabis-seeds/warlock"
+        ],
+        "note": "Magus Genetics originated Warlock; current release associated with Serious Seeds. Exact accession roles unknown.",
+        "print_ready": false,
+        "catalog_association": "Serious Seeds / Magus Genetics",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Afghani/Skunk hybrid",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "131",
+      "gameplayId": "S199",
+      "name": "Pamir Gold",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Highland Shield",
+      "text": "Guard — Reduce incoming combat LP damage by 400.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Dutch Passion",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://dutch-passion.com/en/cannabis-seeds/pamir-gold"
+        ],
+        "note": "Breeder documents Pamir Gold; regional ancestry reported, exact binary parentage not provided.",
+        "print_ready": false,
+        "reviewed_on": "2026-12-12",
+        "catalog_association": "Dutch Passion",
+        "candidate_edition": "Feminized"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "132",
+      "gameplayId": "S200",
+      "name": "L.A. Ripper",
+      "generation": null,
+      "types": [
+        "earth"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Earth Renewal",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "L.A. Pure Kush × Jack the Ripper",
+      "catalogAssociation": "Irie Genetics",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://iriegenetics.com/genetics/regular/l-a-ripper/"
+        ],
+        "note": "Breeder identifies L.A. Pure Kush and Jack the Ripper.",
+        "print_ready": false,
+        "catalog_association": "Irie Genetics",
+        "reported_pedigree": "L.A. Pure Kush × Jack the Ripper",
+        "pedigree_scope": "Named breeder release only; verify intended game edition before printing."
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "133",
+      "gameplayId": "S201",
+      "name": "Jock Horror",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 2300,
+      "def": 1700,
+      "ability": "Shadowwood Strike",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Mexican Haze × Northern Lights × Skunk #1",
+      "catalogAssociation": "Nirvana Seeds",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://nirvanashop.com/pages/amsterdam-breeding-history"
+        ],
+        "note": "Published contributors; order not resolved.",
+        "print_ready": false,
+        "catalog_association": "Nirvana Seeds",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Mexican Haze × Northern Lights × Skunk #1",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "134",
+      "gameplayId": "S202",
+      "name": "Power Plant",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 1800,
+      "def": 2300,
+      "ability": "Verdant Guard",
+      "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Dutch Passion",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://dutch-passion.com/en/cannabis-seeds/power-plant/"
+        ],
+        "note": "Breeder reports South African roots; no exact binary parents disclosed.",
+        "print_ready": false,
+        "catalog_association": "Dutch Passion",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": null,
+        "pedigree_scope": "Exact parents not disclosed in reviewed source",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "135",
+      "gameplayId": "S203",
+      "name": "Arise",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 1800,
+      "def": 2200,
+      "ability": "Dawnwood Wisdom",
+      "text": "Awaken — Draw one card.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Golden Goat × Daybreaker",
+      "catalogAssociation": "Irie Genetics",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://iriegenetics.com/genetics/breeding-males/king-solomon/"
+        ],
+        "note": "Breeder describes Arise as Golden Goat × Daybreaker.",
+        "print_ready": false,
+        "catalog_association": "Irie Genetics",
+        "reported_pedigree": "Golden Goat × Daybreaker",
+        "pedigree_scope": "Named breeder release only; verify intended game edition before printing."
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "136",
+      "gameplayId": "S204",
+      "name": "Jack the Ripper",
+      "generation": "F2",
+      "types": [
+        "forest"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Thornblade Charge",
+      "text": "Gain 400 ATK during your first attack after deployment.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Irie Genetics",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://iriegenetics.com/genetics/regular/jack-the-ripper-f2/"
+        ],
+        "note": "F2 release; original F1 origin separate.",
+        "print_ready": false,
+        "catalog_association": "Irie Genetics"
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "137",
+      "gameplayId": "S205",
+      "name": "Liberty Haze",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Woodland Victory",
+      "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "G13 × ChemDawg 91",
+      "catalogAssociation": "Barney's Farm",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.barneysfarm.com/liberty-haze-9"
+        ],
+        "note": "Named candidate release.",
+        "print_ready": false,
+        "catalog_association": "Barney's Farm",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "G13 × ChemDawg 91",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "138",
+      "gameplayId": "S206",
+      "name": "Laughing Buddha",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Forest Renewal",
+      "text": "Awaken — Restore 600 LP.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "Thai landrace × Jamaican hybrid",
+      "catalogAssociation": "Barney's Farm",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.barneysfarm.com/laughing-buddha-8"
+        ],
+        "note": "Named candidate release; specific Jamaican ancestors not disclosed.",
+        "print_ready": false,
+        "catalog_association": "Barney's Farm",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": "Thai landrace × Jamaican hybrid",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "139",
+      "gameplayId": "S207",
+      "name": "G13 Haze",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Canopy Barrier",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": "G13 × Hawaiian Sativa",
+      "catalogAssociation": "Barney's Farm",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://www.barneysfarm.com/g13-haze-_-regular-428"
+        ],
+        "note": "Specific regular candidate release.",
+        "print_ready": false,
+        "catalog_association": "Barney's Farm",
+        "candidate_edition": "Regular",
+        "reported_pedigree": "G13 × Hawaiian Sativa",
+        "pedigree_scope": "Breeder's named release only",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    },
+    {
+      "collectorId": "140",
+      "gameplayId": "S208",
+      "name": "Euforia",
+      "generation": null,
+      "types": [
+        "forest"
+      ],
+      "atk": 1900,
+      "def": 2100,
+      "ability": "Emerald Shield",
+      "text": "Guard — Reduce incoming combat LP damage by 400.",
+      "lineage": null,
+      "breederCredit": null,
+      "creditStatus": "unverified; do not invent",
+      "candidateLineage": null,
+      "catalogAssociation": "Dutch Passion",
+      "evidence": {
+        "status": "breeder_specific_record",
+        "source_urls": [
+          "https://dutch-passion.com/en/cannabis-seeds/euforia"
+        ],
+        "note": "1996 Skunk selection; no exact binary parents disclosed.",
+        "print_ready": false,
+        "catalog_association": "Dutch Passion",
+        "candidate_edition": "Feminized",
+        "reported_pedigree": null,
+        "pedigree_scope": "Exact parents not disclosed in reviewed source",
+        "reviewed_on": "2026-12-12",
+        "edition_approved": false
+      },
+      "release": "review_only"
+    }
+  ],
+  "acceptedPlaytest": [
+    {
+      "collectorId": "143",
+      "gameplayId": "S209",
+      "approval": "owner_accepted_artwork_proof",
+      "evidence": "Owner requested Buddha artwork then approved everything else except the footer breeder credit; Alwaysweet footer correction confirmed.",
+      "effect": "illusion",
+      "name": "Cootie Pie",
+      "generation": "F1",
+      "character": "Buddha Chimera",
+      "breeder": "Alwaysweet",
+      "lineage": "The One IBL × Rainbow Bright",
+      "types": [
+        "earth",
+        "gas"
+      ],
+      "atk": 2100,
+      "def": 2200,
+      "ability": "Sacred Fumes",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "releaseStatus": "prototype",
+      "balanceStatus": "untested",
+      "generationStatus": "Printed proof approved; exact backcross generation not independently confirmed"
+    }
+  ],
+  "earlierImageAudit": [
+    {
+      "source": "1000024381.png",
+      "position": "full",
+      "name": "6 Thousand Dollar Snake",
+      "collectorId": "001",
+      "issue": "Seed Man/rarity; duration not explicit",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024382.png",
+      "position": "full",
+      "name": "Blue Bubblegum",
+      "collectorId": "003",
+      "issue": "Placeholder lineage; Seed Man/rarity; unclear one-attack shield",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024383.png",
+      "position": "full",
+      "name": "Blue Cali Glue",
+      "collectorId": "002",
+      "issue": "DEF 2800 vs 2400; placeholder lineage; obsolete layout",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024385.png",
+      "position": "full",
+      "name": "6 Thousand Dollar Snake",
+      "collectorId": "001",
+      "issue": "Seed Man/rarity; duration not explicit",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024386.png",
+      "position": "full",
+      "name": "Blue Mango",
+      "collectorId": "004",
+      "issue": "F1 parents printed instead of F2 × F2; obsolete layout",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024387.png",
+      "position": "full",
+      "name": "Berry Blue",
+      "collectorId": "005",
+      "issue": "Old layout; expanded trigger wording needs review",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024389.png",
+      "position": "full",
+      "name": "Berry Blue",
+      "collectorId": "005",
+      "issue": "Old layout; no exact pedigree",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024390.png",
+      "position": "full",
+      "name": "Blue Frequency",
+      "collectorId": "006",
+      "issue": "Stats, effect and pedigree match; replace Seed Man/rarity with canonical Berry emblem",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024391.png",
+      "position": "full",
+      "name": "Blue Cali Glue",
+      "collectorId": "002",
+      "issue": "Cali Orange × GG4 is Cali Glue pedigree, not Blue Cali Glue; obsolete layout",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024392.png",
+      "position": "full",
+      "name": "Zestberry",
+      "collectorId": "007",
+      "issue": "ATK 2600 vs 2400; obsolete layout",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024393.png",
+      "position": "full",
+      "name": "Mighty Mango",
+      "collectorId": "009",
+      "issue": "ATK 2800 vs 2400; obsolete layout",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024394.png",
+      "position": "full",
+      "name": "Mango Bubbles",
+      "collectorId": "010",
+      "issue": "Correct parents and stats; obsolete layout; clarify combat destruction trigger",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024395.png",
+      "position": "full",
+      "name": "Berry Lemonade",
+      "collectorId": "011",
+      "issue": "Wrong pedigree: Blue Mango F2 × Lemon OG Haze; obsolete layout",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024396.png",
+      "position": "full",
+      "name": "Green Poison",
+      "collectorId": "008",
+      "issue": "Correct stats; clarify attacker victory; verify parentage; obsolete layout",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024397.png",
+      "position": "full",
+      "name": "Northern Lights Auto",
+      "collectorId": "014",
+      "issue": "Correct stats and ability; obsolete layout; lineage unverified",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024398.png",
+      "position": "full",
+      "name": "Rainbow Bubblegum",
+      "collectorId": "015",
+      "issue": "Correct stats and parents; missing collaboration credit; obsolete layout",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024431.png",
+      "position": "full",
+      "name": "Mighty Mango",
+      "collectorId": "009",
+      "issue": "ATK 2800 vs 2400",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024432.png",
+      "position": "full",
+      "name": "Mango Bubbles",
+      "collectorId": "010",
+      "issue": "Dual types Tropical/Sweet vs runtime Sweet; clarify combat destruction",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024433.png",
+      "position": "full",
+      "name": "Berry Lemonade",
+      "collectorId": "011",
+      "issue": "Dual Berry/Sweet vs runtime Berry; missing actual pedigree",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024434.png",
+      "position": "full",
+      "name": "6 Thousand Dollar Snake",
+      "collectorId": "001",
+      "issue": "Correct ID, stats, lineage and effect; exact emblem not verified",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024435.png",
+      "position": "full",
+      "name": "Blue Cali Glue",
+      "collectorId": "002",
+      "issue": "Fem variant not registered; wrong pedigree, stats and ability",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024436.png",
+      "position": "full",
+      "name": "Blue Mango",
+      "collectorId": "086",
+      "issue": "Printed 002; F1 parents shown for F2; stats and ability differ",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024437.png",
+      "position": "full",
+      "name": "Blue Widow",
+      "collectorId": "012",
+      "issue": "Correct ID, stats, type and ability; noncanonical Gas emblem; pedigree incomplete",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024438.png",
+      "position": "full",
+      "name": "Blue Mango",
+      "collectorId": "017",
+      "issue": "Dual Tropical/Berry vs runtime Tropical; defense-position condition omitted",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024439.png",
+      "position": "full",
+      "name": "Blue Dream Auto",
+      "collectorId": "013",
+      "issue": "Frost vs runtime Berry; stats and ability match",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024440.png",
+      "position": "full",
+      "name": "Blue Mango",
+      "collectorId": "018",
+      "issue": "Dual Tropical/Berry vs runtime Tropical; stats/ability/parents match",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024441.png",
+      "position": "full",
+      "name": "Northern Lights Auto",
+      "collectorId": "014",
+      "issue": "Correct ID, stats, Frost and ability; emblem not canonical; pedigree unverified",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024442.png",
+      "position": "full",
+      "name": "Blue Bubblegum",
+      "collectorId": "019",
+      "issue": "Dual Sweet/Berry vs runtime Sweet; stats and parents match",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024443.png",
+      "position": "full",
+      "name": "Rainbow Bubblegum",
+      "collectorId": "015",
+      "issue": "Dual Sweet/Berry vs runtime Sweet; collaboration credit missing",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024444.png",
+      "position": "full",
+      "name": "Blue Mango F3 × Agent Orange",
+      "collectorId": "020",
+      "issue": "ATK 2500 vs 2300; F3 label vs F1 cross; orange icon not approved type",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024445.png",
+      "position": "full",
+      "name": "Blue Mango",
+      "collectorId": "016",
+      "issue": "Dual Tropical/Berry vs runtime Tropical; stats/ability/parents match",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024446.png",
+      "position": "full",
+      "name": "Somango XXL",
+      "collectorId": "057",
+      "issue": "Printed 025; stats and ability differ",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024447.png",
+      "position": "full",
+      "name": "Agent Orange",
+      "collectorId": "059",
+      "issue": "Printed 021; dual Tropical/Sweet, stats and ability differ",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024448.png",
+      "position": "full",
+      "name": "Cali Orange",
+      "collectorId": "058",
+      "issue": "Printed 022; dual Tropical/Sweet; ability differs",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024449.png",
+      "position": "full",
+      "name": "Original Haze IBL S1",
+      "collectorId": "053",
+      "issue": "Printed 023; dual Forest/Earth; stats and ability differ",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024450.png",
+      "position": "full",
+      "name": "1996 Haze × Blue Mango F2",
+      "collectorId": "081",
+      "issue": "Printed 024; dual Tropical/Forest; stats and ability differ",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024451.png",
+      "position": "full",
+      "name": "Blue Cali Glue",
+      "collectorId": "002",
+      "issue": "Wrong Blue Dream × GG4 pedigree; stats and ability differ",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024452.png",
+      "position": "full",
+      "name": "Blue Cali Glue",
+      "collectorId": "002",
+      "issue": "Correct ID, stats, pedigree and effect; exact emblem not verified",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024453.png",
+      "position": "full",
+      "name": "Cali Glue",
+      "collectorId": "042",
+      "issue": "Correct ID, stats, pedigree and effect; exact emblem not verified",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024454.png",
+      "position": "full",
+      "name": "Bubblelicious",
+      "collectorId": "037",
+      "issue": "Printed 021; stats and ability differ; breeder credit needs verification",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024455.png",
+      "position": "full",
+      "name": "Gorilla Glue #4",
+      "collectorId": "041",
+      "issue": "Printed 022; stats and ability differ; clone/source credit needs verification",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024456.png",
+      "position": "full",
+      "name": "Blueberry Butcher",
+      "collectorId": "033",
+      "issue": "Printed 023; stats and ability differ; breeder credit unverified",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024457.png",
+      "position": "full",
+      "name": "Frequency Shift",
+      "collectorId": "034",
+      "issue": "Printed 024; Frost vs Berry; stats and ability differ; Irie Genetics credit needed",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024458.png",
+      "position": "full",
+      "name": "Original Haze IBL S1",
+      "collectorId": "053",
+      "issue": "Printed 025; stats and ability differ",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024474.png",
+      "position": "full",
+      "name": "Skunk #1",
+      "collectorId": "021",
+      "issue": "Correct ID, type, stats and effect; lineage omitted; emblem not verified",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024478.png",
+      "position": "full",
+      "name": "White Widow",
+      "collectorId": "022",
+      "issue": "Correct ID, type, stats and effect; pedigree/breeder and emblem verification pending",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024481.png",
+      "position": "full",
+      "name": "Blue Mango",
+      "collectorId": "004",
+      "issue": "Correct ID, type, stats, parents and effect; emblem not verified",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024482.png",
+      "position": "full",
+      "name": "Berry Blue",
+      "collectorId": "005",
+      "issue": "Correct ID, type, stats, parents and effect; emblem not verified",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024483.png",
+      "position": "full",
+      "name": "Agent Orange",
+      "collectorId": "059",
+      "issue": "Printed 023; stats and ability differ",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024484.png",
+      "position": "full",
+      "name": "Cali Orange",
+      "collectorId": "058",
+      "issue": "Printed 024; stats and ability differ",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024485.png",
+      "position": "full",
+      "name": "Original Haze IBL S1",
+      "collectorId": "053",
+      "issue": "Printed 025; stats and ability differ",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024486.png",
+      "position": "full",
+      "name": "1996 Haze × Blue Mango F2",
+      "collectorId": "081",
+      "issue": "Printed 026; dual Tropical/Forest; stats and ability differ",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024490.png",
+      "position": "full",
+      "name": "White Rhino",
+      "collectorId": "023",
+      "issue": "WROST typo; ID, stats and defense effect match; emblem verification pending",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024491.png",
+      "position": "full",
+      "name": "Lebanese Rainbow",
+      "collectorId": "141",
+      "issue": "Lebanese Rainbow; Alwayssweet; absent from 140-card baseline",
+      "status": "hold_identity",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024498.png",
+      "position": "full",
+      "name": "Ice",
+      "collectorId": "024",
+      "issue": "Frost Bind duration differs: end of your next turn vs enemy's next turn",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024499.png",
+      "position": "full",
+      "name": "Hindu Kush",
+      "collectorId": "025",
+      "issue": "Correct ID, type, stats and defense effect; breeder/lineage and emblem verification pending",
+      "status": "recompose_review_proof",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    },
+    {
+      "source": "1000024501.png",
+      "position": "full",
+      "name": "Cootie Pie",
+      "collectorId": "143",
+      "issue": "Cootie Pie; Alwayssweet; absent from 140-card baseline",
+      "status": "hold_identity",
+      "sourceEvidence": "prior repository visual audit; original pixels not reopened in this pass"
+    }
+  ],
+  "currentImageAudit": [
+    {
+      "source": "1000024550.jpg",
+      "position": "R1C1",
+      "name": "Maui Wowie",
+      "collectorId": null,
+      "status": "hold_unregistered",
+      "issue": "Expansion ID and exact edition require reconciliation; do not allocate silently.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024550.jpg",
+      "position": "R1C2",
+      "name": "Kauai Electric",
+      "collectorId": null,
+      "status": "hold_unregistered",
+      "issue": "Expansion ID and exact edition require reconciliation; do not allocate silently.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024550.jpg",
+      "position": "R1C3",
+      "name": "Nepal Jam",
+      "collectorId": null,
+      "status": "hold_unregistered",
+      "issue": "Expansion ID and exact edition require reconciliation; do not allocate silently.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024550.jpg",
+      "position": "R2C1",
+      "name": "Kerala Krush",
+      "collectorId": null,
+      "status": "hold_unregistered",
+      "issue": "Expansion ID and exact edition require reconciliation; do not allocate silently.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024550.jpg",
+      "position": "R2C2",
+      "name": "Tashkent",
+      "collectorId": null,
+      "status": "hold_unregistered",
+      "issue": "Expansion ID and exact edition require reconciliation; do not allocate silently.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024550.jpg",
+      "position": "R2C3",
+      "name": "Pakistani Chitral Kush",
+      "collectorId": "052",
+      "status": "hold_exact_edition",
+      "issue": "Expansion ID and exact edition require reconciliation; do not allocate silently.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024550.jpg",
+      "position": "R3C1",
+      "name": "Tropicana Cookies",
+      "collectorId": null,
+      "status": "hold_unregistered",
+      "issue": "Expansion ID and exact edition require reconciliation; do not allocate silently.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024550.jpg",
+      "position": "R3C2",
+      "name": "Papaya",
+      "collectorId": "088",
+      "status": "hold_exact_edition",
+      "issue": "Expansion ID and exact edition require reconciliation; do not allocate silently.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024550.jpg",
+      "position": "R3C3",
+      "name": "Sundae Driver",
+      "collectorId": null,
+      "status": "hold_unregistered",
+      "issue": "Expansion ID and exact edition require reconciliation; do not allocate silently.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024551.jpg",
+      "position": "R1C1",
+      "name": "Blue Mango",
+      "collectorId": "016",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024551.jpg",
+      "position": "R1C2",
+      "name": "Blue Mango",
+      "collectorId": "004",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024551.jpg",
+      "position": "R1C3",
+      "name": "Blue Mango",
+      "collectorId": "086",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024551.jpg",
+      "position": "R2C1",
+      "name": "Blue Mango",
+      "collectorId": "017",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024551.jpg",
+      "position": "R2C2",
+      "name": "Blue Mango",
+      "collectorId": "018",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024551.jpg",
+      "position": "R2C3",
+      "name": "Blue Mango",
+      "collectorId": "016",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024551.jpg",
+      "position": "R3C1",
+      "name": "1996 Haze × Blue Mango F2",
+      "collectorId": "081",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024551.jpg",
+      "position": "R3C2",
+      "name": "Blue Mango",
+      "collectorId": "004",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024551.jpg",
+      "position": "R3C3",
+      "name": "1996 Haze × Blue Mango F2",
+      "collectorId": "081",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024552.jpg",
+      "position": "R1C1",
+      "name": "Blue Mango",
+      "collectorId": "016",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024552.jpg",
+      "position": "R1C2",
+      "name": "Blue Mango",
+      "collectorId": "004",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024552.jpg",
+      "position": "R1C3",
+      "name": "Blue Mango",
+      "collectorId": "086",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024552.jpg",
+      "position": "R2C1",
+      "name": "Blue Mango",
+      "collectorId": "017",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024552.jpg",
+      "position": "R2C2",
+      "name": "Blue Mango",
+      "collectorId": "018",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024552.jpg",
+      "position": "R2C3",
+      "name": "Blue Mango",
+      "collectorId": "016",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024552.jpg",
+      "position": "R3C1",
+      "name": "1996 Haze × Blue Mango F2",
+      "collectorId": "081",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024552.jpg",
+      "position": "R3C2",
+      "name": "Blue Mango",
+      "collectorId": "004",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024552.jpg",
+      "position": "R3C3",
+      "name": "1996 Haze × Blue Mango F2",
+      "collectorId": "081",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024553.jpg",
+      "position": "R1C1",
+      "name": "6 Thousand Dollar Snake",
+      "collectorId": "001",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024553.jpg",
+      "position": "R1C2",
+      "name": "Blue Cali Glue",
+      "collectorId": "002",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024553.jpg",
+      "position": "R1C3",
+      "name": "Blue Cali Glue",
+      "collectorId": "002",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024553.jpg",
+      "position": "R2C1",
+      "name": "Berry Blue",
+      "collectorId": "005",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024553.jpg",
+      "position": "R2C2",
+      "name": "Zestberry",
+      "collectorId": "007",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024553.jpg",
+      "position": "R2C3",
+      "name": "Blue Frequency",
+      "collectorId": "006",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024553.jpg",
+      "position": "R3C1",
+      "name": "Mighty Mango",
+      "collectorId": "009",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024553.jpg",
+      "position": "R3C2",
+      "name": "Mango Bubbles",
+      "collectorId": "010",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024553.jpg",
+      "position": "R3C3",
+      "name": "Northern Lights Auto",
+      "collectorId": "014",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024554.jpg",
+      "position": "full",
+      "name": "Blue Mango",
+      "collectorId": "004",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024555.jpg",
+      "position": "full",
+      "name": "Blue Mango",
+      "collectorId": "017",
+      "status": "recompose_review_proof",
+      "issue": "Individual F2 proof has unspecified seed sex; provisional match only.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024556.jpg",
+      "position": "full",
+      "name": "Blue Mango",
+      "collectorId": "016",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024557.jpg",
+      "position": "full",
+      "name": "Blue Cali Glue",
+      "collectorId": "002",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024558.jpg",
+      "position": "full",
+      "name": "Cali Glue",
+      "collectorId": "042",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024559.jpg",
+      "position": "R1C1",
+      "name": "6 Thousand Dollar Snake",
+      "collectorId": "001",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024559.jpg",
+      "position": "R1C2",
+      "name": "Blue Cali Glue",
+      "collectorId": "002",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024559.jpg",
+      "position": "R1C3",
+      "name": "Blue Cali Glue",
+      "collectorId": "002",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024559.jpg",
+      "position": "R2C1",
+      "name": "Berry Blue",
+      "collectorId": "005",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024559.jpg",
+      "position": "R2C2",
+      "name": "Zestberry",
+      "collectorId": "007",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024559.jpg",
+      "position": "R2C3",
+      "name": "Blue Frequency",
+      "collectorId": "006",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024559.jpg",
+      "position": "R3C1",
+      "name": "Mighty Mango",
+      "collectorId": "009",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024559.jpg",
+      "position": "R3C2",
+      "name": "Mango Bubbles",
+      "collectorId": "010",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024559.jpg",
+      "position": "R3C3",
+      "name": "Northern Lights Auto",
+      "collectorId": "014",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024560.jpg",
+      "position": "R1C1",
+      "name": "Blue Bubblegum",
+      "collectorId": "003",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024560.jpg",
+      "position": "R1C2",
+      "name": "Blue Bubblegum",
+      "collectorId": "019",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024560.jpg",
+      "position": "R1C3",
+      "name": "Rainbow Bubblegum",
+      "collectorId": "015",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024560.jpg",
+      "position": "R2C1",
+      "name": "Green Poison",
+      "collectorId": "008",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024560.jpg",
+      "position": "R2C2",
+      "name": "Blue Widow",
+      "collectorId": "012",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024560.jpg",
+      "position": "R2C3",
+      "name": "Blue Dream Auto",
+      "collectorId": "013",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024560.jpg",
+      "position": "R3C1",
+      "name": "Original Haze IBL S1",
+      "collectorId": "053",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024560.jpg",
+      "position": "R3C2",
+      "name": "Agent Orange",
+      "collectorId": "059",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024560.jpg",
+      "position": "R3C3",
+      "name": "Cali Orange",
+      "collectorId": "058",
+      "status": "recompose_review_proof",
+      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024561.jpg",
+      "position": "R1C1",
+      "name": "Sour Diesel F2",
+      "collectorId": "043",
+      "status": "hold_exact_edition",
+      "issue": "Printed generation and breeder unsupported; generic name match is not proof of same edition.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024561.jpg",
+      "position": "R1C2",
+      "name": "Lemon Haze S1",
+      "collectorId": null,
+      "status": "hold_unregistered",
+      "issue": "Printed generation and breeder unsupported; generic name match is not proof of same edition.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024561.jpg",
+      "position": "R1C3",
+      "name": "White Widow F1",
+      "collectorId": "022",
+      "status": "hold_exact_edition",
+      "issue": "Printed generation and breeder unsupported; generic name match is not proof of same edition.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024561.jpg",
+      "position": "R2C1",
+      "name": "Purple Kush F2",
+      "collectorId": "080",
+      "status": "hold_exact_edition",
+      "issue": "Printed generation and breeder unsupported; generic name match is not proof of same edition.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024561.jpg",
+      "position": "R2C2",
+      "name": "Gorilla Glue #4 S1",
+      "collectorId": "041",
+      "status": "hold_exact_edition",
+      "issue": "Printed generation and breeder unsupported; generic name match is not proof of same edition.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024561.jpg",
+      "position": "R2C3",
+      "name": "Jack Herer F1",
+      "collectorId": "029",
+      "status": "hold_exact_edition",
+      "issue": "Printed generation and breeder unsupported; generic name match is not proof of same edition.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024561.jpg",
+      "position": "R3C1",
+      "name": "Pineapple Express F2",
+      "collectorId": null,
+      "status": "hold_unregistered",
+      "issue": "Printed generation and breeder unsupported; generic name match is not proof of same edition.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024561.jpg",
+      "position": "R3C2",
+      "name": "Super Silver Haze S1",
+      "collectorId": "055",
+      "status": "hold_exact_edition",
+      "issue": "Printed generation and breeder unsupported; generic name match is not proof of same edition.",
+      "sourceEvidence": "current conversation source image"
+    },
+    {
+      "source": "1000024561.jpg",
+      "position": "R3C3",
+      "name": "Granddaddy Purple F2",
+      "collectorId": "062",
+      "status": "hold_exact_edition",
+      "issue": "Printed generation and breeder unsupported; generic name match is not proof of same edition.",
+      "sourceEvidence": "current conversation source image"
+    }
+  ],
+  "additionalResearch": [
+    {
+      "subject": "Frequency Shift",
+      "finding": "Irie Genetics catalog confirms name",
+      "url": "https://iriegenetics.com/genetics/feminized/frequency-shift/"
+    },
+    {
+      "subject": "Jack Herer",
+      "finding": "Sensi Seeds historical association; F1 edition not established by uploaded image",
+      "url": "https://sensiseeds.com/en/blog/40-years-sensi-seeds/"
+    },
+    {
+      "subject": "Nepal Jam",
+      "finding": "ACE Seeds named release describes Nepalese crossed with Jamaican 85; exact uploaded F1 unverified",
+      "url": "https://www.aceseeds.org/en/seeds/nepal-jam-regular-seeds/"
+    },
+    {
+      "subject": "GG4",
+      "finding": "GG Strains original clone history; S1 producer separately unverified",
+      "url": "https://hightimes.com/strains/gorilla-glue/"
+    },
+    {
+      "subject": "Tropicana Cookies",
+      "finding": "Historical F1 vs later Oni F2 attribution must be distinguished; secondary research",
+      "url": "https://way-wu.com/library/tropicana-cookies"
+    }
+  ]
+}
