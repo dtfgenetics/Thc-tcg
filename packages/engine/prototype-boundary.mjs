@@ -1,5 +1,5 @@
 // M1 / issue #5: server-side trust boundary for the frozen Genesis alpha.
-// Handles are scoped to the match version, not permanent card-instance IDs.
+// Field handles persist for a unit's field stay; other zone handles are version-scoped.
 // Do not expose the private session object or engine exceptions over transport.
 import {createRequire} from 'node:module';
 import {parseCommand} from '../protocol/commands.mjs';
@@ -8,8 +8,22 @@ const g=require('../../vendor/genesis-1.6/engine.js');
 const fail=(ok,code='ILLEGAL_ACTION')=>{if(!ok)throw new Error(code);};
 const validSeat=seat=>seat===0||seat===1;
 const id=(v,seat,zone,i)=>['v'+v,seat,zone,i].join('_');
+// Store identity metadata outside the legacy state. structuredClone preserves
+// these shared unit references together with pending combat references.
+function syncFieldHandles(session){
+ const units=session.state.p.flatMap(p=>p.field);
+ session.fieldHandles=session.fieldHandles.filter(row=>units.includes(row.unit));
+ for(const unit of units)if(!session.fieldHandles.some(row=>row.unit===unit)){
+  fail(Number.isSafeInteger(session.nextFieldHandle)&&session.nextFieldHandle<Number.MAX_SAFE_INTEGER,'IDENTITY_EXHAUSTED');
+  session.fieldHandles.push({unit,handle:'u'+session.nextFieldHandle++});
+ }
+}
+function fieldHandle(session,unit){
+ const row=session.fieldHandles.find(row=>row.unit===unit);
+ fail(row,'INVALID_FIELD_IDENTITY');return row.handle;
+}
 const index=(s,token,seat,zone,items)=>{
- const i=items.findIndex((_,i)=>id(s.version,seat,zone,i)===token);
+ const i=items.findIndex((item,i)=>(zone==='field'?fieldHandle(s,item):id(s.version,seat,zone,i))===token);
  fail(i>=0,'INVALID_TARGET');return i;
 };
 function randomInteger(rng,min,max){
@@ -27,7 +41,7 @@ export function createPrototypeMatch({matchId,decks,eligible=[false,false],rng})
  // Legacy shuffle uses floor(rng()*(i+1)); the deck size and call order are fixed.
  let draws=0;
  const state=g.make(decks,()=>{const bound=g.rules.deckSize-(draws++%(g.rules.deckSize-1));return (randomInteger(rng,0,bound)+0.5)/bound;},eligible);
- return {matchId,version:0,state};
+ return {matchId,version:0,state,fieldHandles:[],nextFieldHandle:1};
 }
 /** Returns a detached, allowlisted seat view. Never sends private state, deck order,
  * RNG, logs, pending ability target or unrevealed enemy card identities.
@@ -40,7 +54,7 @@ export function playerView(session,seat){
   eligible:p.eligible,ascensionUsed:p.used,
   ...(w===seat?{hand:p.hand.map((card,i)=>({handle:id(v,w,'hand',i),cardId:card})),set:p.set.map((card,i)=>({handle:id(v,w,'set',i),cardId:card}))}:{}),
   field:p.field.map((u,i)=>{
-   const publicUnit={handle:id(v,w,'field',i),position:u.pos};
+   const publicUnit={handle:fieldHandle(session,u),position:u.pos};
    if(u.pos==='hidden'&&w!==seat)return publicUnit;
    return {...publicUnit,cardId:u.id,atk:g.stat(s,u,'atk'),def:g.stat(s,u,'def'),ascension:u.ascend,equipment:[...u.eq],attacked:u.attacked,changed:u.changed};
   }),
@@ -49,8 +63,8 @@ export function playerView(session,seat){
  return {matchId,version:v,seat,turn:s.turn,active:s.active,phase:s.phase,result:s.done,players,
   environment:s.environment?{cardId:s.environment.id,owner:s.environment.owner}:null,
   pending:s.pending?{kind:s.pending.kind,priority:s.pending.priority,passes:s.pending.passes,
-   attacker:s.pending.kind==='attack'&&s.p[s.active].field.includes(s.pending.a)?id(v,s.active,'field',s.p[s.active].field.indexOf(s.pending.a)):null,
-   target:s.pending.kind==='attack'&&s.p[1-s.active].field.includes(s.pending.target)?id(v,1-s.active,'field',s.p[1-s.active].field.indexOf(s.pending.target)):null,
+   attacker:s.pending.kind==='attack'&&s.p[s.active].field.includes(s.pending.a)?fieldHandle(session,s.pending.a):null,
+   target:s.pending.kind==='attack'&&s.p[1-s.active].field.includes(s.pending.target)?fieldHandle(session,s.pending.target):null,
    stack:s.pending.stack.map(x=>({kind:x.kind,owner:x.owner,cardId:x.id}))}:null};
 }
 function abilityTarget(session,seat,cardId,token){
@@ -87,7 +101,11 @@ export function applyPrototypeCommand(session,seat,raw,{rng}={}){
     own();const i=hand(),card=p.hand[i];
     const replace=a.replaceId===undefined?-1:index(next,a.replaceId,seat,'field',p.field);
     fail(replace===-1||p.field.length===g.rules.maxActiveStrains);
-    const target=a.position==='hidden'?(fail(a.targetId===undefined,'INVALID_TARGET'),0):abilityTarget(next,seat,card,a.targetId);
+    let target=a.position==='hidden'?(fail(a.targetId===undefined,'INVALID_TARGET'),0):abilityTarget(next,seat,card,a.targetId);
+    if(a.position!=='hidden'&&g.db[card]?.effect==='prism'&&replace>=0&&a.targetId!==undefined){
+     fail(target!==replace,'INVALID_TARGET');
+     if(target>replace)target--;
+    }
     // Validate eligibility before obtaining a die; no client-controlled results.
     let die=0;if(a.ascend){fail(p.eligible&&!p.used&&typeof rng==='function');die=randomInteger(rng,1,g.rules.ascensionDieSides+1);}
     g.deploy(s,i,a.position,die,replace,target);break;
@@ -119,5 +137,5 @@ export function applyPrototypeCommand(session,seat,raw,{rng}={}){
    default:fail(false);
   }
  }catch{throw new Error('ILLEGAL_ACTION');}
- next.version++;return next;
+ syncFieldHandles(next);next.version++;return next;
 }
