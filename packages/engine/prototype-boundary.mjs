@@ -26,7 +26,7 @@ export function createPrototypeMatch({matchId,decks,eligible=[false,false],rng})
  fail(typeof rng==='function','INVALID_SERVER_RNG');
  // Legacy shuffle uses floor(rng()*(i+1)); the deck size and call order are fixed.
  let draws=0;
- const state=g.make(decks,()=>{const bound=g.rules.deckSize-(draws++%(g.rules.deckSize-1));return randomInteger(rng,0,bound)/bound;},eligible);
+ const state=g.make(decks,()=>{const bound=g.rules.deckSize-(draws++%(g.rules.deckSize-1));return (randomInteger(rng,0,bound)+0.5)/bound;},eligible);
  return {matchId,version:0,state};
 }
 /** Returns a detached, allowlisted seat view. Never sends private state, deck order,
