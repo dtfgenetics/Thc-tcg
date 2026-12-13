@@ -8,7 +8,7 @@
     "missingStrainMappings": 116,
     "missingEquipmentMappings": 15,
     "missingPressureMappings": 13,
-    "environmentLandscapeMappings": 28,
+    "environmentLandscapeMappings": 24,
     "originalEmblems": 7
   },
   "sharedAssets": [
@@ -257,42 +257,6 @@
       "mechanic": "Persistent: end of every turn, all active strains accumulate 500 ATK and DEF loss.",
       "artwork": "not_mapped",
       "priority": 2
-    },
-    {
-      "gameplayId": "N03",
-      "collectorId": "ENV-001",
-      "name": "Tropical Paradise",
-      "category": "Environment",
-      "mechanic": "All revealed Tropical strains gain +300 ATK and +100 DEF.",
-      "artwork": "canonical_emblems_available_landscape_not_mapped",
-      "priority": 3
-    },
-    {
-      "gameplayId": "N10",
-      "collectorId": "ENV-002",
-      "name": "Berry Highlands",
-      "category": "Environment",
-      "mechanic": "All revealed Berry strains gain +200 ATK and +200 DEF.",
-      "artwork": "canonical_emblems_available_landscape_not_mapped",
-      "priority": 3
-    },
-    {
-      "gameplayId": "N11",
-      "collectorId": "ENV-003",
-      "name": "Candy Kingdom",
-      "category": "Environment",
-      "mechanic": "All revealed Sweet strains gain +100 ATK and +300 DEF.",
-      "artwork": "canonical_emblems_available_landscape_not_mapped",
-      "priority": 3
-    },
-    {
-      "gameplayId": "N12",
-      "collectorId": "ENV-004",
-      "name": "Gas Wasteland",
-      "category": "Environment",
-      "mechanic": "All revealed Gas strains gain +400 ATK.",
-      "artwork": "canonical_emblems_available_landscape_not_mapped",
-      "priority": 3
     },
     {
       "gameplayId": "N13",
