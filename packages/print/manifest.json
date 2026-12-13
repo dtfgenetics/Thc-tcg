@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "source": {
+    "roster_version": "genesis-140-proposal.10",
+    "roster_blob": "68571acd6ca3c4e8b1d63a0fb903f84387228cde",
+    "issue": 7
+  },
+  "status": "geometry_proofs_not_release_approved",
+  "trim": {
+    "width": 1500,
+    "height": 2100,
+    "ppi": 600,
+    "inches": [
+      2.5,
+      3.5
+    ]
+  },
+  "bleed": {
+    "each_edge": 75,
+    "width": 1650,
+    "height": 2250
+  },
+  "safe_margin": 75,
+  "frames": [
+    {
+      "family": "strain",
+      "path": "packages/print/templates/strain.svg",
+      "approval": "pending_visual_review"
+    },
+    {
+      "family": "environment",
+      "path": "packages/print/templates/environment.svg",
+      "approval": "pending_visual_review"
+    },
+    {
+      "family": "equipment",
+      "path": "packages/print/templates/equipment.svg",
+      "approval": "pending_visual_review"
+    },
+    {
+      "family": "pressure",
+      "path": "packages/print/templates/pressure.svg",
+      "approval": "pending_visual_review"
+    },
+    {
+      "family": "back",
+      "path": "packages/print/templates/back.svg",
+      "approval": "pending_visual_review"
+    }
+  ],
+  "emblems": [
+    {
+      "type": "tropical",
+      "asset": "assets/environment/tropical.png",
+      "sha256": "efa8da0287c3f57af59f56fc4b931e90d40f2a6f5fd62dca090a17a8797d5900",
+      "approval": "original_approved",
+      "remote_bytes": "not_verified"
+    },
+    {
+      "type": "berry",
+      "asset": "assets/environment/berry.png",
+      "sha256": "fb50a4f5fc15efeac05c28584826fdfe48fc2aa1a8831387e34a089932fbe0c5",
+      "approval": "original_approved",
+      "remote_bytes": "not_verified"
+    },
+    {
+      "type": "sweet",
+      "asset": "assets/environment/sweet.png",
+      "sha256": "619170f4b063c1d8161c8ac835ab502d34917307657ef3f95cf199fce370bf4a",
+      "approval": "original_approved",
+      "remote_bytes": "not_verified"
+    },
+    {
+      "type": "gas",
+      "asset": "assets/environment/gas.png",
+      "sha256": "4a7d496dd9ddcf63ae541c2f1a5b25ca03b4642b40a9953a53744538b8e8166a",
+      "approval": "original_approved",
+      "remote_bytes": "not_verified"
+    },
+    {
+      "type": "frost",
+      "asset": "assets/environment/frost.png",
+      "sha256": "4cc692b6184bcd7b454c389d0c3a202bc808972201d29d1822c16d7b4c560529",
+      "approval": "original_approved",
+      "remote_bytes": "not_verified"
+    },
+    {
+      "type": "earth",
+      "asset": "assets/environment/earth.png",
+      "sha256": "8c4a7bd4612c494690a6ab57b6ca19850aedece63b276da055c5a013de7dfa10",
+      "approval": "original_approved",
+      "remote_bytes": "not_verified"
+    },
+    {
+      "type": "forest",
+      "asset": "assets/environment/forest.png",
+      "sha256": "a546e8324219f3560349961ac334412348fac423ab01fb21e3a49b7f4c1e7ea4",
+      "approval": "original_approved",
+      "remote_bytes": "not_verified"
+    }
+  ],
+  "rules": [
+    "Use the exact original PNG bytes; never regenerate emblem graphics.",
+    "No environment emblem on equipment or pressure.",
+    "Strain emblems upper left; Environment emblems central; Chimera equal sizes.",
+    "Do not use unapproved templates as final art. No print release based on export resolution alone."
+  ]
+}

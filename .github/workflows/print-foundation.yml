@@ -1,0 +1,22 @@
+name: Print foundation
+on:
+  pull_request:
+    paths:
+      - 'packages/print/**'
+      - '.github/workflows/print-foundation.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'packages/print/**'
+      - '.github/workflows/print-foundation.yml'
+permissions:
+  contents: read
+jobs:
+  frame-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test packages/print/frame.test.mjs
