@@ -11,7 +11,10 @@
     "registered": 140,
     "historicalAuditRows": 57,
     "currentAppearanceRows": 68,
-    "uniqueCurrentSourceImages": 12
+    "uniqueCurrentSourceImages": 12,
+    "currentRecomposable": 49,
+    "currentHeld": 19,
+    "distinctRecomposableCollectorIds": 24
   },
   "cards": [
     {
@@ -5082,7 +5085,7 @@
       "name": "Mango Bubbles",
       "collectorId": "010",
       "status": "recompose_review_proof",
-      "issue": "Compare every printed field to registry; retain art edition separately; proposed dual types not runtime approval.",
+      "issue": "Incorrect Northern Lights bear reused; review proof substitutes actual supplied Mango Bubbles dragon from 4559 R3C2, original kept.",
       "sourceEvidence": "current conversation source image"
     },
     {
@@ -5107,9 +5110,9 @@
       "source": "1000024555.jpg",
       "position": "full",
       "name": "Blue Mango",
-      "collectorId": "017",
-      "status": "recompose_review_proof",
-      "issue": "Individual F2 proof has unspecified seed sex; provisional match only.",
+      "collectorId": null,
+      "status": "hold_exact_edition",
+      "issue": "F2 standalone has unspecified seed sex; cannot choose 017 Reg versus 086 Fem.",
       "sourceEvidence": "current conversation source image"
     },
     {
