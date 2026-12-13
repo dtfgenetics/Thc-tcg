@@ -1,0 +1,32 @@
+name: Private HTTP transport
+on:
+  pull_request:
+    paths:
+      - 'packages/server/**'
+      - 'packages/engine/**'
+      - 'packages/protocol/**'
+      - 'packages/catalog/**'
+      - 'catalog/**'
+      - 'vendor/genesis-1.6/**'
+      - '.github/workflows/private-http.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'packages/server/**'
+      - 'packages/engine/**'
+      - 'packages/protocol/**'
+      - 'packages/catalog/**'
+      - 'catalog/**'
+      - 'vendor/genesis-1.6/**'
+      - '.github/workflows/private-http.yml'
+permissions:
+  contents: read
+jobs:
+  http-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test packages/server/private-http.test.mjs packages/server/match-service.test.mjs
