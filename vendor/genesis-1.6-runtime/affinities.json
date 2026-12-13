@@ -1,0 +1,34 @@
+[
+  {
+    "id": "berry",
+    "kind": "fictional-game-tag"
+  },
+  {
+    "id": "citrus",
+    "kind": "fictional-game-tag"
+  },
+  {
+    "id": "earth",
+    "kind": "fictional-game-tag"
+  },
+  {
+    "id": "floral",
+    "kind": "fictional-game-tag"
+  },
+  {
+    "id": "forest",
+    "kind": "fictional-game-tag"
+  },
+  {
+    "id": "herbal",
+    "kind": "fictional-game-tag"
+  },
+  {
+    "id": "spice",
+    "kind": "fictional-game-tag"
+  },
+  {
+    "id": "tropical",
+    "kind": "fictional-game-tag"
+  }
+]

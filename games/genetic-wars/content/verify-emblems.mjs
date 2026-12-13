@@ -26,19 +26,29 @@ export function verifyEmblemSet(types,read){
  });
 }
 
-function run(root,bundle){
- const roster=JSON.parse(readFileSync(new URL('../../../docs/genetic-wars/card-roster.json',import.meta.url),'utf8'));
- const byPath=new Map(roster.types.map(t=>[t.asset,t]));
+export function verifyEmblemDirectory(types,root,bundle=false){
+ const byPath=new Map(types.map(t=>[t.asset,t]));
  const base=realpathSync(root);
- return verifyEmblemSet(roster.types,path=>{
+ return verifyEmblemSet(types,path=>{
   const t=byPath.get(path);
-  const name=bundle?'assets/emblems/'+t.id.toLowerCase()+'-'+t.type+'.png':path;
-  const target=resolve(base,name);
-  let stat;try{stat=lstatSync(target);}catch(e){if(e.code==='ENOENT')return undefined;throw e;}
+  // The pinned Genesis 1.6 bundle uses assets/environment/<type>.png.
+  // Older handoff kits used assets/emblems/TYPE-XX-name.png; retain
+  // that fallback only in bundle mode, never replace a bad canonical file.
+  let target=resolve(base,path);
+  let stat;try{stat=lstatSync(target);}catch(e){
+   if(e.code!=='ENOENT')throw e;
+   if(!bundle)return undefined;
+   target=resolve(base,'assets/emblems/'+t.id.toLowerCase()+'-'+t.type+'.png');
+   try{stat=lstatSync(target);}catch(e2){if(e2.code==='ENOENT')return undefined;throw e2;}
+  }
   const inside=relative(base,realpathSync(target));
   if(!stat.isFile()||stat.size<1||stat.size>maxAssetSize||inside==='..'||inside.startsWith('../')||inside.startsWith('..\\')||isAbsolute(inside))throw Error('Invalid emblem file: '+t.id);
   return readFileSync(target);
  });
+}
+function run(root,bundle){
+ const roster=JSON.parse(readFileSync(new URL('../../../docs/genetic-wars/card-roster.json',import.meta.url),'utf8'));
+ return verifyEmblemDirectory(roster.types,root,bundle);
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  const args=process.argv.slice(2);
