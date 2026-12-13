@@ -1,0 +1,14 @@
+{
+  "name": "genetic-wars-genesis",
+  "version": "1.6.0-alpha.1",
+  "private": true,
+  "scripts": {
+    "test": "node expand-environments.js --check && node sync-genesis-expansion.js --check && node sync-environments.js --check && node test.js && node canonical-environment.test.js && node verify.js && node validate-contract.js && node genesis-match.test.js && node balance-audit.js",
+    "build": "node build.js",
+    "check": "npm test && npm run build",
+    "balance": "node balance-audit.js --write"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
