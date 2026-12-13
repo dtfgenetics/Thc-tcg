@@ -1,0 +1,5372 @@
+{
+  "version": 1,
+  "scope": "Additive review queue; not unique identities, released cards or actual image migration",
+  "sources": [
+    {
+      "ref": "catalog/full-collection-reconciliation",
+      "path": "catalog/full-collection-reconciliation-20261213.json",
+      "blob": "a47d146cbb4dedf9d91757f181d9437d6b349cfc"
+    },
+    {
+      "ref": "catalog/magic-trap-intake-20261213",
+      "path": "catalog/intake/2026-12-13-master-review/latest-36.json",
+      "blob": "18c916f8986af913ac0a3b095b70dbe399f8d498"
+    },
+    {
+      "ref": "catalog/magic-trap-intake-20261213",
+      "path": "catalog/intake/2026-12-13-magic-trap/manifest.json",
+      "blob": "78829f1a771553f75bfb19a10db5f3c1d4c16d93"
+    },
+    {
+      "ref": "catalog/magic-trap-intake-20261213",
+      "path": "catalog/intake/2026-12-13-expansion-144-197/manifest.json",
+      "blob": "3ee2d86df9cd09877ee7269ed871eba77a54c90b"
+    },
+    {
+      "ref": "catalog/submitted-artwork-intake-20261213",
+      "path": "catalog/submitted-groups.tsv",
+      "blob": "9e939f51a328770a16f78bd4c5c686d822187aa8"
+    },
+    {
+      "ref": "main",
+      "path": "vendor/genesis-1.6/cards.json",
+      "blob": "88c50734f5aff9036d74ea195002f3df0a1e7aaa"
+    }
+  ],
+  "counts": {
+    "appearances": 414,
+    "printedIdCollisionGroups": 59,
+    "multipleIdNameGroups": 33,
+    "expansionStrainAppearances": 90,
+    "legacyCandidateMatches": 49,
+    "statConflictAppearances": 43,
+    "evidenceSubjects": 11
+  },
+  "policy": [
+    "Same name or same number is not proof of identity.",
+    "Exact repeated names across generations are not merged.",
+    "Unverified or disputed pedigree and generation remain held.",
+    "Retain seven canonical game types and no runtime changes; proposed secondary types need owner approval."
+  ],
+  "printedIdCollisions": [
+    {
+      "key": "magic|MAG-018",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4508",
+          "slot": 4,
+          "id": "MAG-018",
+          "name": "Combustion Surge",
+          "category": "magic"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4514",
+          "slot": 4,
+          "id": "MAG-018",
+          "name": "Combustion Surge",
+          "category": "magic"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4509",
+          "slot": 3,
+          "id": "MAG-018",
+          "name": "Root Network",
+          "category": "magic"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4513",
+          "slot": 3,
+          "id": "MAG-018",
+          "name": "Root Network",
+          "category": "magic"
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-032",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4516",
+          "slot": 2,
+          "id": "MAG-032",
+          "name": "Berry Harvest",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024534.jpg",
+          "slot": 2,
+          "id": "MAG-032",
+          "name": "Nitrogen Surge",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-033",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4516",
+          "slot": 3,
+          "id": "MAG-033",
+          "name": "Caramelize",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024534.jpg",
+          "slot": 3,
+          "id": "MAG-033",
+          "name": "Photosynthetic Booster",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-034",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4516",
+          "slot": 4,
+          "id": "MAG-034",
+          "name": "Octane Boost",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024534.jpg",
+          "slot": 4,
+          "id": "MAG-034",
+          "name": "Enzyme Catalyst",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-035",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4516",
+          "slot": 5,
+          "id": "MAG-035",
+          "name": "Glacial Infusion",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024534.jpg",
+          "slot": 5,
+          "id": "MAG-035",
+          "name": "Spore Dispersal",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-025",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4516",
+          "slot": 6,
+          "id": "TRP-025",
+          "name": "Quicksand Pit",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024534.jpg",
+          "slot": 7,
+          "id": "TRP-025",
+          "name": "Bramble Barrier",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-026",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4516",
+          "slot": 7,
+          "id": "TRP-026",
+          "name": "Canopy Snare",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024534.jpg",
+          "slot": 8,
+          "id": "TRP-026",
+          "name": "Venomous Miasma",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-027",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4516",
+          "slot": 8,
+          "id": "TRP-027",
+          "name": "Sugar Crash",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024534.jpg",
+          "slot": 9,
+          "id": "TRP-027",
+          "name": "Deep Root Trap",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-028",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4516",
+          "slot": 9,
+          "id": "TRP-028",
+          "name": "Backfire Blast",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024535.jpg",
+          "slot": 16,
+          "id": "TRP-028",
+          "name": "Briar Snare",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-036",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4517",
+          "slot": 1,
+          "id": "MAG-036",
+          "name": "Terpene Distillate",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024534.jpg",
+          "slot": 6,
+          "id": "MAG-036",
+          "name": "Genetic Resequence",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-037",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4517",
+          "slot": 2,
+          "id": "MAG-037",
+          "name": "Canopy Overgrowth",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024535.jpg",
+          "slot": 10,
+          "id": "MAG-037",
+          "name": "Sapphire Resin",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-038",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4517",
+          "slot": 3,
+          "id": "MAG-038",
+          "name": "Tectonic Shift",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024535.jpg",
+          "slot": 11,
+          "id": "MAG-038",
+          "name": "Wildfire Bloom",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-039",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4517",
+          "slot": 4,
+          "id": "MAG-039",
+          "name": "Monsoon Surge",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024535.jpg",
+          "slot": 12,
+          "id": "MAG-039",
+          "name": "Solar Prism",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-040",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4517",
+          "slot": 5,
+          "id": "MAG-040",
+          "name": "Crystal Synergy",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024535.jpg",
+          "slot": 13,
+          "id": "MAG-040",
+          "name": "Fungal Symbiosis",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-029",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4517",
+          "slot": 6,
+          "id": "TRP-029",
+          "name": "Frost Shatter",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024535.jpg",
+          "slot": 17,
+          "id": "TRP-029",
+          "name": "Cryo Shatter",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-030",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4517",
+          "slot": 7,
+          "id": "TRP-030",
+          "name": "Fumes Ignition",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024535.jpg",
+          "slot": 18,
+          "id": "TRP-030",
+          "name": "Toxic Spore Trap",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-031",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4517",
+          "slot": 8,
+          "id": "TRP-031",
+          "name": "Venomous Thorns",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024536.jpg",
+          "slot": 25,
+          "id": "TRP-031",
+          "name": "Thorn Wall",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-032",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4517",
+          "slot": 9,
+          "id": "TRP-032",
+          "name": "Static Backlash",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024536.jpg",
+          "slot": 26,
+          "id": "TRP-032",
+          "name": "Frost Prison",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-041",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4518",
+          "slot": 1,
+          "id": "MAG-041",
+          "name": "Mycorrhizal Web",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024535.jpg",
+          "slot": 14,
+          "id": "MAG-041",
+          "name": "Thermal Distiller",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-042",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4518",
+          "slot": 2,
+          "id": "MAG-042",
+          "name": "Liquid Nitrogen",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024535.jpg",
+          "slot": 15,
+          "id": "MAG-042",
+          "name": "Ember Spore",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-043",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4518",
+          "slot": 3,
+          "id": "MAG-043",
+          "name": "Sour Catalyst",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024536.jpg",
+          "slot": 19,
+          "id": "MAG-043",
+          "name": "Nectar Overload",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-044",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4518",
+          "slot": 4,
+          "id": "MAG-044",
+          "name": "High Octane Refinery",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024536.jpg",
+          "slot": 20,
+          "id": "MAG-044",
+          "name": "Subterranean Mycelium",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-045",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4518",
+          "slot": 5,
+          "id": "MAG-045",
+          "name": "Sunset Pollination",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024536.jpg",
+          "slot": 21,
+          "id": "MAG-045",
+          "name": "Glacial Pulse",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-033",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4518",
+          "slot": 6,
+          "id": "TRP-033",
+          "name": "Resin Overload",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024536.jpg",
+          "slot": 27,
+          "id": "TRP-033",
+          "name": "Acid Corrosion",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-034",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4518",
+          "slot": 7,
+          "id": "TRP-034",
+          "name": "Blackout Spores",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024537.jpg",
+          "slot": 34,
+          "id": "TRP-034",
+          "name": "Root Lock",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-035",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4518",
+          "slot": 8,
+          "id": "TRP-035",
+          "name": "Subzero Snare",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024537.jpg",
+          "slot": 35,
+          "id": "TRP-035",
+          "name": "Blizzard Gust",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-036",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4518",
+          "slot": 9,
+          "id": "TRP-036",
+          "name": "Combustion Trap",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024537.jpg",
+          "slot": 36,
+          "id": "TRP-036",
+          "name": "Venom Barrier",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-046",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4519",
+          "slot": 1,
+          "id": "MAG-046",
+          "name": "Bio-Dome Overgrowth",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024536.jpg",
+          "slot": 22,
+          "id": "MAG-046",
+          "name": "Chlorophyll Surge",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-047",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4519",
+          "slot": 2,
+          "id": "MAG-047",
+          "name": "Crystal Solvent",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024536.jpg",
+          "slot": 23,
+          "id": "MAG-047",
+          "name": "Vapor Condensate",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-048",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4519",
+          "slot": 3,
+          "id": "MAG-048",
+          "name": "Solar Flare Infusion",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024536.jpg",
+          "slot": 24,
+          "id": "MAG-048",
+          "name": "Solar Flare Pulse",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-049",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4519",
+          "slot": 4,
+          "id": "MAG-049",
+          "name": "Sweet Nectar Rejuvenation",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024537.jpg",
+          "slot": 28,
+          "id": "MAG-049",
+          "name": "Berry Extract",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "magic|MAG-050",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4519",
+          "slot": 5,
+          "id": "MAG-050",
+          "name": "Apex Hybridization",
+          "category": "magic"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024537.jpg",
+          "slot": 29,
+          "id": "MAG-050",
+          "name": "Magma Core",
+          "category": "magic",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-037",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4519",
+          "slot": 6,
+          "id": "TRP-037",
+          "name": "Glacial Lockdown",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024538.jpg",
+          "slot": 43,
+          "id": "TRP-037",
+          "name": "Bramble Ambush",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-038",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4519",
+          "slot": 7,
+          "id": "TRP-038",
+          "name": "Toxic Spore Burst",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024538.jpg",
+          "slot": 44,
+          "id": "TRP-038",
+          "name": "Permafrost Trap",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-039",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4519",
+          "slot": 8,
+          "id": "TRP-039",
+          "name": "Ignition Overload",
+          "category": "trap"
+        },
+        {
+          "source": "magic-trap",
+          "sheet": "original-sheets/1000024538.jpg",
+          "slot": 45,
+          "id": "TRP-039",
+          "name": "Spore Contagion",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "trap|TRP-040",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4519",
+          "slot": 9,
+          "id": "TRP-040",
+          "name": "Sugar Rush Rebound",
+          "category": "trap"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024539.jpg",
+          "slot": 7,
+          "id": "TRP-040",
+          "name": "Briar Barrier",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "strain|026",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4520",
+          "slot": 1,
+          "id": "026",
+          "name": "Tangie",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4521",
+          "slot": 1,
+          "id": "026",
+          "name": "Tangie",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 3,
+          "id": "026",
+          "name": "White Widow F1",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "frost",
+            "earth"
+          ],
+          "atk": 2200,
+          "def": 2200
+        }
+      ]
+    },
+    {
+      "key": "strain|027",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4520",
+          "slot": 2,
+          "id": "027",
+          "name": "Super Lemon Haze",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4521",
+          "slot": 2,
+          "id": "027",
+          "name": "Super Lemon Haze",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 4,
+          "id": "027",
+          "name": "Purple Kush F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "earth",
+            "berry"
+          ],
+          "atk": 2100,
+          "def": 2400
+        }
+      ]
+    },
+    {
+      "key": "strain|028",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4520",
+          "slot": 3,
+          "id": "028",
+          "name": "Pineapple Express",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4521",
+          "slot": 3,
+          "id": "028",
+          "name": "Pineapple Express",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 5,
+          "id": "028",
+          "name": "Gorilla Glue #4 S1",
+          "category": "strain",
+          "generation": "S1",
+          "types": [
+            "gas",
+            "earth"
+          ],
+          "atk": 2600,
+          "def": 1700
+        }
+      ]
+    },
+    {
+      "key": "strain|029",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4520",
+          "slot": 4,
+          "id": "029",
+          "name": "Maui Wowie",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4521",
+          "slot": 4,
+          "id": "029",
+          "name": "Maui Wowie",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 6,
+          "id": "029",
+          "name": "Jack Herer F1",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "forest"
+          ],
+          "atk": 2400,
+          "def": 2000
+        }
+      ]
+    },
+    {
+      "key": "strain|030",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4520",
+          "slot": 5,
+          "id": "030",
+          "name": "Blueberry",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4521",
+          "slot": 5,
+          "id": "030",
+          "name": "Blueberry",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 7,
+          "id": "030",
+          "name": "Pineapple Express F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "tropical"
+          ],
+          "atk": 2500,
+          "def": 1800
+        }
+      ]
+    },
+    {
+      "key": "strain|031",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4520",
+          "slot": 6,
+          "id": "031",
+          "name": "Strawberry Cough",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4521",
+          "slot": 6,
+          "id": "031",
+          "name": "Strawberry Cough",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 8,
+          "id": "031",
+          "name": "Super Silver Haze S1",
+          "category": "strain",
+          "generation": "S1",
+          "types": [
+            "forest",
+            "frost"
+          ],
+          "atk": 2300,
+          "def": 2100
+        }
+      ]
+    },
+    {
+      "key": "strain|032",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4520",
+          "slot": 7,
+          "id": "032",
+          "name": "Purple Punch",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4521",
+          "slot": 7,
+          "id": "032",
+          "name": "Purple Punch",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 9,
+          "id": "032",
+          "name": "Granddaddy Purple F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "berry",
+            "sweet"
+          ],
+          "atk": 2200,
+          "def": 2500
+        }
+      ]
+    },
+    {
+      "key": "strain|044",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 1,
+          "id": "044",
+          "name": "Slurricane",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 3,
+          "id": "044",
+          "name": "Bubblegum Kush F1",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "sweet"
+          ],
+          "atk": 2100,
+          "def": 2400
+        }
+      ]
+    },
+    {
+      "key": "strain|045",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 2,
+          "id": "045",
+          "name": "Ice Cream Cake",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 4,
+          "id": "045",
+          "name": "Chocolope F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "sweet"
+          ],
+          "atk": 2400,
+          "def": 1900
+        }
+      ]
+    },
+    {
+      "key": "strain|046",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 3,
+          "id": "046",
+          "name": "Hindu Kush",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 5,
+          "id": "046",
+          "name": "Durban Poison F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "forest"
+          ],
+          "atk": 2300,
+          "def": 2000
+        }
+      ]
+    },
+    {
+      "key": "strain|047",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 4,
+          "id": "047",
+          "name": "Bubba Kush",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 6,
+          "id": "047",
+          "name": "Green Crack F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "tropical"
+          ],
+          "atk": 2600,
+          "def": 1700
+        }
+      ]
+    },
+    {
+      "key": "strain|048",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 5,
+          "id": "048",
+          "name": "Afghani #1",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 7,
+          "id": "048",
+          "name": "AK-47 F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "earth"
+          ],
+          "atk": 2400,
+          "def": 2100
+        }
+      ]
+    },
+    {
+      "key": "strain|049",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 6,
+          "id": "049",
+          "name": "Granddaddy Purple",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 8,
+          "id": "049",
+          "name": "White Rhino F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "frost"
+          ],
+          "atk": 2200,
+          "def": 2500
+        }
+      ]
+    },
+    {
+      "key": "strain|050",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 7,
+          "id": "050",
+          "name": "Jack Herer",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 9,
+          "id": "050",
+          "name": "Strawberry Cough F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "berry"
+          ],
+          "atk": 2300,
+          "def": 2100
+        }
+      ]
+    },
+    {
+      "key": "strain|062",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4523",
+          "slot": 1,
+          "id": "062",
+          "name": "Dosidos",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4525",
+          "slot": 3,
+          "id": "062",
+          "name": "Star Dawg",
+          "category": "strain"
+        }
+      ]
+    },
+    {
+      "key": "strain|075",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4524",
+          "slot": 5,
+          "id": "075",
+          "name": "Strawberry Guava",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4525",
+          "slot": 5,
+          "id": "075",
+          "name": "White Fire OG",
+          "category": "strain"
+        }
+      ]
+    },
+    {
+      "key": "strain|003",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4531",
+          "slot": 1,
+          "id": "003",
+          "name": "6 Thousand Dollar Snake",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4531",
+          "slot": 4,
+          "id": "003",
+          "name": "Blue Bubblegum",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4382",
+          "slot": 1,
+          "id": "003",
+          "name": "Blue Bubblegum",
+          "category": "strain"
+        }
+      ]
+    },
+    {
+      "key": "strain|004",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4531",
+          "slot": 5,
+          "id": "004",
+          "name": "Blue Mango",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4532",
+          "slot": 1,
+          "id": "004",
+          "name": "Blue Mango",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4532",
+          "slot": 4,
+          "id": "004",
+          "name": "Blue Mango F1",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4386",
+          "slot": 1,
+          "id": "004",
+          "name": "Blue Mango",
+          "category": "strain"
+        }
+      ]
+    },
+    {
+      "key": "strain|018",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4532",
+          "slot": 5,
+          "id": "018",
+          "name": "Blue Mango F4",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024560.jpg",
+          "slot": 4,
+          "id": "018",
+          "name": "Green Poison F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "gas",
+            "earth"
+          ],
+          "atk": 2300,
+          "def": 1900
+        }
+      ]
+    },
+    {
+      "key": "strain|024",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4532",
+          "slot": 6,
+          "id": "024",
+          "name": "Frequency Shift",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 1,
+          "id": "024",
+          "name": "Sour Diesel F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "gas"
+          ],
+          "atk": 2400,
+          "def": 1800
+        }
+      ]
+    },
+    {
+      "key": "strain|025",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4532",
+          "slot": 8,
+          "id": "025",
+          "name": "Blueberry Butcher",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 2,
+          "id": "025",
+          "name": "Lemon Haze S1",
+          "category": "strain",
+          "generation": "S1",
+          "types": [
+            "sweet",
+            "forest"
+          ],
+          "atk": 2300,
+          "def": 1900
+        }
+      ]
+    },
+    {
+      "key": "strain|016",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4532",
+          "slot": 9,
+          "id": "016",
+          "name": "Blue Mango F1",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024560.jpg",
+          "slot": 2,
+          "id": "016",
+          "name": "Blue Bubblegum F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "berry",
+            "sweet"
+          ],
+          "atk": 2100,
+          "def": 2100
+        }
+      ]
+    },
+    {
+      "key": "strain|187",
+      "disposition": "hold_number_reconciliation",
+      "appearances": [
+        {
+          "source": "expansion",
+          "sheet": "1000024544.jpg",
+          "slot": 5,
+          "id": "187",
+          "name": "Gelato #41",
+          "category": "strain",
+          "generation": "Clone",
+          "types": [
+            "sweet",
+            "frost"
+          ],
+          "atk": 2500,
+          "def": 2200
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024547.jpg",
+          "slot": 8,
+          "id": "187",
+          "name": "Tangie",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "tropical",
+            "sweet"
+          ],
+          "atk": 2400,
+          "def": 2000
+        }
+      ]
+    }
+  ],
+  "multipleIdNameCandidates": [
+    {
+      "key": "magic|sugarrush",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4507",
+          "slot": 4,
+          "id": "MAG-004",
+          "name": "Sugar Rush",
+          "category": "magic"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4515",
+          "slot": 4,
+          "id": "MAG-004",
+          "name": "Sugar Rush",
+          "category": "magic"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4510",
+          "slot": 4,
+          "id": "MAG-024",
+          "name": "Sugar Rush",
+          "category": "magic"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4512",
+          "slot": 4,
+          "id": "MAG-024",
+          "name": "Sugar Rush",
+          "category": "magic"
+        }
+      ]
+    },
+    {
+      "key": "trap|thornambush",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4511",
+          "slot": 6,
+          "id": "TRP-021",
+          "name": "Thorn Ambush",
+          "category": "trap"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024542.jpg",
+          "slot": 7,
+          "id": "TRP-049",
+          "name": "Thorn Ambush",
+          "category": "trap",
+          "generation": null,
+          "types": null,
+          "atk": null,
+          "def": null
+        }
+      ]
+    },
+    {
+      "key": "strain|tangie",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4520",
+          "slot": 1,
+          "id": "026",
+          "name": "Tangie",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4521",
+          "slot": 1,
+          "id": "026",
+          "name": "Tangie",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024547.jpg",
+          "slot": 8,
+          "id": "187",
+          "name": "Tangie",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "tropical",
+            "sweet"
+          ],
+          "atk": 2400,
+          "def": 2000
+        }
+      ]
+    },
+    {
+      "key": "strain|superlemonhaze",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4520",
+          "slot": 2,
+          "id": "027",
+          "name": "Super Lemon Haze",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4521",
+          "slot": 2,
+          "id": "027",
+          "name": "Super Lemon Haze",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 2,
+          "id": "043",
+          "name": "Super Lemon Haze F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "tropical"
+          ],
+          "atk": 2500,
+          "def": 1800
+        }
+      ]
+    },
+    {
+      "key": "strain|pineappleexpress",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4520",
+          "slot": 3,
+          "id": "028",
+          "name": "Pineapple Express",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4521",
+          "slot": 3,
+          "id": "028",
+          "name": "Pineapple Express",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 7,
+          "id": "030",
+          "name": "Pineapple Express F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "tropical"
+          ],
+          "atk": 2500,
+          "def": 1800
+        }
+      ]
+    },
+    {
+      "key": "strain|blueberry",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4520",
+          "slot": 5,
+          "id": "030",
+          "name": "Blueberry",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4521",
+          "slot": 5,
+          "id": "030",
+          "name": "Blueberry",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024547.jpg",
+          "slot": 4,
+          "id": "183",
+          "name": "Blueberry",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "berry",
+            "earth"
+          ],
+          "atk": 2200,
+          "def": 2300
+        }
+      ]
+    },
+    {
+      "key": "strain|strawberrycough",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4520",
+          "slot": 6,
+          "id": "031",
+          "name": "Strawberry Cough",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4521",
+          "slot": 6,
+          "id": "031",
+          "name": "Strawberry Cough",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 9,
+          "id": "050",
+          "name": "Strawberry Cough F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "berry"
+          ],
+          "atk": 2300,
+          "def": 2100
+        }
+      ]
+    },
+    {
+      "key": "strain|slurricane",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 1,
+          "id": "044",
+          "name": "Slurricane",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024543.jpg",
+          "slot": 6,
+          "id": "149",
+          "name": "Slurricane",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "berry",
+            "sweet"
+          ],
+          "atk": 2500,
+          "def": 2400
+        }
+      ]
+    },
+    {
+      "key": "strain|hindukush",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 3,
+          "id": "046",
+          "name": "Hindu Kush",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024548.jpg",
+          "slot": 5,
+          "id": "193",
+          "name": "Hindu Kush",
+          "category": "strain",
+          "generation": "IBL Landrace",
+          "types": [
+            "earth",
+            "frost"
+          ],
+          "atk": 2100,
+          "def": 2700
+        }
+      ]
+    },
+    {
+      "key": "strain|bubbakush",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 4,
+          "id": "047",
+          "name": "Bubba Kush",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024546.jpg",
+          "slot": 7,
+          "id": "177",
+          "name": "Bubba Kush",
+          "category": "strain",
+          "generation": "Clone",
+          "types": [
+            "earth",
+            "frost"
+          ],
+          "atk": 2100,
+          "def": 2600
+        }
+      ]
+    },
+    {
+      "key": "strain|afghani1",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 5,
+          "id": "048",
+          "name": "Afghani #1",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024548.jpg",
+          "slot": 7,
+          "id": "195",
+          "name": "Afghani #1",
+          "category": "strain",
+          "generation": "IBL Landrace",
+          "types": [
+            "earth",
+            "gas"
+          ],
+          "atk": 2000,
+          "def": 2700
+        }
+      ]
+    },
+    {
+      "key": "strain|granddaddypurple",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 6,
+          "id": "049",
+          "name": "Granddaddy Purple",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024546.jpg",
+          "slot": 6,
+          "id": "176",
+          "name": "Granddaddy Purple",
+          "category": "strain",
+          "generation": "Clone",
+          "types": [
+            "berry",
+            "earth"
+          ],
+          "atk": 2300,
+          "def": 2500
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 9,
+          "id": "032",
+          "name": "Granddaddy Purple F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "berry",
+            "sweet"
+          ],
+          "atk": 2200,
+          "def": 2500
+        }
+      ]
+    },
+    {
+      "key": "strain|jackherer",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 7,
+          "id": "050",
+          "name": "Jack Herer",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024543.jpg",
+          "slot": 7,
+          "id": "150",
+          "name": "Jack Herer",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "forest",
+            "earth"
+          ],
+          "atk": 2400,
+          "def": 2300
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 6,
+          "id": "029",
+          "name": "Jack Herer F1",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "forest"
+          ],
+          "atk": 2400,
+          "def": 2000
+        }
+      ]
+    },
+    {
+      "key": "strain|durbanpoison",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 8,
+          "id": "051",
+          "name": "Durban Poison",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024548.jpg",
+          "slot": 6,
+          "id": "194",
+          "name": "Durban Poison",
+          "category": "strain",
+          "generation": "IBL Landrace",
+          "types": [
+            "forest",
+            "sweet"
+          ],
+          "atk": 2500,
+          "def": 1900
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 5,
+          "id": "046",
+          "name": "Durban Poison F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "forest"
+          ],
+          "atk": 2300,
+          "def": 2000
+        }
+      ]
+    },
+    {
+      "key": "strain|trainwreck",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4522",
+          "slot": 9,
+          "id": "052",
+          "name": "Trainwreck",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024546.jpg",
+          "slot": 8,
+          "id": "178",
+          "name": "Trainwreck",
+          "category": "strain",
+          "generation": "Clone",
+          "types": [
+            "forest",
+            "gas"
+          ],
+          "atk": 2500,
+          "def": 1900
+        }
+      ]
+    },
+    {
+      "key": "strain|dosidos",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4523",
+          "slot": 1,
+          "id": "062",
+          "name": "Dosidos",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4528",
+          "slot": 6,
+          "id": "130",
+          "name": "Do-Si-Dos",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024548.jpg",
+          "slot": 2,
+          "id": "190",
+          "name": "Do-Si-Dos",
+          "category": "strain",
+          "generation": "Clone",
+          "types": [
+            "sweet",
+            "earth"
+          ],
+          "atk": 2500,
+          "def": 2300
+        }
+      ]
+    },
+    {
+      "key": "strain|applesbananas",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4523",
+          "slot": 2,
+          "id": "063",
+          "name": "Apples & Bananas",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024544.jpg",
+          "slot": 6,
+          "id": "158",
+          "name": "Apples & Bananas",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "tropical",
+            "gas"
+          ],
+          "atk": 2500,
+          "def": 2100
+        }
+      ]
+    },
+    {
+      "key": "strain|amnesiahaze",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4523",
+          "slot": 4,
+          "id": "065",
+          "name": "Amnesia Haze",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024547.jpg",
+          "slot": 3,
+          "id": "182",
+          "name": "Amnesia Haze",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "tropical",
+            "forest"
+          ],
+          "atk": 2400,
+          "def": 2000
+        }
+      ]
+    },
+    {
+      "key": "strain|permanentmarker",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4523",
+          "slot": 6,
+          "id": "067",
+          "name": "Permanent Marker",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024544.jpg",
+          "slot": 1,
+          "id": "153",
+          "name": "Permanent Marker",
+          "category": "strain",
+          "generation": "Clone",
+          "types": [
+            "gas",
+            "sweet"
+          ],
+          "atk": 2600,
+          "def": 2100
+        }
+      ]
+    },
+    {
+      "key": "strain|skywalkerog",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4527",
+          "slot": 1,
+          "id": "098",
+          "name": "Skywalker OG",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024548.jpg",
+          "slot": 3,
+          "id": "191",
+          "name": "Skywalker OG",
+          "category": "strain",
+          "generation": "Clone",
+          "types": [
+            "gas",
+            "frost"
+          ],
+          "atk": 2500,
+          "def": 2200
+        }
+      ]
+    },
+    {
+      "key": "strain|supersilverhaze",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4527",
+          "slot": 8,
+          "id": "105",
+          "name": "Super Silver Haze",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024547.jpg",
+          "slot": 1,
+          "id": "180",
+          "name": "Super Silver Haze",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "forest",
+            "frost"
+          ],
+          "atk": 2500,
+          "def": 2100
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 8,
+          "id": "031",
+          "name": "Super Silver Haze S1",
+          "category": "strain",
+          "generation": "S1",
+          "types": [
+            "forest",
+            "frost"
+          ],
+          "atk": 2300,
+          "def": 2100
+        }
+      ]
+    },
+    {
+      "key": "strain|mac1",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4528",
+          "slot": 1,
+          "id": "125",
+          "name": "MAC 1",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024543.jpg",
+          "slot": 5,
+          "id": "148",
+          "name": "MAC 1",
+          "category": "strain",
+          "generation": "Clone",
+          "types": [
+            "gas",
+            "frost"
+          ],
+          "atk": 2600,
+          "def": 2200
+        }
+      ]
+    },
+    {
+      "key": "strain|cherrypie",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4528",
+          "slot": 5,
+          "id": "129",
+          "name": "Cherry Pie",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024548.jpg",
+          "slot": 1,
+          "id": "189",
+          "name": "Cherry Pie",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "berry",
+            "sweet"
+          ],
+          "atk": 2300,
+          "def": 2200
+        }
+      ]
+    },
+    {
+      "key": "strain|forbiddenfruit",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4528",
+          "slot": 8,
+          "id": "132",
+          "name": "Forbidden Fruit",
+          "category": "strain"
+        },
+        {
+          "source": "expansion",
+          "sheet": "1000024543.jpg",
+          "slot": 9,
+          "id": "152",
+          "name": "Forbidden Fruit",
+          "category": "strain",
+          "generation": "Clone",
+          "types": [
+            "tropical",
+            "berry"
+          ],
+          "atk": 2500,
+          "def": 2100
+        }
+      ]
+    },
+    {
+      "key": "strain|6thousanddollarsnake",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4531",
+          "slot": 1,
+          "id": "003",
+          "name": "6 Thousand Dollar Snake",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4381",
+          "slot": 1,
+          "id": "001",
+          "name": "6 Thousand Dollar Snake",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024559.jpg",
+          "slot": 1,
+          "id": "001",
+          "name": "6 Thousand Dollar Snake",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "gas",
+            "earth"
+          ],
+          "atk": 2400,
+          "def": 1800
+        }
+      ]
+    },
+    {
+      "key": "strain|bluebubblegum",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4531",
+          "slot": 4,
+          "id": "003",
+          "name": "Blue Bubblegum",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4382",
+          "slot": 1,
+          "id": "003",
+          "name": "Blue Bubblegum",
+          "category": "strain"
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024560.jpg",
+          "slot": 1,
+          "id": "015",
+          "name": "Blue Bubblegum F1",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "berry",
+            "sweet"
+          ],
+          "atk": 2200,
+          "def": 2000
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024560.jpg",
+          "slot": 2,
+          "id": "016",
+          "name": "Blue Bubblegum F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "berry",
+            "sweet"
+          ],
+          "atk": 2100,
+          "def": 2100
+        }
+      ]
+    },
+    {
+      "key": "strain|bluemango",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "earlier",
+          "sheet": "4531",
+          "slot": 5,
+          "id": "004",
+          "name": "Blue Mango",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4532",
+          "slot": 1,
+          "id": "004",
+          "name": "Blue Mango",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4532",
+          "slot": 4,
+          "id": "004",
+          "name": "Blue Mango F1",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4532",
+          "slot": 5,
+          "id": "018",
+          "name": "Blue Mango F4",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4532",
+          "slot": 9,
+          "id": "016",
+          "name": "Blue Mango F1",
+          "category": "strain"
+        },
+        {
+          "source": "earlier",
+          "sheet": "4386",
+          "slot": 1,
+          "id": "004",
+          "name": "Blue Mango",
+          "category": "strain"
+        }
+      ]
+    },
+    {
+      "key": "strain|sourdiesel",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "expansion",
+          "sheet": "1000024543.jpg",
+          "slot": 1,
+          "id": "144",
+          "name": "Sour Diesel",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "gas",
+            "earth"
+          ],
+          "atk": 2600,
+          "def": 2100
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 1,
+          "id": "024",
+          "name": "Sour Diesel F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "gas"
+          ],
+          "atk": 2400,
+          "def": 1800
+        }
+      ]
+    },
+    {
+      "key": "strain|gorillaglue4",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "expansion",
+          "sheet": "1000024543.jpg",
+          "slot": 3,
+          "id": "146",
+          "name": "Gorilla Glue #4",
+          "category": "strain",
+          "generation": "Clone",
+          "types": [
+            "gas",
+            "earth"
+          ],
+          "atk": 2700,
+          "def": 2000
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 5,
+          "id": "028",
+          "name": "Gorilla Glue #4 S1",
+          "category": "strain",
+          "generation": "S1",
+          "types": [
+            "gas",
+            "earth"
+          ],
+          "atk": 2600,
+          "def": 1700
+        }
+      ]
+    },
+    {
+      "key": "strain|whitewidow",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "expansion",
+          "sheet": "1000024543.jpg",
+          "slot": 8,
+          "id": "151",
+          "name": "White Widow",
+          "category": "strain",
+          "generation": "IBL Landrace",
+          "types": [
+            "earth",
+            "frost"
+          ],
+          "atk": 2400,
+          "def": 2500
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024561.jpg",
+          "slot": 3,
+          "id": "026",
+          "name": "White Widow F1",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "frost",
+            "earth"
+          ],
+          "atk": 2200,
+          "def": 2200
+        }
+      ]
+    },
+    {
+      "key": "strain|ak47",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "expansion",
+          "sheet": "1000024546.jpg",
+          "slot": 9,
+          "id": "179",
+          "name": "AK-47",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "forest",
+            "earth"
+          ],
+          "atk": 2400,
+          "def": 2100
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 7,
+          "id": "048",
+          "name": "AK-47 F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "earth"
+          ],
+          "atk": 2400,
+          "def": 2100
+        }
+      ]
+    },
+    {
+      "key": "strain|whiterhino",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "expansion",
+          "sheet": "1000024547.jpg",
+          "slot": 2,
+          "id": "181",
+          "name": "White Rhino",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "earth",
+            "frost"
+          ],
+          "atk": 2300,
+          "def": 2600
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 8,
+          "id": "049",
+          "name": "White Rhino F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "frost"
+          ],
+          "atk": 2200,
+          "def": 2500
+        }
+      ]
+    },
+    {
+      "key": "strain|chocolope",
+      "disposition": "candidate_only_not_identity",
+      "appearances": [
+        {
+          "source": "expansion",
+          "sheet": "1000024547.jpg",
+          "slot": 9,
+          "id": "188",
+          "name": "Chocolope",
+          "category": "strain",
+          "generation": "F1 Reg",
+          "types": [
+            "sweet",
+            "tropical"
+          ],
+          "atk": 2400,
+          "def": 2100
+        },
+        {
+          "source": "latest",
+          "sheet": "1000024562.jpg",
+          "slot": 4,
+          "id": "045",
+          "name": "Chocolope F2",
+          "category": "strain",
+          "generation": "F2 Reg",
+          "types": [
+            "sweet"
+          ],
+          "atk": 2400,
+          "def": 1900
+        }
+      ]
+    }
+  ],
+  "expansionStrainReview": [
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 1,
+      "id": "144",
+      "name": "Sour Diesel",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "atk": 2600,
+      "def": 2100,
+      "legacyMatches": [
+        {
+          "gameplayId": "S111",
+          "name": "Sour Diesel",
+          "generation": "",
+          "types": [
+            "gas"
+          ],
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 2,
+      "id": "145",
+      "name": "Girl Scout Cookies",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "sweet",
+        "berry"
+      ],
+      "atk": 2500,
+      "def": 2200,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 3,
+      "id": "146",
+      "name": "Gorilla Glue #4",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "atk": 2700,
+      "def": 2000,
+      "legacyMatches": [
+        {
+          "gameplayId": "S109",
+          "name": "Gorilla Glue #4",
+          "generation": "",
+          "types": [
+            "gas"
+          ],
+          "atk": 1900,
+          "def": 2300
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 4,
+      "id": "147",
+      "name": "Wedding Cake",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "sweet",
+        "frost"
+      ],
+      "atk": 2500,
+      "def": 2300,
+      "legacyMatches": [
+        {
+          "gameplayId": "S107",
+          "name": "Wedding Cake",
+          "generation": "",
+          "types": [
+            "sweet"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 5,
+      "id": "148",
+      "name": "MAC 1",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "gas",
+        "frost"
+      ],
+      "atk": 2600,
+      "def": 2200,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 6,
+      "id": "149",
+      "name": "Slurricane",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "berry",
+        "sweet"
+      ],
+      "atk": 2500,
+      "def": 2400,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 7,
+      "id": "150",
+      "name": "Jack Herer",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "forest",
+        "earth"
+      ],
+      "atk": 2400,
+      "def": 2300,
+      "legacyMatches": [
+        {
+          "gameplayId": "S35",
+          "name": "Jack Herer",
+          "generation": "",
+          "types": [
+            "forest"
+          ],
+          "atk": 2100,
+          "def": 1900
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 8,
+      "id": "151",
+      "name": "White Widow",
+      "category": "strain",
+      "generation": "IBL Landrace",
+      "types": [
+        "earth",
+        "frost"
+      ],
+      "atk": 2400,
+      "def": 2500,
+      "legacyMatches": [
+        {
+          "gameplayId": "S28",
+          "name": "White Widow",
+          "generation": "",
+          "types": [
+            "frost"
+          ],
+          "atk": 2000,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 9,
+      "id": "152",
+      "name": "Forbidden Fruit",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "tropical",
+        "berry"
+      ],
+      "atk": 2500,
+      "def": 2100,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 1,
+      "id": "153",
+      "name": "Permanent Marker",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "gas",
+        "sweet"
+      ],
+      "atk": 2600,
+      "def": 2100,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 2,
+      "id": "154",
+      "name": "Super Boof",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "tropical",
+        "berry"
+      ],
+      "atk": 2500,
+      "def": 2200,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 3,
+      "id": "155",
+      "name": "Jealousy",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "sweet",
+        "earth"
+      ],
+      "atk": 2600,
+      "def": 2200,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 4,
+      "id": "156",
+      "name": "Runtz",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "sweet",
+        "tropical"
+      ],
+      "atk": 2400,
+      "def": 2100,
+      "legacyMatches": [
+        {
+          "gameplayId": "S133",
+          "name": "Runtz",
+          "generation": "",
+          "types": [
+            "sweet"
+          ],
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 5,
+      "id": "187",
+      "name": "Gelato #41",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "sweet",
+        "frost"
+      ],
+      "atk": 2500,
+      "def": 2200,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 6,
+      "id": "158",
+      "name": "Apples & Bananas",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "tropical",
+        "gas"
+      ],
+      "atk": 2500,
+      "def": 2100,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 7,
+      "id": "159",
+      "name": "Pavé",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "gas",
+        "frost"
+      ],
+      "atk": 2600,
+      "def": 2300,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 8,
+      "id": "160",
+      "name": "Gastro Pop",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "berry",
+        "gas"
+      ],
+      "atk": 2500,
+      "def": 2000,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 9,
+      "id": "161",
+      "name": "Rainbow Belts",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "sweet",
+        "tropical"
+      ],
+      "atk": 2400,
+      "def": 2200,
+      "legacyMatches": [
+        {
+          "gameplayId": "S106",
+          "name": "Rainbow Belts F1",
+          "generation": "",
+          "types": [
+            "sweet"
+          ],
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 1,
+      "id": "162",
+      "name": "Blue Lobster",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "berry",
+        "frost"
+      ],
+      "atk": 2600,
+      "def": 2300,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": "Blue Lobster",
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 2,
+      "id": "163",
+      "name": "Black Maple",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "sweet",
+        "gas"
+      ],
+      "atk": 2500,
+      "def": 2200,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": "Black Maple",
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 3,
+      "id": "164",
+      "name": "Dante's Inferno",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "gas",
+        "frost"
+      ],
+      "atk": 2700,
+      "def": 1900,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": "Dante's Inferno",
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 4,
+      "id": "165",
+      "name": "Toad Venom",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "gas",
+        "forest"
+      ],
+      "atk": 2600,
+      "def": 2100,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 5,
+      "id": "166",
+      "name": "Glitter Bomb",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "berry",
+        "frost"
+      ],
+      "atk": 2500,
+      "def": 2200,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": "Glitter Bomb",
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 6,
+      "id": "167",
+      "name": "Lantz",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "sweet",
+        "gas"
+      ],
+      "atk": 2500,
+      "def": 2100,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": "Lantz",
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 7,
+      "id": "168",
+      "name": "Sub Zero",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "frost",
+        "tropical"
+      ],
+      "atk": 2400,
+      "def": 2400,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 8,
+      "id": "169",
+      "name": "Moroccan Peaches",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "tropical",
+        "sweet"
+      ],
+      "atk": 2300,
+      "def": 2100,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": "Moroccan Peaches",
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 9,
+      "id": "170",
+      "name": "Chimera #3",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "sweet",
+        "frost"
+      ],
+      "atk": 2600,
+      "def": 2200,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 1,
+      "id": "171",
+      "name": "Hash Burger",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "atk": 2700,
+      "def": 2200,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 2,
+      "id": "172",
+      "name": "GMO Cookies",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "atk": 2700,
+      "def": 2100,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 3,
+      "id": "173",
+      "name": "OG Kush",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "atk": 2600,
+      "def": 2200,
+      "legacyMatches": [
+        {
+          "gameplayId": "S137",
+          "name": "OG Kush",
+          "generation": "",
+          "types": [
+            "gas"
+          ],
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 4,
+      "id": "174",
+      "name": "Chemdog #4",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "atk": 2600,
+      "def": 2000,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 5,
+      "id": "175",
+      "name": "Blue Dream",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "berry",
+        "forest"
+      ],
+      "atk": 2400,
+      "def": 2200,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 6,
+      "id": "176",
+      "name": "Granddaddy Purple",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "berry",
+        "earth"
+      ],
+      "atk": 2300,
+      "def": 2500,
+      "legacyMatches": [
+        {
+          "gameplayId": "S130",
+          "name": "Granddaddy Purple",
+          "generation": "",
+          "types": [
+            "berry"
+          ],
+          "atk": 1800,
+          "def": 2300
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 7,
+      "id": "177",
+      "name": "Bubba Kush",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "earth",
+        "frost"
+      ],
+      "atk": 2100,
+      "def": 2600,
+      "legacyMatches": [
+        {
+          "gameplayId": "S119",
+          "name": "Bubba Kush",
+          "generation": "",
+          "types": [
+            "earth"
+          ],
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 8,
+      "id": "178",
+      "name": "Trainwreck",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "forest",
+        "gas"
+      ],
+      "atk": 2500,
+      "def": 1900,
+      "legacyMatches": [
+        {
+          "gameplayId": "S37",
+          "name": "Trainwreck",
+          "generation": "",
+          "types": [
+            "forest"
+          ],
+          "atk": 2200,
+          "def": 1800
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 9,
+      "id": "179",
+      "name": "AK-47",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "forest",
+        "earth"
+      ],
+      "atk": 2400,
+      "def": 2100,
+      "legacyMatches": [
+        {
+          "gameplayId": "S183",
+          "name": "AK-47",
+          "generation": "",
+          "types": [
+            "gas"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": "AK-47",
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 1,
+      "id": "180",
+      "name": "Super Silver Haze",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "forest",
+        "frost"
+      ],
+      "atk": 2500,
+      "def": 2100,
+      "legacyMatches": [
+        {
+          "gameplayId": "S123",
+          "name": "Super Silver Haze",
+          "generation": "",
+          "types": [
+            "forest"
+          ],
+          "atk": 1900,
+          "def": 2300
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 2,
+      "id": "181",
+      "name": "White Rhino",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "earth",
+        "frost"
+      ],
+      "atk": 2300,
+      "def": 2600,
+      "legacyMatches": [
+        {
+          "gameplayId": "S29",
+          "name": "White Rhino",
+          "generation": "",
+          "types": [
+            "frost"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 3,
+      "id": "182",
+      "name": "Amnesia Haze",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "tropical",
+        "forest"
+      ],
+      "atk": 2400,
+      "def": 2000,
+      "legacyMatches": [
+        {
+          "gameplayId": "S152",
+          "name": "Amnesia Haze",
+          "generation": "",
+          "types": [
+            "forest"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 4,
+      "id": "183",
+      "name": "Blueberry",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "berry",
+        "earth"
+      ],
+      "atk": 2200,
+      "def": 2300,
+      "legacyMatches": [
+        {
+          "gameplayId": "S103",
+          "name": "Blueberry",
+          "generation": "",
+          "types": [
+            "berry"
+          ],
+          "atk": 1800,
+          "def": 2200
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 5,
+      "id": "184",
+      "name": "Cheese (Exodus)",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "earth",
+        "gas"
+      ],
+      "atk": 2300,
+      "def": 2400,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 6,
+      "id": "185",
+      "name": "NYC Diesel",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "gas",
+        "tropical"
+      ],
+      "atk": 2500,
+      "def": 2000,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 7,
+      "id": "186",
+      "name": "LA Confidential",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "earth",
+        "forest"
+      ],
+      "atk": 2200,
+      "def": 2500,
+      "legacyMatches": [
+        {
+          "gameplayId": "S118",
+          "name": "LA Confidential",
+          "generation": "",
+          "types": [
+            "earth"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": "LA Confidential",
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 8,
+      "id": "187",
+      "name": "Tangie",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "tropical",
+        "sweet"
+      ],
+      "atk": 2400,
+      "def": 2000,
+      "legacyMatches": [
+        {
+          "gameplayId": "S128",
+          "name": "Tangie",
+          "generation": "",
+          "types": [
+            "tropical"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": "Tangie",
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 9,
+      "id": "188",
+      "name": "Chocolope",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "sweet",
+        "tropical"
+      ],
+      "atk": 2400,
+      "def": 2100,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": "Chocolope",
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 1,
+      "id": "189",
+      "name": "Cherry Pie",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "berry",
+        "sweet"
+      ],
+      "atk": 2300,
+      "def": 2200,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 2,
+      "id": "190",
+      "name": "Do-Si-Dos",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "sweet",
+        "earth"
+      ],
+      "atk": 2500,
+      "def": 2300,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": "Do-Si-Dos",
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 3,
+      "id": "191",
+      "name": "Skywalker OG",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "gas",
+        "frost"
+      ],
+      "atk": 2500,
+      "def": 2200,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 4,
+      "id": "192",
+      "name": "Bruce Banner #3",
+      "category": "strain",
+      "generation": "Clone",
+      "types": [
+        "gas",
+        "forest"
+      ],
+      "atk": 2800,
+      "def": 2000,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 5,
+      "id": "193",
+      "name": "Hindu Kush",
+      "category": "strain",
+      "generation": "IBL Landrace",
+      "types": [
+        "earth",
+        "frost"
+      ],
+      "atk": 2100,
+      "def": 2700,
+      "legacyMatches": [
+        {
+          "gameplayId": "S31",
+          "name": "Hindu Kush",
+          "generation": "",
+          "types": [
+            "earth"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 6,
+      "id": "194",
+      "name": "Durban Poison",
+      "category": "strain",
+      "generation": "IBL Landrace",
+      "types": [
+        "forest",
+        "sweet"
+      ],
+      "atk": 2500,
+      "def": 1900,
+      "legacyMatches": [
+        {
+          "gameplayId": "S122",
+          "name": "Durban Poison",
+          "generation": "",
+          "types": [
+            "forest"
+          ],
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 7,
+      "id": "195",
+      "name": "Afghani #1",
+      "category": "strain",
+      "generation": "IBL Landrace",
+      "types": [
+        "earth",
+        "gas"
+      ],
+      "atk": 2000,
+      "def": 2700,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 8,
+      "id": "196",
+      "name": "Lamb's Bread",
+      "category": "strain",
+      "generation": "IBL Landrace",
+      "types": [
+        "tropical",
+        "forest"
+      ],
+      "atk": 2400,
+      "def": 2100,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 9,
+      "id": "197",
+      "name": "Malawi Gold",
+      "category": "strain",
+      "generation": "IBL Landrace",
+      "types": [
+        "tropical",
+        "earth"
+      ],
+      "atk": 2500,
+      "def": 2000,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 1,
+      "id": "001",
+      "name": "6 Thousand Dollar Snake",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "atk": 2400,
+      "def": 1800,
+      "legacyMatches": [
+        {
+          "gameplayId": "S01",
+          "name": "6 Thousand Dollar Snake",
+          "generation": "F1 Reg",
+          "types": [
+            "tropical"
+          ],
+          "atk": 2400,
+          "def": 1800
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 2,
+      "id": "002",
+      "name": "Blue Cali Glue",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "earth",
+        "gas"
+      ],
+      "atk": 1600,
+      "def": 2800,
+      "legacyMatches": [
+        {
+          "gameplayId": "S02",
+          "name": "Blue Cali Glue",
+          "generation": "F1 Reg",
+          "types": [
+            "gas"
+          ],
+          "atk": 1600,
+          "def": 2400
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 3,
+      "id": "002",
+      "name": "Blue Cali Glue",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "berry",
+        "tropical"
+      ],
+      "atk": 1600,
+      "def": 2400,
+      "legacyMatches": [
+        {
+          "gameplayId": "S02",
+          "name": "Blue Cali Glue",
+          "generation": "F1 Reg",
+          "types": [
+            "gas"
+          ],
+          "atk": 1600,
+          "def": 2400
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 4,
+      "id": "005",
+      "name": "Berry Blue",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "berry",
+        "frost"
+      ],
+      "atk": 1700,
+      "def": 2300,
+      "legacyMatches": [
+        {
+          "gameplayId": "S05",
+          "name": "Berry Blue",
+          "generation": "F2",
+          "types": [
+            "berry"
+          ],
+          "atk": 1700,
+          "def": 2300
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 5,
+      "id": "007",
+      "name": "Zestberry",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "tropical",
+        "sweet"
+      ],
+      "atk": 2600,
+      "def": 1600,
+      "legacyMatches": [
+        {
+          "gameplayId": "S07",
+          "name": "Zestberry",
+          "generation": "F1",
+          "types": [
+            "tropical"
+          ],
+          "atk": 2400,
+          "def": 1600
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 6,
+      "id": "006",
+      "name": "Blue Frequency",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "berry",
+        "frost"
+      ],
+      "atk": 2400,
+      "def": 1800,
+      "legacyMatches": [
+        {
+          "gameplayId": "S06",
+          "name": "Blue Frequency",
+          "generation": "F1 Reg",
+          "types": [
+            "berry"
+          ],
+          "atk": 2400,
+          "def": 1800
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 7,
+      "id": "009",
+      "name": "Mighty Mango",
+      "category": "strain",
+      "generation": "F1 BX1",
+      "types": [
+        "tropical",
+        "berry"
+      ],
+      "atk": 2800,
+      "def": 1600,
+      "legacyMatches": [
+        {
+          "gameplayId": "S09",
+          "name": "Mighty Mango",
+          "generation": "F1 BX1",
+          "types": [
+            "tropical"
+          ],
+          "atk": 2400,
+          "def": 1600
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 8,
+      "id": "010",
+      "name": "Mango Bubbles",
+      "category": "strain",
+      "generation": "F1 Hybrid",
+      "types": [
+        "sweet",
+        "tropical"
+      ],
+      "atk": 1900,
+      "def": 2300,
+      "legacyMatches": [
+        {
+          "gameplayId": "S10",
+          "name": "Mango Bubbles",
+          "generation": "F1",
+          "types": [
+            "sweet"
+          ],
+          "atk": 1900,
+          "def": 2300
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 9,
+      "id": "014",
+      "name": "Northern Lights Auto",
+      "category": "strain",
+      "generation": "Auto Fem",
+      "types": [
+        "frost",
+        "forest"
+      ],
+      "atk": 1800,
+      "def": 2400,
+      "legacyMatches": [
+        {
+          "gameplayId": "S13",
+          "name": "Northern Lights Auto",
+          "generation": "Auto Fem",
+          "types": [
+            "frost"
+          ],
+          "atk": 1800,
+          "def": 2400
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 1,
+      "id": "015",
+      "name": "Blue Bubblegum F1",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "berry",
+        "sweet"
+      ],
+      "atk": 2200,
+      "def": 2000,
+      "legacyMatches": [
+        {
+          "gameplayId": "S03",
+          "name": "Blue Bubblegum",
+          "generation": "F1 Reg",
+          "types": [
+            "sweet"
+          ],
+          "atk": 1700,
+          "def": 2100
+        },
+        {
+          "gameplayId": "S25",
+          "name": "Blue Bubblegum",
+          "generation": "F2",
+          "types": [
+            "sweet"
+          ],
+          "atk": 2000,
+          "def": 2000
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 2,
+      "id": "016",
+      "name": "Blue Bubblegum F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "berry",
+        "sweet"
+      ],
+      "atk": 2100,
+      "def": 2100,
+      "legacyMatches": [
+        {
+          "gameplayId": "S03",
+          "name": "Blue Bubblegum",
+          "generation": "F1 Reg",
+          "types": [
+            "sweet"
+          ],
+          "atk": 1700,
+          "def": 2100
+        },
+        {
+          "gameplayId": "S25",
+          "name": "Blue Bubblegum",
+          "generation": "F2",
+          "types": [
+            "sweet"
+          ],
+          "atk": 2000,
+          "def": 2000
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 3,
+      "id": "017",
+      "name": "Rainbow Bubblegum F1",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "sweet",
+        "tropical"
+      ],
+      "atk": 2400,
+      "def": 1900,
+      "legacyMatches": [
+        {
+          "gameplayId": "S16",
+          "name": "Rainbow Bubblegum",
+          "generation": "F1",
+          "types": [
+            "sweet"
+          ],
+          "atk": 1800,
+          "def": 2200
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 4,
+      "id": "018",
+      "name": "Green Poison F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "atk": 2300,
+      "def": 1900,
+      "legacyMatches": [
+        {
+          "gameplayId": "S08",
+          "name": "Green Poison",
+          "generation": "F2 Fem",
+          "types": [
+            "gas"
+          ],
+          "atk": 2200,
+          "def": 2000
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 5,
+      "id": "019",
+      "name": "Blue Widow F1",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "frost",
+        "earth"
+      ],
+      "atk": 2200,
+      "def": 2200,
+      "legacyMatches": [
+        {
+          "gameplayId": "S12",
+          "name": "Blue Widow",
+          "generation": "F1 Fem",
+          "types": [
+            "gas"
+          ],
+          "atk": 2200,
+          "def": 1800
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 6,
+      "id": "020",
+      "name": "Blue Dream Auto F2",
+      "category": "strain",
+      "generation": "Auto F2",
+      "types": [
+        "berry",
+        "frost"
+      ],
+      "atk": 2100,
+      "def": 2100,
+      "legacyMatches": [
+        {
+          "gameplayId": "S21",
+          "name": "Blue Dream Auto",
+          "generation": "F2 Auto",
+          "types": [
+            "berry"
+          ],
+          "atk": 1800,
+          "def": 2000
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 7,
+      "id": "021",
+      "name": "Original Haze IBL S1",
+      "category": "strain",
+      "generation": "IBL S1",
+      "types": [
+        "forest",
+        "gas"
+      ],
+      "atk": 2500,
+      "def": 1800,
+      "legacyMatches": [
+        {
+          "gameplayId": "S121",
+          "name": "Original Haze IBL S1",
+          "generation": "",
+          "types": [
+            "forest"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 8,
+      "id": "022",
+      "name": "Agent Orange S1",
+      "category": "strain",
+      "generation": "S1",
+      "types": [
+        "tropical",
+        "gas"
+      ],
+      "atk": 2400,
+      "def": 1900,
+      "legacyMatches": [
+        {
+          "gameplayId": "S15",
+          "name": "Agent Orange",
+          "generation": null,
+          "types": null,
+          "atk": 2700,
+          "def": 1500
+        },
+        {
+          "gameplayId": "S127",
+          "name": "Agent Orange",
+          "generation": "S1 Fem",
+          "types": [
+            "tropical"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 9,
+      "id": "023",
+      "name": "Cali Orange F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "earth",
+        "tropical"
+      ],
+      "atk": 2200,
+      "def": 2200,
+      "legacyMatches": [
+        {
+          "gameplayId": "S17",
+          "name": "Cali Orange",
+          "generation": null,
+          "types": null,
+          "atk": 2300,
+          "def": 1900
+        },
+        {
+          "gameplayId": "S126",
+          "name": "Cali Orange",
+          "generation": "F2 Fem",
+          "types": [
+            "tropical"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 1,
+      "id": "024",
+      "name": "Sour Diesel F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "gas"
+      ],
+      "atk": 2400,
+      "def": 1800,
+      "legacyMatches": [
+        {
+          "gameplayId": "S111",
+          "name": "Sour Diesel",
+          "generation": "",
+          "types": [
+            "gas"
+          ],
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 2,
+      "id": "025",
+      "name": "Lemon Haze S1",
+      "category": "strain",
+      "generation": "S1",
+      "types": [
+        "sweet",
+        "forest"
+      ],
+      "atk": 2300,
+      "def": 1900,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 3,
+      "id": "026",
+      "name": "White Widow F1",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "frost",
+        "earth"
+      ],
+      "atk": 2200,
+      "def": 2200,
+      "legacyMatches": [
+        {
+          "gameplayId": "S28",
+          "name": "White Widow",
+          "generation": "",
+          "types": [
+            "frost"
+          ],
+          "atk": 2000,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 4,
+      "id": "027",
+      "name": "Purple Kush F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "earth",
+        "berry"
+      ],
+      "atk": 2100,
+      "def": 2400,
+      "legacyMatches": [
+        {
+          "gameplayId": "S148",
+          "name": "Purple Kush",
+          "generation": "",
+          "types": [
+            "earth"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 5,
+      "id": "028",
+      "name": "Gorilla Glue #4 S1",
+      "category": "strain",
+      "generation": "S1",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "atk": 2600,
+      "def": 1700,
+      "legacyMatches": [
+        {
+          "gameplayId": "S109",
+          "name": "Gorilla Glue #4",
+          "generation": "",
+          "types": [
+            "gas"
+          ],
+          "atk": 1900,
+          "def": 2300
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 6,
+      "id": "029",
+      "name": "Jack Herer F1",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "forest"
+      ],
+      "atk": 2400,
+      "def": 2000,
+      "legacyMatches": [
+        {
+          "gameplayId": "S35",
+          "name": "Jack Herer",
+          "generation": "",
+          "types": [
+            "forest"
+          ],
+          "atk": 2100,
+          "def": 1900
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 7,
+      "id": "030",
+      "name": "Pineapple Express F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "tropical"
+      ],
+      "atk": 2500,
+      "def": 1800,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 8,
+      "id": "031",
+      "name": "Super Silver Haze S1",
+      "category": "strain",
+      "generation": "S1",
+      "types": [
+        "forest",
+        "frost"
+      ],
+      "atk": 2300,
+      "def": 2100,
+      "legacyMatches": [
+        {
+          "gameplayId": "S123",
+          "name": "Super Silver Haze",
+          "generation": "",
+          "types": [
+            "forest"
+          ],
+          "atk": 1900,
+          "def": 2300
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 9,
+      "id": "032",
+      "name": "Granddaddy Purple F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "berry",
+        "sweet"
+      ],
+      "atk": 2200,
+      "def": 2500,
+      "legacyMatches": [
+        {
+          "gameplayId": "S130",
+          "name": "Granddaddy Purple",
+          "generation": "",
+          "types": [
+            "berry"
+          ],
+          "atk": 1800,
+          "def": 2300
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 1,
+      "id": "042",
+      "name": "Northern Lights F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "frost"
+      ],
+      "atk": 2400,
+      "def": 2100,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 2,
+      "id": "043",
+      "name": "Super Lemon Haze F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "tropical"
+      ],
+      "atk": 2500,
+      "def": 1800,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 3,
+      "id": "044",
+      "name": "Bubblegum Kush F1",
+      "category": "strain",
+      "generation": "F1 Reg",
+      "types": [
+        "sweet"
+      ],
+      "atk": 2100,
+      "def": 2400,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 4,
+      "id": "045",
+      "name": "Chocolope F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "sweet"
+      ],
+      "atk": 2400,
+      "def": 1900,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": "Chocolope",
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 5,
+      "id": "046",
+      "name": "Durban Poison F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "forest"
+      ],
+      "atk": 2300,
+      "def": 2000,
+      "legacyMatches": [
+        {
+          "gameplayId": "S122",
+          "name": "Durban Poison",
+          "generation": "",
+          "types": [
+            "forest"
+          ],
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 6,
+      "id": "047",
+      "name": "Green Crack F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "tropical"
+      ],
+      "atk": 2600,
+      "def": 1700,
+      "legacyMatches": [],
+      "environmentReview": "proposed_only; no runtime identity",
+      "statConflict": false,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 7,
+      "id": "048",
+      "name": "AK-47 F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "earth"
+      ],
+      "atk": 2400,
+      "def": 2100,
+      "legacyMatches": [
+        {
+          "gameplayId": "S183",
+          "name": "AK-47",
+          "generation": "",
+          "types": [
+            "gas"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": "AK-47",
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 8,
+      "id": "049",
+      "name": "White Rhino F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "frost"
+      ],
+      "atk": 2200,
+      "def": 2500,
+      "legacyMatches": [
+        {
+          "gameplayId": "S29",
+          "name": "White Rhino",
+          "generation": "",
+          "types": [
+            "frost"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 9,
+      "id": "050",
+      "name": "Strawberry Cough F2",
+      "category": "strain",
+      "generation": "F2 Reg",
+      "types": [
+        "berry"
+      ],
+      "atk": 2300,
+      "def": 2100,
+      "legacyMatches": [
+        {
+          "gameplayId": "S165",
+          "name": "Strawberry Cough",
+          "generation": "",
+          "types": [
+            "berry"
+          ],
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "environmentReview": "compare_existing_type; do not change runtime",
+      "statConflict": true,
+      "breederEvidence": null,
+      "disposition": "review_only"
+    }
+  ],
+  "breederEvidence": [
+    {
+      "name": "Do-Si-Dos",
+      "ids": [
+        "190"
+      ],
+      "credit": "Archive Seed Bank",
+      "ancestry": "OGKB × Face Off OG BX1",
+      "confidence": "primary_breeder_record",
+      "url": "https://archiveseedbank.com/us/en/strains/do-si-dos",
+      "note": "BX1 was omitted from printed lineage; original parentage is documented but clone identity is not."
+    },
+    {
+      "name": "Dante's Inferno",
+      "ids": [
+        "164"
+      ],
+      "credit": "Clearwater Genetics × Tiki Madman",
+      "ancestry": "Oreoz × Devil Driver",
+      "confidence": "primary_breeder_record",
+      "url": "https://tikiseeds.com/product/devil-driver-fems/",
+      "note": "Preserve collaboration; source describes the original line, not exact submitted clone."
+    },
+    {
+      "name": "Black Maple",
+      "ids": [
+        "163"
+      ],
+      "credit": "Bloom Seed Co.",
+      "ancestry": "Dulce de Uva × Sherbanger",
+      "confidence": "primary_breeder_named_selection",
+      "url": "https://bloomseed.co/product/black-maple-22-clone/",
+      "note": "Source documents #22 clone; do not silently rename the F1 card to #22 or verify its generation."
+    },
+    {
+      "name": "Glitter Bomb",
+      "ids": [
+        "166"
+      ],
+      "credit": "Compound Genetics × NorCal IC Mag",
+      "ancestry": "Grape Gas #10 × OGKB Blueberry Headband (reported)",
+      "confidence": "corroborated_secondary",
+      "url": "https://www.leafly.com/strains/glitter-bomb",
+      "additionalUrl": "https://www.sourflowerorganics.com/glitter-bomb",
+      "note": "Add collaborator; parental orientation and exact clone remain unverified."
+    },
+    {
+      "name": "Blue Lobster",
+      "ids": [
+        "162"
+      ],
+      "credit": "Chris Lynch (cross); Maine Trees (selection and naming)",
+      "ancestry": "Apples & Bananas × Eye Candy (reported)",
+      "confidence": "conflicting_secondary",
+      "url": "https://www.leafly.ca/news/strains-products/leafly-strain-of-the-year-2025-nominees",
+      "additionalUrl": "https://rootscannabisnursery.com/2026/09/14/blue-lobster-strain/",
+      "note": "Sources differ on Compound vs Cipher brand attribution; hold brand credit; do not imply joint breeding merely from selection."
+    },
+    {
+      "name": "Moroccan Peaches",
+      "ids": [
+        "169"
+      ],
+      "credit": "Purple City Genetics (associated)",
+      "ancestry": null,
+      "confidence": "conflicting_secondary",
+      "url": "https://www.purplecitygenetics.com/el-krem",
+      "additionalUrl": "https://phenoatlas.com/en/strains/moroccan-peaches/",
+      "note": "Printed Spanish Moon × Lemon Tree unsupported by checked sources; conflicting reported pedigree, leave blank until primary evidence."
+    },
+    {
+      "name": "Lantz",
+      "ids": [
+        "167"
+      ],
+      "credit": "Ridgeline Farms (documented association)",
+      "ancestry": null,
+      "confidence": "primary_association_only",
+      "url": "https://ridgelinefarms.com/ridgeline-farms-highlighted-in-high-times/",
+      "note": "Primary source lists Lantz but does not establish parentage or generation."
+    },
+    {
+      "name": "AK-47",
+      "ids": [
+        "179",
+        "048"
+      ],
+      "credit": "Serious Seeds (original line)",
+      "ancestry": "Colombian, Mexican, Thai and Afghan ancestry",
+      "confidence": "primary_breeder_record",
+      "url": "https://www.seriousseeds.com/cannabis-seeds/ak-47",
+      "note": "Exact F2 producer and parent IDs unverified."
+    },
+    {
+      "name": "Chocolope",
+      "ids": [
+        "188",
+        "045"
+      ],
+      "credit": "DNA Genetics (original line)",
+      "ancestry": null,
+      "confidence": "primary_breeder_record",
+      "url": "https://dnagenetics.com/classic-weed-strains/",
+      "note": "Original attribution supported; specific F2 producer and immediate parent IDs unverified."
+    },
+    {
+      "name": "Tangie",
+      "ids": [
+        "187"
+      ],
+      "credit": "DNA Genetics (named release)",
+      "ancestry": "Skunk and old California citrus lineage",
+      "confidence": "primary_breeder_record",
+      "url": "https://dnagenetics.com/classic-weed-strains/",
+      "note": "Do not infer exact parental direction or generation."
+    },
+    {
+      "name": "LA Confidential",
+      "ids": [
+        "186"
+      ],
+      "credit": "DNA Genetics (original line)",
+      "ancestry": null,
+      "confidence": "primary_breeder_record",
+      "url": "https://dnagenetics.com/classic-weed-strains/",
+      "note": "Specific submitted F1 identity and exact immediate parents not verified."
+    }
+  ]
+}
