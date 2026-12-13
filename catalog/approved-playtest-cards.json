@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "scope": "Local prototype only; no competitive or print release",
+  "cards": [
+    {
+      "collectorId": "143",
+      "gameplayId": "S209",
+      "approval": "owner_accepted_artwork_proof",
+      "evidence": "Owner requested Buddha artwork then approved everything else except the footer breeder credit; Alwaysweet footer correction confirmed.",
+      "effect": "illusion",
+      "name": "Cootie Pie",
+      "generation": "F1",
+      "character": "Buddha Chimera",
+      "breeder": "Alwaysweet",
+      "lineage": "The One IBL × Rainbow Bright",
+      "types": [
+        "earth",
+        "gas"
+      ],
+      "atk": 2100,
+      "def": 2200,
+      "ability": "Sacred Fumes",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "releaseStatus": "prototype",
+      "balanceStatus": "untested",
+      "generationStatus": "Printed proof approved; exact backcross generation not independently confirmed"
+    }
+  ],
+  "held": [
+    {
+      "collectorId": "141",
+      "reason": "Artwork and proposed gameplay values not explicitly approved for promotion."
+    },
+    {
+      "collectorId": "142",
+      "reason": "Forest visual correction; final second Environment and parent stock versus breeder edition attribution unresolved."
+    }
+  ]
+}
