@@ -1,6 +1,0 @@
-# Exact Genesis runtime subset — NOT a release
-These eleven source files match the original Git blob hashes in IMPORT.json. They were extracted from the recovered built HTML and original documentation, and are intentionally unmodified. engine.js, rules.json and cards.json are a working CommonJS runtime; master.json contains the original roster and visual metadata. index.html and ui.html are a local two-player reference, not a secure online game. Artwork PNGs and original build/test/print scripts remain in the full bundle. Do not expose this directory publicly or use it as an authoritative multiplayer server.
-
-Run from repository root: node --test packages/engine/runtime-import.test.mjs
-
-Future development belongs in packages/engine, with a tested adapter around the frozen engine until parity. Full exact tree import must use the separate reserved vendor/genesis-1.6 directory and scripts/import-genesis-baseline.sh; after parity, reconcile these copies to one canonical legacy source, never two live engines. The 188 playable legacy records include 36 Environment records (28 canonical and 8 historical), 137 strains, 7 Equipment and 8 Pressure; none become a public release by this import. Three strain register records remain held. See docs/architecture/001-online-tcg.md and issue #4.
