@@ -1,0 +1,30 @@
+{
+  "source": "dtfgenetics/Thc",
+  "files": [
+    {
+      "path": "docs/genetic-wars/genesis-140-proposal.json",
+      "sourceCommit": "a69076e2378513bd1833acdeb07b2492be55b4c9",
+      "blob": "68571acd6ca3c4e8b1d63a0fb903f84387228cde"
+    },
+    {
+      "path": "docs/genetic-wars/genesis-1.6-runtime-register.json",
+      "sourceCommit": "a69076e2378513bd1833acdeb07b2492be55b4c9",
+      "blob": "76852d3a8617d7510416ca5c96fe81373786933d"
+    },
+    {
+      "path": "docs/genetic-wars/print-production-contract.json",
+      "sourceCommit": "a69076e2378513bd1833acdeb07b2492be55b4c9",
+      "blob": "79bada76bb797a4e74bdb7a16501055c179dd51f"
+    },
+    {
+      "path": "games/genetic-wars/content/verify-emblems.mjs",
+      "sourceCommit": "4f5ef06c2659e6e7bf77a85a06431520f9c214bf",
+      "blob": "ae75b8e1cbd2205336ab599c94907413533f49c2"
+    },
+    {
+      "path": "games/genetic-wars/test/emblems.test.mjs",
+      "sourceCommit": "4f5ef06c2659e6e7bf77a85a06431520f9c214bf",
+      "blob": "283bb876dc169510d33e590b141ac592171699ab"
+    }
+  ]
+}
