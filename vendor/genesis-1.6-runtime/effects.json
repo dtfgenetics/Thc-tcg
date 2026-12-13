@@ -1,0 +1,469 @@
+[
+  {
+    "key": "venom",
+    "cardType": "Strain",
+    "implementation": "legacy-engine",
+    "description": "Venom Strike: When attacking a defending strain, reduce its DEF by 400 for this combat."
+  },
+  {
+    "key": "resin",
+    "cardType": "Strain",
+    "implementation": "legacy-engine",
+    "description": "Resin Trap: On face-up deployment or voluntary reveal, choose an opposing strain. On combat reveal, target the attacker; that strain cannot attack during its next turn."
+  },
+  {
+    "key": "bubble",
+    "cardType": "Strain",
+    "implementation": "legacy-engine",
+    "description": "Bubble Shield: Once per field stay, prevent this strain’s combat destruction and its owner’s resulting LP damage."
+  },
+  {
+    "key": "regen",
+    "cardType": "Strain",
+    "implementation": "legacy-engine",
+    "description": "Regeneration: At the end of your turn, heal 400 LP."
+  },
+  {
+    "key": "freeze",
+    "cardType": "Strain",
+    "implementation": "legacy-engine",
+    "description": "Deep Freeze: On face-up deployment or voluntary reveal, choose an opposing strain. On combat reveal, target the attacker; that strain loses 600 ATK through its next turn."
+  },
+  {
+    "key": "pulse",
+    "cardType": "Strain",
+    "implementation": "legacy-engine",
+    "description": "Frequency Pulse: While attacking, gain 400 ATK if another Blue Frequency is active on your side."
+  },
+  {
+    "key": "surge",
+    "cardType": "Strain",
+    "implementation": "legacy-engine",
+    "description": "Citrus Surge: Gain 400 ATK during your first attack after deployment."
+  },
+  {
+    "key": "poison",
+    "cardType": "Strain",
+    "implementation": "legacy-engine",
+    "description": "Poison Cloud: When this strain wins combat as attacker, deal 400 additional LP damage."
+  },
+  {
+    "key": "smash",
+    "cardType": "Strain",
+    "implementation": "legacy-engine",
+    "description": "Titan Smash: When attacking a defending strain, reduce its DEF by 200 for this combat."
+  },
+  {
+    "key": "burst",
+    "cardType": "Strain",
+    "implementation": "legacy-engine",
+    "description": "Bubble Burst: When destroyed by combat, deal 400 LP damage to the opposing player."
+  },
+  {
+    "key": "armor",
+    "cardType": "Equipment",
+    "implementation": "legacy-engine",
+    "description": "Attach: +400 DEF."
+  },
+  {
+    "key": "blade",
+    "cardType": "Equipment",
+    "implementation": "legacy-engine",
+    "description": "Attach: +400 ATK."
+  },
+  {
+    "key": "heal",
+    "cardType": "Equipment",
+    "implementation": "legacy-engine",
+    "description": "Restore 600 LP."
+  },
+  {
+    "key": "cleanse",
+    "cardType": "Equipment",
+    "implementation": "legacy-engine",
+    "description": "Remove one active Persistent Pressure."
+  },
+  {
+    "key": "frost",
+    "cardType": "Environment",
+    "implementation": "data-dispatch",
+    "description": "All strains lose 200 ATK.",
+    "operation": {
+      "kind": "modifier",
+      "atk": -200
+    }
+  },
+  {
+    "key": "sun",
+    "cardType": "Environment",
+    "implementation": "data-dispatch",
+    "description": "All strains gain 200 ATK.",
+    "operation": {
+      "kind": "modifier",
+      "atk": 200
+    }
+  },
+  {
+    "key": "mites",
+    "cardType": "Pressure",
+    "implementation": "data-dispatch",
+    "description": "End of each turn: all active strains permanently lose 1000 ATK and DEF. No stacking.",
+    "operation": {
+      "kind": "persistentLoss",
+      "atk": 1000,
+      "def": 1000
+    }
+  },
+  {
+    "key": "godfall",
+    "cardType": "Pressure",
+    "implementation": "legacy-engine",
+    "description": "When an opposing ascended strain attacks, banish all ascended strains."
+  },
+  {
+    "key": "barrier",
+    "cardType": "Pressure",
+    "implementation": "legacy-engine",
+    "description": "When attacked, cancel the attack."
+  },
+  {
+    "key": "extinction",
+    "cardType": "Pressure",
+    "implementation": "legacy-engine",
+    "description": "When an opponent attacks, banish all active strains."
+  },
+  {
+    "key": "bond",
+    "cardType": "Equipment",
+    "implementation": "legacy-engine",
+    "description": "Attach: +400 ATK while another revealed allied strain shares a family."
+  },
+  {
+    "key": "restore",
+    "cardType": "Equipment",
+    "implementation": "legacy-engine",
+    "description": "Remove up to 2000 accumulated stat loss from one revealed allied strain."
+  },
+  {
+    "key": "revive",
+    "cardType": "Equipment",
+    "implementation": "legacy-engine",
+    "description": "Revive one discarded strain in face-up defense, without Ascension. It cannot attack this turn."
+  },
+  {
+    "key": "tropical",
+    "cardType": "Environment",
+    "implementation": "data-dispatch",
+    "description": "All revealed Tropical strains on both sides gain 300 ATK.",
+    "operation": {
+      "kind": "modifier",
+      "atk": 300,
+      "affinity": "tropical"
+    }
+  },
+  {
+    "key": "eradicate",
+    "cardType": "Pressure",
+    "implementation": "legacy-engine",
+    "description": "When an opposing ascended strain is deployed, banish it."
+  },
+  {
+    "key": "draft_s11",
+    "cardType": "Strain",
+    "implementation": "unimplemented",
+    "description": "On deployment, choose an opposing revealed strain; it loses 400 DEF until turn end."
+  },
+  {
+    "key": "draft_s12",
+    "cardType": "Strain",
+    "implementation": "unimplemented",
+    "description": "Once per field stay, when attacked, reduce attacker ATK by 600 for combat."
+  },
+  {
+    "key": "draft_s13",
+    "cardType": "Strain",
+    "implementation": "unimplemented",
+    "description": "Reduce combat LP damage to your controller by 400."
+  },
+  {
+    "key": "draft_s14",
+    "cardType": "Strain",
+    "implementation": "unimplemented",
+    "description": "When attacked, ignore up to 400 of attacker’s temporary ATK bonuses."
+  },
+  {
+    "key": "draft_s15",
+    "cardType": "Strain",
+    "implementation": "unimplemented",
+    "description": "When destroying a strain as attacker, deal 400 additional LP damage."
+  },
+  {
+    "key": "draft_s16",
+    "cardType": "Strain",
+    "implementation": "unimplemented",
+    "description": "On deployment, cleanse one revealed allied strain."
+  },
+  {
+    "key": "draft_s17",
+    "cardType": "Strain",
+    "implementation": "unimplemented",
+    "description": "On deployment, heal 400 LP."
+  },
+  {
+    "key": "draft_s18",
+    "cardType": "Strain",
+    "implementation": "unimplemented",
+    "description": "Gain 400 ATK when attacking a defense-position strain with printed DEF above your printed ATK."
+  },
+  {
+    "key": "draft_s19",
+    "cardType": "Strain",
+    "implementation": "unimplemented",
+    "description": "Gain 400 DEF when defending in Defense Position."
+  },
+  {
+    "key": "draft_s20",
+    "cardType": "Strain",
+    "implementation": "unimplemented",
+    "description": "On deployment, another revealed allied strain gains 600 ATK until turn end."
+  },
+  {
+    "key": "draft_e08",
+    "cardType": "Equipment",
+    "implementation": "unimplemented",
+    "description": "Prevent one attached strain’s destruction, then discard this Equipment."
+  },
+  {
+    "key": "draft_e09",
+    "cardType": "Equipment",
+    "implementation": "unimplemented",
+    "description": "Attached strain gains 400 DEF if another revealed ally shares a family."
+  },
+  {
+    "key": "draft_e10",
+    "cardType": "Equipment",
+    "implementation": "unimplemented",
+    "description": "Heal 800 LP."
+  },
+  {
+    "key": "draft_e11",
+    "cardType": "Equipment",
+    "implementation": "unimplemented",
+    "description": "Remove a chosen active persistent Pressure."
+  },
+  {
+    "key": "draft_e12",
+    "cardType": "Equipment",
+    "implementation": "unimplemented",
+    "description": "Prevent the next banishment of attached strain, then discard this Equipment."
+  },
+  {
+    "key": "draft_e13",
+    "cardType": "Equipment",
+    "implementation": "unimplemented",
+    "description": "Attached Citrus-affinity strain gains 600 ATK."
+  },
+  {
+    "key": "draft_e14",
+    "cardType": "Equipment",
+    "implementation": "unimplemented",
+    "description": "Attached Forest-affinity strain gains 600 DEF."
+  },
+  {
+    "key": "draft_e15",
+    "cardType": "Equipment",
+    "implementation": "unimplemented",
+    "description": "Restore up to 1000 accumulated stat loss from each revealed allied strain."
+  },
+  {
+    "key": "draft_n04",
+    "cardType": "Environment",
+    "implementation": "data-dispatch",
+    "description": "All revealed Forest-affinity strains gain 300 DEF.",
+    "operation": {
+      "kind": "modifier",
+      "def": 300,
+      "affinity": "forest"
+    }
+  },
+  {
+    "key": "draft_n05",
+    "cardType": "Environment",
+    "implementation": "data-dispatch",
+    "description": "All revealed Citrus-affinity strains gain 300 ATK.",
+    "operation": {
+      "kind": "modifier",
+      "atk": 300,
+      "affinity": "citrus"
+    }
+  },
+  {
+    "key": "draft_n06",
+    "cardType": "Environment",
+    "implementation": "data-dispatch",
+    "description": "All revealed Floral-affinity strains gain 300 DEF.",
+    "operation": {
+      "kind": "modifier",
+      "def": 300,
+      "affinity": "floral"
+    }
+  },
+  {
+    "key": "draft_n07",
+    "cardType": "Environment",
+    "implementation": "data-dispatch",
+    "description": "All revealed Earth-affinity strains gain 300 DEF.",
+    "operation": {
+      "kind": "modifier",
+      "def": 300,
+      "affinity": "earth"
+    }
+  },
+  {
+    "key": "draft_n08",
+    "cardType": "Environment",
+    "implementation": "data-dispatch",
+    "description": "All Ascension bonuses are reduced by 1000 while active, to a minimum bonus of zero.",
+    "operation": {
+      "kind": "modifier",
+      "ascensionReduction": 1000
+    }
+  },
+  {
+    "key": "draft_n09",
+    "cardType": "Environment",
+    "implementation": "data-dispatch",
+    "description": "All strains lose 200 ATK and gain 200 DEF.",
+    "operation": {
+      "kind": "modifier",
+      "atk": -200,
+      "def": 200
+    }
+  },
+  {
+    "key": "draft_p06",
+    "cardType": "Pressure",
+    "implementation": "data-dispatch",
+    "description": "Persistent: end of every turn, all active strains accumulate 1000 DEF loss.",
+    "operation": {
+      "kind": "persistentLoss",
+      "def": 1000
+    }
+  },
+  {
+    "key": "draft_p07",
+    "cardType": "Pressure",
+    "implementation": "data-dispatch",
+    "description": "Persistent: end of every turn, all active strains accumulate 1000 ATK loss.",
+    "operation": {
+      "kind": "persistentLoss",
+      "atk": 1000
+    }
+  },
+  {
+    "key": "draft_p08",
+    "cardType": "Pressure",
+    "implementation": "data-dispatch",
+    "description": "Persistent: end of every turn, all active strains accumulate 500 ATK and DEF loss.",
+    "operation": {
+      "kind": "persistentLoss",
+      "atk": 500,
+      "def": 500
+    }
+  },
+  {
+    "key": "draft_p09",
+    "cardType": "Pressure",
+    "implementation": "unimplemented",
+    "description": "When an ascended opposing strain attacks, reduce its Ascension bonus by 2000 for that combat."
+  },
+  {
+    "key": "draft_p10",
+    "cardType": "Pressure",
+    "implementation": "unimplemented",
+    "description": "When opponent deploys a third strain, banish all their active strains."
+  },
+  {
+    "key": "draft_p11",
+    "cardType": "Pressure",
+    "implementation": "unimplemented",
+    "description": "When an opposing strain attacks, banish that strain."
+  },
+  {
+    "key": "draft_p12",
+    "cardType": "Pressure",
+    "implementation": "unimplemented",
+    "description": "Persistent: at end of every turn, banish strains with zero DEF."
+  },
+  {
+    "key": "draft_p13",
+    "cardType": "Pressure",
+    "implementation": "unimplemented",
+    "description": "When an opposing strain attacks, cancel that attack."
+  },
+  {
+    "key": "canonicalEnvironment",
+    "cardType": "Environment",
+    "description": "Continuous per matching revealed environment type; one global card."
+  },
+  {
+    "key": "acid",
+    "cardType": "Strain",
+    "implementation": "genesis-alpha-engine",
+    "description": "Awaken — One enemy loses 400 DEF until turn end."
+  },
+  {
+    "key": "web",
+    "cardType": "Strain",
+    "implementation": "genesis-alpha-engine",
+    "description": "Guard — Reduce the attacker’s ATK by 600 once per field stay."
+  },
+  {
+    "key": "dream",
+    "cardType": "Strain",
+    "implementation": "genesis-alpha-engine",
+    "description": "Awaken — Draw one card."
+  },
+  {
+    "key": "aurora",
+    "cardType": "Strain",
+    "implementation": "genesis-alpha-engine",
+    "description": "Guard — Reduce incoming combat LP damage by 400."
+  },
+  {
+    "key": "prism",
+    "cardType": "Strain",
+    "implementation": "genesis-alpha-engine",
+    "description": "Awaken — Remove one active temporary negative effect from a revealed ally."
+  },
+  {
+    "key": "roar",
+    "cardType": "Strain",
+    "implementation": "genesis-alpha-engine",
+    "description": "Strike — Gain 400 ATK if another Mango strain is allied."
+  },
+  {
+    "key": "royal",
+    "cardType": "Strain",
+    "implementation": "genesis-alpha-engine",
+    "description": "Guard — While in Defense Position, gain 400 DEF for this battle."
+  },
+  {
+    "key": "renew",
+    "cardType": "Strain",
+    "implementation": "genesis-alpha-engine",
+    "description": "Awaken — Restore 600 LP."
+  },
+  {
+    "key": "illusion",
+    "cardType": "Strain",
+    "implementation": "genesis-alpha-engine",
+    "description": "Guard — Reduce the attacker’s ATK by 400 for this battle."
+  },
+  {
+    "key": "solar",
+    "cardType": "Strain",
+    "implementation": "genesis-alpha-engine",
+    "description": "Strike — Gain 400 ATK against a strain in Attack Position."
+  }
+]
