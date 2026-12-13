@@ -1,0 +1,5387 @@
+{
+  "version": "1.6-alpha",
+  "status": "140 planned strains; 137 local playable prototypes, 3 identity holds; no print approval",
+  "source": "genetic-wars-v09-source.zip cards.json and rules.json; current conversation approved visual register and production plan",
+  "capacity": {
+    "Strain": 500,
+    "Equipment": 200,
+    "Environment": 150,
+    "Pressure": 150
+  },
+  "rules": {
+    "version": "0.9",
+    "players": 2,
+    "startingLP": 10000,
+    "maxLP": 10000,
+    "deckSize": 30,
+    "startingHand": 7,
+    "drawPerTurn": 1,
+    "handLimit": null,
+    "minStrains": 15,
+    "standardCopies": 2,
+    "devastationCopies": 1,
+    "maxDevastation": 3,
+    "deploymentsPerTurn": 1,
+    "maxActiveStrains": 3,
+    "equipmentActivations": null,
+    "equipmentAttachments": null,
+    "pressureActivations": 2,
+    "setPressureSlots": 3,
+    "persistentPressurePerPlayer": 1,
+    "globalEnvironmentSlots": 1,
+    "environmentActivationsPerPlayerPerTurn": 1,
+    "ascensionUses": 1,
+    "ascensionDieSides": 6,
+    "ascensionMultiplier": 1000,
+    "infestationLoss": 1000,
+    "firstPlayerDraws": true,
+    "firstPlayerAttacks": false,
+    "banishmentPermanent": true
+  },
+  "environment_rules": {
+    "one_type_per_strain": false,
+    "active_environment_global": 1,
+    "applies_to_both_players": true,
+    "activation": "Once per player per turn, legal response windows only",
+    "matching_bonus_only_once": true,
+    "concealed": "No class-specific bonus until revealed",
+    "ascension_compatible": true,
+    "base_boost_total": 400,
+    "statistical_balance": "unverified",
+    "no_automatic_type_advantage": true,
+    "environment_replacement": "Discard previous active Environment; recompute bonuses from base stats and other effects; do not mutate base stats.",
+    "duo_rule": "Each distinct matching type grants its own +100 ATK and +100 DEF; one global active environment.",
+    "max_types_per_strain": 2,
+    "chimera_rule": "Two distinct types, both match independently; up to 400 points from a Duo. Assign individually, not automatically.",
+    "duo_boost_total_per_matching_type": 200
+  },
+  "visual_standard": {
+    "top": "THC only",
+    "top_left": "Exact approved matching PNG, never regenerate; preserve aspect ratio and label",
+    "footer_center": "DTF for DTF-bred strains; actual breeder credit for others",
+    "footer_bottom": "GENETIC WARS TCG",
+    "footer_right": "Permanent collector number",
+    "rarity_printed": false,
+    "seed_man": false,
+    "character": "Unique fantasy creature or character must dominate artwork",
+    "print_inches": [
+      2.5,
+      3.5
+    ],
+    "sheet": "US Letter portrait 3x3 shared edges",
+    "minimum_effective_ppi": 300,
+    "environment_emblem_placement": "center, two side by side for Duo; exact PNG source",
+    "strain_emblem_placement": "upper left; two side by side for Chimera; exact PNG source"
+  },
+  "environment_types": [
+    {
+      "id": "tropical",
+      "emblem_id": "TYPE-01",
+      "name": "Tropical",
+      "foundational_environment": "Tropical Paradise",
+      "boost_atk": 300,
+      "boost_def": 100,
+      "emblem_asset": "assets/environment/tropical.png",
+      "original_filename": "tropical_lagoon_fantasy_emblem.png",
+      "sha256": "efa8da0287c3f57af59f56fc4b931e90d40f2a6f5fd62dca090a17a8797d5900",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Palm trees, mangoes, sunset and waterfall lagoon",
+      "palette": [
+        "#EDB447",
+        "#168B80",
+        "#204C38"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-001"
+    },
+    {
+      "id": "berry",
+      "emblem_id": "TYPE-02",
+      "name": "Berry",
+      "foundational_environment": "Berry Highlands",
+      "boost_atk": 200,
+      "boost_def": 200,
+      "emblem_asset": "assets/environment/berry.png",
+      "original_filename": "enchanted_berry_moonlit_emblem.png",
+      "sha256": "fb50a4f5fc15efeac05c28584826fdfe48fc2aa1a8831387e34a089932fbe0c5",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Blueberries, blackberries, violet moonlit forest and waterfalls",
+      "palette": [
+        "#AA85EF",
+        "#30234F",
+        "#174DB0"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-002"
+    },
+    {
+      "id": "sweet",
+      "emblem_id": "TYPE-03",
+      "name": "Sweet",
+      "foundational_environment": "Candy Kingdom",
+      "boost_atk": 100,
+      "boost_def": 300,
+      "emblem_asset": "assets/environment/sweet.png",
+      "original_filename": "sweet_realm_candy_castle_emblem.png",
+      "sha256": "619170f4b063c1d8161c8ac835ab502d34917307657ef3f95cf199fce370bf4a",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Pink candy castle, bubbles and rainbow river",
+      "palette": [
+        "#F58ED1",
+        "#51254D",
+        "#63E5EC"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-003"
+    },
+    {
+      "id": "gas",
+      "emblem_id": "TYPE-04",
+      "name": "Gas",
+      "foundational_environment": "Gas Wasteland",
+      "boost_atk": 400,
+      "boost_def": 0,
+      "emblem_asset": "assets/environment/gas.png",
+      "original_filename": "gas_toxic_alchemy_world.png",
+      "sha256": "4a7d496dd9ddcf63ae541c2f1a5b25ca03b4642b40a9953a53744538b8e8166a",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Acid green smoke, industrial volcanic landscape, amber resin",
+      "palette": [
+        "#B8E94D",
+        "#293B22",
+        "#D6A243"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-004"
+    },
+    {
+      "id": "frost",
+      "emblem_id": "TYPE-05",
+      "name": "Frost",
+      "foundational_environment": "Frozen Tundra",
+      "boost_atk": 0,
+      "boost_def": 400,
+      "emblem_asset": "assets/environment/frost.png",
+      "original_filename": "frost_aurora_ice_medallion.png",
+      "sha256": "4cc692b6184bcd7b454c389d0c3a202bc808972201d29d1822c16d7b4c560529",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Snowy mountains, ice crystals and aurora",
+      "palette": [
+        "#9EE6FF",
+        "#204159",
+        "#E1F5FF"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-005"
+    },
+    {
+      "id": "earth",
+      "emblem_id": "TYPE-06",
+      "name": "Earth",
+      "foundational_environment": "Ancient Mountains",
+      "boost_atk": 100,
+      "boost_def": 300,
+      "emblem_asset": "assets/environment/earth.png",
+      "original_filename": "earth_s_ancient_temple_emblem.png",
+      "sha256": "8c4a7bd4612c494690a6ab57b6ca19850aedece63b276da055c5a013de7dfa10",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Sandstone cliffs, rooted tree and stone temple",
+      "palette": [
+        "#C6A175",
+        "#423727",
+        "#B67624"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-006"
+    },
+    {
+      "id": "forest",
+      "emblem_id": "TYPE-07",
+      "name": "Forest",
+      "foundational_environment": "Evergreen Sanctuary",
+      "boost_atk": 200,
+      "boost_def": 200,
+      "emblem_asset": "assets/environment/forest.png",
+      "original_filename": "enchanted_forest_jeweled_emblem.png",
+      "sha256": "a546e8324219f3560349961ac334412348fac423ab01fb21e3a49b7f4c1e7ea4",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Evergreen woodland, moss, ferns, mushrooms and sunbeams",
+      "palette": [
+        "#71CF8B",
+        "#183D2D",
+        "#E8BC45"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-007"
+    }
+  ],
+  "strains": [
+    {
+      "collector_id": "001",
+      "engine_id": "S01",
+      "engine_mapping": "prototype_mapped",
+      "name": "6 Thousand Dollar Snake",
+      "generation": "F1 Reg",
+      "breeder": "DTF",
+      "environment_type": "tropical",
+      "character": "Serpent",
+      "atk": 2400,
+      "defense": 1800,
+      "ability_name": "Venom Strike",
+      "ability_text": "Strike — Target loses 400 DEF for this battle.",
+      "pedigree": "Blue Mango F3 × Cali Orange",
+      "pedigree_note": "user-established cross",
+      "card_palette": "Crimson, purple, gold",
+      "emblem": "Palm trees, mangoes, sunset and waterfall lagoon",
+      "environment_boost": {
+        "atk": 300,
+        "def": 100
+      },
+      "prior_visual_approved": true,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2400,
+      "engine_def": 1800,
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 400 for this battle.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Check trigger and combat duration against engine full effect.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-01",
+      "emblem_asset": "assets/environment/tropical.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "art_description": "Coiled giant serpent with gold-edged crimson scales, purple venom glow, tropical ruins and orange fruit. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "002",
+      "engine_id": "S02",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Cali Glue",
+      "generation": "F1 Reg",
+      "breeder": "DTF",
+      "environment_type": "gas",
+      "character": "Resin Gorilla",
+      "atk": 1600,
+      "defense": 2400,
+      "ability_name": "Resin Trap",
+      "ability_text": "Awaken — One enemy cannot attack during its next turn.",
+      "pedigree": "Cali Glue × Blueberry Butcher",
+      "pedigree_note": "founding pedigree from prior user corrections; reconcile printed ancestry",
+      "card_palette": "Electric blue, amber",
+      "emblem": "Acid green smoke, industrial volcanic landscape, amber resin",
+      "environment_boost": {
+        "atk": 400,
+        "def": 0
+      },
+      "prior_visual_approved": true,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1600,
+      "engine_def": 2400,
+      "engine_effect_text": "Awaken — One enemy cannot attack during its next turn.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-04",
+      "emblem_asset": "assets/environment/gas.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "art_description": "Massive armored gorilla with amber resin gauntlets, electric-blue fur highlights and a dark industrial landscape. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "003",
+      "engine_id": "S03",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Bubblegum",
+      "generation": "F1 Reg",
+      "breeder": "DTF",
+      "environment_type": "sweet",
+      "character": "Bubble Sorceress",
+      "atk": 1700,
+      "defense": 2100,
+      "ability_name": "Bubble Shield",
+      "ability_text": "Prevent this strain’s first combat destruction while on the field.",
+      "pedigree": "Bubblelicious × Blueberry Butcher",
+      "pedigree_note": "founding pedigree from prior user corrections; verify before final print",
+      "card_palette": "Pink, violet, cyan",
+      "emblem": "Pink candy castle, bubbles and rainbow river",
+      "environment_boost": {
+        "atk": 100,
+        "def": 300
+      },
+      "prior_visual_approved": true,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1700,
+      "engine_def": 2100,
+      "engine_effect_text": "Bubble Shield — Once per field stay, prevent combat destruction and resulting LP damage.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Engine stats 1900/2100 differ from print proposal 1700/2100.",
+        "Engine also prevents resulting LP damage; printed ability omits that detail. Resolve in rulebook or text.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval.",
+        "Alpha uses artwork ATK 1700 and existing shield behavior; final wording needs owner review."
+      ],
+      "emblem_id": "TYPE-03",
+      "emblem_asset": "assets/environment/sweet.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "art_description": "Bubble sorceress conjuring translucent pink and cyan spheres, candy crystals and a magical shield. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "004",
+      "engine_id": "S04",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Mango",
+      "generation": "F3 Reg",
+      "breeder": "DTF",
+      "environment_type": "tropical",
+      "character": "Ancient Dragon",
+      "atk": 2000,
+      "defense": 2200,
+      "ability_name": "Regeneration",
+      "ability_text": "End — Restore 400 LP.",
+      "pedigree": "Blue Mango F2 × Blue Mango F2",
+      "pedigree_note": "founding ancestry only; immediate F3 parents not verified here",
+      "card_palette": "Sapphire, gold",
+      "emblem": "Palm trees, mangoes, sunset and waterfall lagoon",
+      "environment_boost": {
+        "atk": 300,
+        "def": 100
+      },
+      "prior_visual_approved": true,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2000,
+      "engine_def": 2200,
+      "engine_effect_text": "End — Restore 400 LP.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-01",
+      "emblem_asset": "assets/environment/tropical.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "art_description": "Ancient sapphire dragon with weathered gold horns, immense wings, mangoes and a tropical waterfall. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "005",
+      "engine_id": "S05",
+      "engine_mapping": "prototype_mapped",
+      "name": "Berry Blue",
+      "generation": "F2",
+      "breeder": "DTF",
+      "environment_type": "berry",
+      "character": "Frost Wolf",
+      "atk": 1700,
+      "defense": 2300,
+      "ability_name": "Deep Freeze",
+      "ability_text": "Awaken — One enemy loses 600 ATK through its next turn.",
+      "pedigree": "Blueberry Butcher × Blueberry Butcher",
+      "pedigree_note": "direct pedigree and seed designation unresolved",
+      "card_palette": "Ice blue, violet",
+      "emblem": "Blueberries, blackberries, violet moonlit forest and waterfalls",
+      "environment_boost": {
+        "atk": 200,
+        "def": 200
+      },
+      "prior_visual_approved": true,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1700,
+      "engine_def": 2300,
+      "engine_effect_text": "Awaken — One enemy loses 600 ATK through its next turn.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Do not invent or print an unverified cross.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-02",
+      "emblem_asset": "assets/environment/berry.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "art_description": "Violet-blue frost wolf with icy fur and glowing eyes amid moonlit berry shrubs and crystals. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "006",
+      "engine_id": "S06",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Frequency",
+      "generation": "F1 Reg",
+      "breeder": "DTF",
+      "environment_type": "berry",
+      "character": "Energy Entity",
+      "atk": 2400,
+      "defense": 1800,
+      "ability_name": "Frequency Pulse",
+      "ability_text": "Strike — Gain 400 ATK if another Frequency strain is allied.",
+      "pedigree": "Frequency Shift × Blueberry Butcher",
+      "pedigree_note": "founding pedigree from prior user corrections",
+      "card_palette": "Electric blue, purple",
+      "emblem": "Blueberries, blackberries, violet moonlit forest and waterfalls",
+      "environment_boost": {
+        "atk": 200,
+        "def": 200
+      },
+      "prior_visual_approved": true,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2400,
+      "engine_def": 1800,
+      "engine_effect_text": "Strike — Gain 400 ATK if another Frequency strain is allied.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Engine requires another Blue Frequency; proposed text allows Frequency-family allies. Resolve before release.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-02",
+      "emblem_asset": "assets/environment/berry.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "art_description": "Humanoid energy entity formed from electric-blue and violet lightning in an enchanted berry valley. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "007",
+      "engine_id": "S07",
+      "engine_mapping": "prototype_mapped",
+      "name": "Zestberry",
+      "generation": "F1",
+      "breeder": "DTF",
+      "environment_type": "tropical",
+      "character": "Citrus Phoenix",
+      "atk": 2400,
+      "defense": 1600,
+      "ability_name": "Citrus Surge",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": "Blue Mango F2 × Cali Orange",
+      "pedigree_note": "user-established cross; seed designation to verify",
+      "card_palette": "Orange, gold, sapphire",
+      "emblem": "Palm trees, mangoes, sunset and waterfall lagoon",
+      "environment_boost": {
+        "atk": 300,
+        "def": 100
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2400,
+      "engine_def": 1600,
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval.",
+        "Balance experiment: lower base ATK by 200; signature effect unchanged; artwork must be regenerated from updated master after review."
+      ],
+      "emblem_id": "TYPE-01",
+      "emblem_asset": "assets/environment/tropical.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "art_description": "Radiant orange-gold citrus phoenix with spread wings, tropical canopy and fruit accents. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction",
+      "pre_balance_atk": 2600,
+      "balance_status": "provisional_attack_tuning"
+    },
+    {
+      "collector_id": "008",
+      "engine_id": "S08",
+      "engine_mapping": "prototype_mapped",
+      "name": "Green Poison",
+      "generation": "F2 Fem",
+      "breeder": null,
+      "environment_type": "gas",
+      "character": "Venom Basilisk",
+      "atk": 2200,
+      "defense": 2000,
+      "ability_name": "Poison Cloud",
+      "ability_text": "Defeat — Deal 400 additional LP damage.",
+      "pedigree": null,
+      "pedigree_note": "direct pedigree unresolved",
+      "card_palette": "Emerald, acid green, black",
+      "emblem": "Acid green smoke, industrial volcanic landscape, amber resin",
+      "environment_boost": {
+        "atk": 400,
+        "def": 0
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2200,
+      "engine_def": 2000,
+      "engine_effect_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Check trigger and combat duration against engine full effect.",
+        "Do not invent or print an unverified cross.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-04",
+      "emblem_asset": "assets/environment/gas.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "art_description": "Emerald venom basilisk with jagged scales, acid-green mist and dark volcanic industrial rocks. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "009",
+      "engine_id": "S09",
+      "engine_mapping": "prototype_mapped",
+      "name": "Mighty Mango",
+      "generation": "F1 BX1",
+      "breeder": "DTF",
+      "environment_type": "tropical",
+      "character": "Tropical Titan",
+      "atk": 2400,
+      "defense": 1600,
+      "ability_name": "Titan Smash",
+      "ability_text": "Strike — Target loses 200 DEF for this battle.",
+      "pedigree": "Blue Mango F2 × Somango XXL",
+      "pedigree_note": "user-established cross",
+      "card_palette": "Gold, orange, blue",
+      "emblem": "Palm trees, mangoes, sunset and waterfall lagoon",
+      "environment_boost": {
+        "atk": 300,
+        "def": 100
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2400,
+      "engine_def": 1600,
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Check trigger and combat duration against engine full effect.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval.",
+        "Balance experiment: lower base ATK by 400; signature effect unchanged; artwork must be regenerated from updated master after review."
+      ],
+      "emblem_id": "TYPE-01",
+      "emblem_asset": "assets/environment/tropical.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "art_description": "Towering tropical titan with golden armor, mango motifs and jungle temple ruins. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction",
+      "pre_balance_atk": 2800,
+      "balance_status": "provisional_attack_tuning"
+    },
+    {
+      "collector_id": "010",
+      "engine_id": "S10",
+      "engine_mapping": "prototype_mapped",
+      "name": "Mango Bubbles",
+      "generation": "F1",
+      "breeder": "DTF",
+      "environment_type": "sweet",
+      "character": "Bubble Dragon",
+      "atk": 1900,
+      "defense": 2300,
+      "ability_name": "Bubble Burst",
+      "ability_text": "Fall — Deal 400 LP damage to your opponent.",
+      "pedigree": "Blue Bubblegum F1 × Blue Mango F2",
+      "pedigree_note": "user-established cross; seed designation to verify",
+      "card_palette": "Pink, turquoise, mango gold",
+      "emblem": "Pink candy castle, bubbles and rainbow river",
+      "environment_boost": {
+        "atk": 100,
+        "def": 300
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1900,
+      "engine_def": 2300,
+      "engine_effect_text": "Fall — When destroyed by combat, deal 400 LP damage to your opponent.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-03",
+      "emblem_asset": "assets/environment/sweet.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "art_description": "Pink and turquoise bubble dragon with floating candy spheres and mango-gold highlights. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "011",
+      "engine_id": "S11",
+      "engine_mapping": "prototype_mapped",
+      "name": "Berry Lemonade",
+      "generation": "F1",
+      "breeder": "DTF",
+      "environment_type": "berry",
+      "character": "Acid Elemental",
+      "atk": 2300,
+      "defense": 1900,
+      "ability_name": "Acid Burst",
+      "ability_text": "Awaken — One enemy loses 400 DEF until turn end.",
+      "pedigree": "Lemon OG Haze × Blueberry Butcher",
+      "pedigree_note": "direct pedigree unresolved",
+      "card_palette": "Lemon yellow, violet, berry blue",
+      "emblem": "Blueberries, blackberries, violet moonlit forest and waterfalls",
+      "environment_boost": {
+        "atk": 200,
+        "def": 200
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2300,
+      "engine_def": 1900,
+      "engine_effect_text": "Awaken — One enemy loses 400 DEF until turn end.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Engine draft trigger/effect wording needs equivalence check.",
+        "Do not invent or print an unverified cross.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-02",
+      "emblem_asset": "assets/environment/berry.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "art_description": "Lemon-yellow acid elemental with violet and blue liquid energy, lemon and berry motifs. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "012",
+      "engine_id": "S12",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Widow",
+      "generation": "F1 Fem",
+      "breeder": null,
+      "environment_type": "gas",
+      "character": "Crystal Arachnid",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Widow’s Web",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 600 once per field stay.",
+      "pedigree": null,
+      "pedigree_note": "direct pedigree unresolved",
+      "card_palette": "Sapphire, silver, midnight black",
+      "emblem": "Acid green smoke, industrial volcanic landscape, amber resin",
+      "environment_boost": {
+        "atk": 400,
+        "def": 0
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2200,
+      "engine_def": 1800,
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 600 once per field stay.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Engine draft trigger/effect wording needs equivalence check.",
+        "Do not invent or print an unverified cross.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-04",
+      "emblem_asset": "assets/environment/gas.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "art_description": "Large crystalline arachnid with sapphire armor, silver webbing and a midnight industrial cavern. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "013",
+      "engine_id": "S21",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Dream Auto",
+      "generation": "F2 Auto",
+      "breeder": null,
+      "environment_type": "berry",
+      "character": "Dream Spirit",
+      "atk": 1800,
+      "defense": 2000,
+      "ability_name": "Dreamwalk",
+      "ability_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "pedigree_note": "direct pedigree unresolved",
+      "card_palette": "Sky blue, lavender, silver",
+      "emblem": "Blueberries, blackberries, violet moonlit forest and waterfalls",
+      "environment_boost": {
+        "atk": 200,
+        "def": 200
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1800,
+      "engine_def": 2000,
+      "engine_effect_text": "Awaken — Draw one card.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "No existing engine ID mapped; allocate after review.",
+        "Do not invent or print an unverified cross.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-02",
+      "emblem_asset": "assets/environment/berry.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "art_description": "Ethereal lavender and sky-blue dream spirit with flowing luminous trails in a moonlit berry realm. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "014",
+      "engine_id": "S13",
+      "engine_mapping": "prototype_mapped",
+      "name": "Northern Lights Auto",
+      "generation": "Auto Fem",
+      "breeder": null,
+      "environment_type": "frost",
+      "character": "Aurora Bear",
+      "atk": 1800,
+      "defense": 2400,
+      "ability_name": "Aurora Shield",
+      "ability_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "pedigree": null,
+      "pedigree_note": "candidate engine match Northern Lights; auto edition and pedigree must be verified",
+      "card_palette": "Emerald, ice blue, aurora purple",
+      "emblem": "Snowy mountains, ice crystals and aurora",
+      "environment_boost": {
+        "atk": 0,
+        "def": 400
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1800,
+      "engine_def": 2400,
+      "engine_effect_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Engine name/trigger differs; candidate mapping only.",
+        "Do not invent or print an unverified cross.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-05",
+      "emblem_asset": "assets/environment/frost.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "art_description": "Powerful white aurora bear with icy armor, snowy terrain and green-purple northern lights. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "015",
+      "engine_id": "S16",
+      "engine_mapping": "prototype_mapped",
+      "name": "Rainbow Bubblegum",
+      "generation": "F1",
+      "breeder": "AMFIBEON × DTF Genetics",
+      "environment_type": "sweet",
+      "character": "Prism Sorceress",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Prismatic Barrier",
+      "ability_text": "Awaken — Remove one temporary negative effect from an ally.",
+      "pedigree": "Blue Bubblegum F1 × Rainbow Belts F1",
+      "pedigree_note": "user-established cross; collaboration AMFIBEON and DTF Genetics",
+      "card_palette": "Iridescent rainbow",
+      "emblem": "Pink candy castle, bubbles and rainbow river",
+      "environment_boost": {
+        "atk": 100,
+        "def": 300
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1800,
+      "engine_def": 2200,
+      "engine_effect_text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "Engine draft trigger/effect wording needs equivalence check.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-03",
+      "emblem_asset": "assets/environment/sweet.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "art_description": "Prism sorceress with iridescent rainbow magic, pink candy crystals and refracted light. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "016",
+      "engine_id": "S22",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Mango",
+      "generation": "F1 Reg",
+      "breeder": "DTF",
+      "environment_type": "tropical",
+      "character": "Sapphire Dragon",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Ancestral Roar",
+      "ability_text": "Strike — Gain 400 ATK if another Mango strain is allied.",
+      "pedigree": "Somango XXL × Blueberry Butcher",
+      "pedigree_note": "user-established cross",
+      "card_palette": "Royal blue, gold",
+      "emblem": "Palm trees, mangoes, sunset and waterfall lagoon",
+      "environment_boost": {
+        "atk": 300,
+        "def": 100
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2200,
+      "engine_def": 1800,
+      "engine_effect_text": "Strike — Gain 400 ATK if another Mango strain is allied.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "No existing engine ID mapped; allocate after review.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-01",
+      "emblem_asset": "assets/environment/tropical.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "art_description": "Youthful sapphire-blue dragon with gold horns and wings, mangoes, blueberries and a tropical waterfall. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "017",
+      "engine_id": "S23",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Mango",
+      "generation": "F2 Reg",
+      "breeder": "DTF",
+      "environment_type": "tropical",
+      "character": "Royal Dragon",
+      "atk": 1900,
+      "defense": 2300,
+      "ability_name": "Royal Guard",
+      "ability_text": "Guard — Gain 400 DEF for this battle.",
+      "pedigree": "Blue Mango F1 × Blue Mango F1",
+      "pedigree_note": "user-established cross; seed edition to select",
+      "card_palette": "Sapphire, amber",
+      "emblem": "Palm trees, mangoes, sunset and waterfall lagoon",
+      "environment_boost": {
+        "atk": 300,
+        "def": 100
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1900,
+      "engine_def": 2300,
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "No existing engine ID mapped; allocate after review.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-01",
+      "emblem_asset": "assets/environment/tropical.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "art_description": "Regal sapphire dragon with amber crown-like crest, broad wings and an imposing defensive stance. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "018",
+      "engine_id": "S24",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Mango",
+      "generation": "F4 Reg",
+      "breeder": "DTF",
+      "environment_type": "tropical",
+      "character": "Elder Dragon",
+      "atk": 2300,
+      "defense": 2100,
+      "ability_name": "Ancient Renewal",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "pedigree": "Blue Mango F3 × Blue Mango F3",
+      "pedigree_note": "user-established cross; seed edition to select",
+      "card_palette": "Platinum, gold, deep blue",
+      "emblem": "Palm trees, mangoes, sunset and waterfall lagoon",
+      "environment_boost": {
+        "atk": 300,
+        "def": 100
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2300,
+      "engine_def": 2100,
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "No existing engine ID mapped; allocate after review.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-01",
+      "emblem_asset": "assets/environment/tropical.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "art_description": "Ancient elder dragon with platinum-gold armor, deep-blue scales and a majestic tropical sanctuary. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "019",
+      "engine_id": "S25",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Bubblegum",
+      "generation": "F2",
+      "breeder": "DTF",
+      "environment_type": "sweet",
+      "character": "Illusion Enchantress",
+      "atk": 2000,
+      "defense": 2000,
+      "ability_name": "Illusion Guard",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": "Blue Bubblegum F1 × Blue Bubblegum F1",
+      "pedigree_note": "F2 confirmed; immediate parents to verify",
+      "card_palette": "Magenta, violet, cyan",
+      "emblem": "Pink candy castle, bubbles and rainbow river",
+      "environment_boost": {
+        "atk": 100,
+        "def": 300
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2000,
+      "engine_def": 2000,
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "No existing engine ID mapped; allocate after review.",
+        "Do not invent or print an unverified cross.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval."
+      ],
+      "emblem_id": "TYPE-03",
+      "emblem_asset": "assets/environment/sweet.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "art_description": "Magenta-violet enchantress with cyan mirages, mirrored figures and iridescent bubble magic. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction"
+    },
+    {
+      "collector_id": "020",
+      "engine_id": "S26",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Mango F3 × Agent Orange",
+      "generation": "F1 Reg",
+      "breeder": "DTF",
+      "environment_type": "tropical",
+      "character": "Solar Warrior",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Solar Strike",
+      "ability_text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "pedigree": "Blue Mango F3 × Agent Orange",
+      "pedigree_note": "user-established cross",
+      "card_palette": "Solar orange, crimson, sapphire",
+      "emblem": "Palm trees, mangoes, sunset and waterfall lagoon",
+      "environment_boost": {
+        "atk": 300,
+        "def": 100
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2300,
+      "engine_def": 1700,
+      "engine_effect_text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "release_status": "hold_for_reconciliation",
+      "notes": [
+        "No existing engine ID mapped; allocate after review.",
+        "Playable alpha mapping; not final artwork, pedigree, or competitive approval.",
+        "Balance experiment: lower base ATK by 200; signature effect unchanged; artwork must be regenerated from updated master after review."
+      ],
+      "emblem_id": "TYPE-01",
+      "emblem_asset": "assets/environment/tropical.png",
+      "environment_assignment_status": "proposed",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "art_description": "Armored solar warrior wielding a radiant orange blade, crimson and sapphire accents, tropical ruins. Include a recognizable flowering cannabis plant without obscuring the character.",
+      "art_description_status": "proposed visual direction",
+      "pre_balance_atk": 2500,
+      "balance_status": "provisional_attack_tuning"
+    },
+    {
+      "collector_id": "021",
+      "engine_id": "S27",
+      "engine_mapping": "prototype_mapped",
+      "name": "Skunk #1",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Smog Stalker",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Pungent Strike",
+      "ability_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "engine_effect_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "pedigree": null,
+      "pedigree_note": "Unverified; do not infer breeder, ancestry, or seed edition.",
+      "card_palette": "Acid-green smoke, black armor, amber accents",
+      "art_description": "A stealthy skunk-inspired armored beast emerging from green industrial haze. Include a recognizable flowering cannabis plant; keep the character prominent.",
+      "art_description_status": "proposed visual direction",
+      "emblem": "Acid green smoke, industrial volcanic landscape, amber resin",
+      "emblem_id": "TYPE-04",
+      "emblem_asset": "assets/environment/gas.png",
+      "environment_boost": {
+        "atk": 400,
+        "def": 0
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2200,
+      "engine_def": 1800,
+      "release_status": "hold_for_reconciliation",
+      "environment_assignment_status": "proposed",
+      "balance_status": "provisional_expansion",
+      "notes": [
+        "Expansion candidate; not verified as DTF-owned or bred.",
+        "Reuses tested effect implementation; final card wording, breeder and classification await approval."
+      ]
+    },
+    {
+      "collector_id": "022",
+      "engine_id": "S28",
+      "engine_mapping": "prototype_mapped",
+      "name": "White Widow",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Glacial Weaver",
+      "atk": 2000,
+      "defense": 2100,
+      "ability_name": "Ice Web",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 600 once per field stay.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 600 once per field stay.",
+      "pedigree": null,
+      "pedigree_note": "Unverified; do not infer breeder, ancestry, or seed edition.",
+      "card_palette": "Silver, ice blue, violet",
+      "art_description": "A pale crystalline spider spinning frost-covered webs under an aurora. Include a recognizable flowering cannabis plant; keep the character prominent.",
+      "art_description_status": "proposed visual direction",
+      "emblem": "Snowy mountains, ice crystals and aurora",
+      "emblem_id": "TYPE-05",
+      "emblem_asset": "assets/environment/frost.png",
+      "environment_boost": {
+        "atk": 0,
+        "def": 400
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2000,
+      "engine_def": 2100,
+      "release_status": "hold_for_reconciliation",
+      "environment_assignment_status": "proposed",
+      "balance_status": "provisional_expansion",
+      "notes": [
+        "Expansion candidate; not verified as DTF-owned or bred.",
+        "Reuses tested effect implementation; final card wording, breeder and classification await approval."
+      ]
+    },
+    {
+      "collector_id": "023",
+      "engine_id": "S29",
+      "engine_mapping": "prototype_mapped",
+      "name": "White Rhino",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Glacier Rhino",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Glacial Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "pedigree_note": "Unverified; do not infer breeder, ancestry, or seed edition.",
+      "card_palette": "Silver, cobalt, ice blue",
+      "art_description": "A massive rhinoceros guardian in layered ice armor. Include a recognizable flowering cannabis plant; keep the character prominent.",
+      "art_description_status": "proposed visual direction",
+      "emblem": "Snowy mountains, ice crystals and aurora",
+      "emblem_id": "TYPE-05",
+      "emblem_asset": "assets/environment/frost.png",
+      "environment_boost": {
+        "atk": 0,
+        "def": 400
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1900,
+      "engine_def": 2100,
+      "release_status": "hold_for_reconciliation",
+      "environment_assignment_status": "proposed",
+      "balance_status": "provisional_expansion",
+      "notes": [
+        "Expansion candidate; not verified as DTF-owned or bred.",
+        "Reuses tested effect implementation; final card wording, breeder and classification await approval."
+      ]
+    },
+    {
+      "collector_id": "024",
+      "engine_id": "S30",
+      "engine_mapping": "prototype_mapped",
+      "name": "Ice",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Ice Elemental",
+      "atk": 2000,
+      "defense": 2100,
+      "ability_name": "Frost Bind",
+      "ability_text": "Awaken — One enemy loses 600 ATK through its next turn.",
+      "engine_effect_text": "Awaken — One enemy loses 600 ATK through its next turn.",
+      "pedigree": null,
+      "pedigree_note": "Unverified; do not infer breeder, ancestry, or seed edition.",
+      "card_palette": "Ice blue, white, aurora green",
+      "art_description": "A humanoid ice elemental casting frozen energy in a glacial valley. Include a recognizable flowering cannabis plant; keep the character prominent.",
+      "art_description_status": "proposed visual direction",
+      "emblem": "Snowy mountains, ice crystals and aurora",
+      "emblem_id": "TYPE-05",
+      "emblem_asset": "assets/environment/frost.png",
+      "environment_boost": {
+        "atk": 0,
+        "def": 400
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2000,
+      "engine_def": 2100,
+      "release_status": "hold_for_reconciliation",
+      "environment_assignment_status": "proposed",
+      "balance_status": "provisional_expansion",
+      "notes": [
+        "Expansion candidate; not verified as DTF-owned or bred.",
+        "Reuses tested effect implementation; final card wording, breeder and classification await approval."
+      ]
+    },
+    {
+      "collector_id": "025",
+      "engine_id": "S31",
+      "engine_mapping": "prototype_mapped",
+      "name": "Hindu Kush",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Stone Sentinel",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Mountain Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "pedigree_note": "Unverified; do not infer breeder, ancestry, or seed edition.",
+      "card_palette": "Sandstone, gold, bronze",
+      "art_description": "A towering sandstone guardian standing before ancient mountain temples. Include a recognizable flowering cannabis plant; keep the character prominent.",
+      "art_description_status": "proposed visual direction",
+      "emblem": "Sandstone cliffs, rooted tree and stone temple",
+      "emblem_id": "TYPE-06",
+      "emblem_asset": "assets/environment/earth.png",
+      "environment_boost": {
+        "atk": 100,
+        "def": 300
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1900,
+      "engine_def": 2100,
+      "release_status": "hold_for_reconciliation",
+      "environment_assignment_status": "proposed",
+      "balance_status": "provisional_expansion",
+      "notes": [
+        "Expansion candidate; not verified as DTF-owned or bred.",
+        "Reuses tested effect implementation; final card wording, breeder and classification await approval."
+      ]
+    },
+    {
+      "collector_id": "026",
+      "engine_id": "S32",
+      "engine_mapping": "prototype_mapped",
+      "name": "Afghan Kush",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Ancient Golem",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "Stone Renewal",
+      "ability_text": "End — Restore 400 LP.",
+      "engine_effect_text": "End — Restore 400 LP.",
+      "pedigree": null,
+      "pedigree_note": "Unverified; do not infer breeder, ancestry, or seed edition.",
+      "card_palette": "Ochre, bronze, moss",
+      "art_description": "An ancient stone golem with luminous amber runes and a rooted temple backdrop. Include a recognizable flowering cannabis plant; keep the character prominent.",
+      "art_description_status": "proposed visual direction",
+      "emblem": "Sandstone cliffs, rooted tree and stone temple",
+      "emblem_id": "TYPE-06",
+      "emblem_asset": "assets/environment/earth.png",
+      "environment_boost": {
+        "atk": 100,
+        "def": 300
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1800,
+      "engine_def": 2300,
+      "release_status": "hold_for_reconciliation",
+      "environment_assignment_status": "proposed",
+      "balance_status": "provisional_expansion",
+      "notes": [
+        "Expansion candidate; not verified as DTF-owned or bred.",
+        "Reuses tested effect implementation; final card wording, breeder and classification await approval."
+      ]
+    },
+    {
+      "collector_id": "027",
+      "engine_id": "S33",
+      "engine_mapping": "prototype_mapped",
+      "name": "Hash Plant",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Amber Colossus",
+      "atk": 2000,
+      "defense": 2200,
+      "ability_name": "Amber Bulwark",
+      "ability_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "engine_effect_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "pedigree": null,
+      "pedigree_note": "Unverified; do not infer breeder, ancestry, or seed edition.",
+      "card_palette": "Amber, brown, brass",
+      "art_description": "An armored colossus with amber mineral plates among sandstone cliffs. Include a recognizable flowering cannabis plant; keep the character prominent.",
+      "art_description_status": "proposed visual direction",
+      "emblem": "Sandstone cliffs, rooted tree and stone temple",
+      "emblem_id": "TYPE-06",
+      "emblem_asset": "assets/environment/earth.png",
+      "environment_boost": {
+        "atk": 100,
+        "def": 300
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2000,
+      "engine_def": 2200,
+      "release_status": "hold_for_reconciliation",
+      "environment_assignment_status": "proposed",
+      "balance_status": "provisional_expansion",
+      "notes": [
+        "Expansion candidate; not verified as DTF-owned or bred.",
+        "Reuses tested effect implementation; final card wording, breeder and classification await approval."
+      ]
+    },
+    {
+      "collector_id": "028",
+      "engine_id": "S34",
+      "engine_mapping": "prototype_mapped",
+      "name": "Master Kush",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Mountain Warden",
+      "atk": 2200,
+      "defense": 1900,
+      "ability_name": "Stonebreaker",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "pedigree_note": "Unverified; do not infer breeder, ancestry, or seed edition.",
+      "card_palette": "Bronze, slate, gold",
+      "art_description": "A mountain warrior wielding a stone hammer beside ancient pillars. Include a recognizable flowering cannabis plant; keep the character prominent.",
+      "art_description_status": "proposed visual direction",
+      "emblem": "Sandstone cliffs, rooted tree and stone temple",
+      "emblem_id": "TYPE-06",
+      "emblem_asset": "assets/environment/earth.png",
+      "environment_boost": {
+        "atk": 100,
+        "def": 300
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2200,
+      "engine_def": 1900,
+      "release_status": "hold_for_reconciliation",
+      "environment_assignment_status": "proposed",
+      "balance_status": "provisional_expansion",
+      "notes": [
+        "Expansion candidate; not verified as DTF-owned or bred.",
+        "Reuses tested effect implementation; final card wording, breeder and classification await approval."
+      ]
+    },
+    {
+      "collector_id": "029",
+      "engine_id": "S35",
+      "engine_mapping": "prototype_mapped",
+      "name": "Jack Herer",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Verdant Knight",
+      "atk": 2100,
+      "defense": 1900,
+      "ability_name": "Thorn Mark",
+      "ability_text": "Awaken — One enemy loses 400 DEF until turn end.",
+      "engine_effect_text": "Awaken — One enemy loses 400 DEF until turn end.",
+      "pedigree": null,
+      "pedigree_note": "Unverified; do not infer breeder, ancestry, or seed edition.",
+      "card_palette": "Emerald, gold, moss",
+      "art_description": "An evergreen knight with a thorn blade in a sunlit forest. Include a recognizable flowering cannabis plant; keep the character prominent.",
+      "art_description_status": "proposed visual direction",
+      "emblem": "Evergreen woodland, moss, ferns, mushrooms and sunbeams",
+      "emblem_id": "TYPE-07",
+      "emblem_asset": "assets/environment/forest.png",
+      "environment_boost": {
+        "atk": 200,
+        "def": 200
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2100,
+      "engine_def": 1900,
+      "release_status": "hold_for_reconciliation",
+      "environment_assignment_status": "proposed",
+      "balance_status": "provisional_expansion",
+      "notes": [
+        "Expansion candidate; not verified as DTF-owned or bred.",
+        "Reuses tested effect implementation; final card wording, breeder and classification await approval."
+      ]
+    },
+    {
+      "collector_id": "030",
+      "engine_id": "S36",
+      "engine_mapping": "prototype_mapped",
+      "name": "Pine Tar Kush",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Pine Guardian",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "Root Snare",
+      "ability_text": "Awaken — One enemy cannot attack during its next turn.",
+      "engine_effect_text": "Awaken — One enemy cannot attack during its next turn.",
+      "pedigree": null,
+      "pedigree_note": "Unverified; do not infer breeder, ancestry, or seed edition.",
+      "card_palette": "Pine green, amber, bark",
+      "art_description": "A massive pine-root guardian trapping foes with spectral vines. Include a recognizable flowering cannabis plant; keep the character prominent.",
+      "art_description_status": "proposed visual direction",
+      "emblem": "Evergreen woodland, moss, ferns, mushrooms and sunbeams",
+      "emblem_id": "TYPE-07",
+      "emblem_asset": "assets/environment/forest.png",
+      "environment_boost": {
+        "atk": 200,
+        "def": 200
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1800,
+      "engine_def": 2300,
+      "release_status": "hold_for_reconciliation",
+      "environment_assignment_status": "proposed",
+      "balance_status": "provisional_expansion",
+      "notes": [
+        "Expansion candidate; not verified as DTF-owned or bred.",
+        "Reuses tested effect implementation; final card wording, breeder and classification await approval."
+      ]
+    },
+    {
+      "collector_id": "031",
+      "engine_id": "S37",
+      "engine_mapping": "prototype_mapped",
+      "name": "Trainwreck",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Storm Stag",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Wild Charge",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "pedigree_note": "Unverified; do not infer breeder, ancestry, or seed edition.",
+      "card_palette": "Emerald, teal, lightning gold",
+      "art_description": "A horned woodland stag surrounded by a rushing emerald storm. Include a recognizable flowering cannabis plant; keep the character prominent.",
+      "art_description_status": "proposed visual direction",
+      "emblem": "Evergreen woodland, moss, ferns, mushrooms and sunbeams",
+      "emblem_id": "TYPE-07",
+      "emblem_asset": "assets/environment/forest.png",
+      "environment_boost": {
+        "atk": 200,
+        "def": 200
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 2200,
+      "engine_def": 1800,
+      "release_status": "hold_for_reconciliation",
+      "environment_assignment_status": "proposed",
+      "balance_status": "provisional_expansion",
+      "notes": [
+        "Expansion candidate; not verified as DTF-owned or bred.",
+        "Reuses tested effect implementation; final card wording, breeder and classification await approval."
+      ]
+    },
+    {
+      "collector_id": "032",
+      "engine_id": "S38",
+      "engine_mapping": "prototype_mapped",
+      "name": "Dutch Treat",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Woodland Sage",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Forest Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "pedigree_note": "Unverified; do not infer breeder, ancestry, or seed edition.",
+      "card_palette": "Moss, pale gold, jade",
+      "art_description": "A woodland sage with luminous foliage and ancient forest runes. Include a recognizable flowering cannabis plant; keep the character prominent.",
+      "art_description_status": "proposed visual direction",
+      "emblem": "Evergreen woodland, moss, ferns, mushrooms and sunbeams",
+      "emblem_id": "TYPE-07",
+      "emblem_asset": "assets/environment/forest.png",
+      "environment_boost": {
+        "atk": 200,
+        "def": 200
+      },
+      "prior_visual_approved": false,
+      "new_template_approved": false,
+      "engine_status": "prototype",
+      "engine_atk": 1900,
+      "engine_def": 2100,
+      "release_status": "hold_for_reconciliation",
+      "environment_assignment_status": "proposed",
+      "balance_status": "provisional_expansion",
+      "notes": [
+        "Expansion candidate; not verified as DTF-owned or bred.",
+        "Reuses tested effect implementation; final card wording, breeder and classification await approval."
+      ]
+    },
+    {
+      "collector_id": "033",
+      "engine_id": "S101",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blueberry Butcher",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Amethyst Berserker",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Butcher’s Edge",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": "S18",
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "034",
+      "engine_id": "S102",
+      "engine_mapping": "prototype_mapped",
+      "name": "Frequency Shift",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Phase Warden",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Phase Shield",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": "S20",
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "035",
+      "engine_id": "S103",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blueberry",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Berry Oracle",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Mystic Harvest",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "036",
+      "engine_id": "S104",
+      "engine_mapping": "prototype_mapped",
+      "name": "Grape Ape",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Violet Colossus",
+      "atk": 1900,
+      "defense": 2300,
+      "ability_name": "Violet Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "037",
+      "engine_id": "S105",
+      "engine_mapping": "prototype_mapped",
+      "name": "Bubblelicious",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Candy Duelist",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Sugar Rush",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "038",
+      "engine_id": "S106",
+      "engine_mapping": "prototype_mapped",
+      "name": "Rainbow Belts F1",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Spectrum Archer",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Spectrum Strike",
+      "ability_text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "engine_effect_text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "039",
+      "engine_id": "S107",
+      "engine_mapping": "prototype_mapped",
+      "name": "Wedding Cake",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Ivory Guardian",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Celebration",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "040",
+      "engine_id": "S108",
+      "engine_mapping": "prototype_mapped",
+      "name": "Gelato",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Frozen Confectioner",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Sugar Shatter",
+      "ability_text": "Awaken — One enemy loses 400 DEF until turn end.",
+      "engine_effect_text": "Awaken — One enemy loses 400 DEF until turn end.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "041",
+      "engine_id": "S109",
+      "engine_mapping": "prototype_mapped",
+      "name": "Gorilla Glue #4",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Amber Juggernaut",
+      "atk": 1900,
+      "defense": 2300,
+      "ability_name": "Amber Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "042",
+      "engine_id": "S110",
+      "engine_mapping": "prototype_mapped",
+      "name": "Cali Glue",
+      "generation": "",
+      "breeder": "DTF",
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Resin Warden",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Resin Cleanse",
+      "ability_text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "engine_effect_text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "pedigree": "Cali Orange × Gorilla Glue #4",
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "043",
+      "engine_id": "S111",
+      "engine_mapping": "prototype_mapped",
+      "name": "Sour Diesel",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Diesel Raider",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Diesel Charge",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "044",
+      "engine_id": "S112",
+      "engine_mapping": "prototype_mapped",
+      "name": "Chemdog",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Chemical Hound",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Chemical Barrier",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "045",
+      "engine_id": "S113",
+      "engine_mapping": "prototype_mapped",
+      "name": "White Russian",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Glacial Duelist",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Frozen Blade",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "046",
+      "engine_id": "S114",
+      "engine_mapping": "prototype_mapped",
+      "name": "Snow White",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Snow Priestess",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Snow Renewal",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "047",
+      "engine_id": "S115",
+      "engine_mapping": "prototype_mapped",
+      "name": "Snowcap",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Avalanche Ram",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Avalanche",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "048",
+      "engine_id": "S116",
+      "engine_mapping": "prototype_mapped",
+      "name": "White Fire OG",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Frostfire Knight",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Frostfire Strike",
+      "ability_text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "engine_effect_text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "049",
+      "engine_id": "S117",
+      "engine_mapping": "prototype_mapped",
+      "name": "Black Domina",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Obsidian Queen",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Obsidian Edge",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "050",
+      "engine_id": "S118",
+      "engine_mapping": "prototype_mapped",
+      "name": "LA Confidential",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Silent Sentinel",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Silent Guard",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "051",
+      "engine_id": "S119",
+      "engine_mapping": "prototype_mapped",
+      "name": "Bubba Kush",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Stone Behemoth",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Earthquake",
+      "ability_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "engine_effect_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "052",
+      "engine_id": "S120",
+      "engine_mapping": "prototype_mapped",
+      "name": "Pakistani Chitral Kush",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Mountain Mystic",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Ancient Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "053",
+      "engine_id": "S121",
+      "engine_mapping": "prototype_mapped",
+      "name": "Original Haze IBL S1",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Ancient Druid",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Ancient Shelter",
+      "ability_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "engine_effect_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": "S14",
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "054",
+      "engine_id": "S122",
+      "engine_mapping": "prototype_mapped",
+      "name": "Durban Poison",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Venom Lynx",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Wild Venom",
+      "ability_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "engine_effect_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "055",
+      "engine_id": "S123",
+      "engine_mapping": "prototype_mapped",
+      "name": "Super Silver Haze",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Silver Treant",
+      "atk": 1900,
+      "defense": 2300,
+      "ability_name": "Silver Canopy",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "056",
+      "engine_id": "S124",
+      "engine_mapping": "prototype_mapped",
+      "name": "Kali Mist",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Mist Huntress",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Mist Strike",
+      "ability_text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "engine_effect_text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "057",
+      "engine_id": "S125",
+      "engine_mapping": "prototype_mapped",
+      "name": "Somango XXL",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "tropical",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "character": "Golden Canopy Guardian",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "Canopy Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": "S19",
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "058",
+      "engine_id": "S126",
+      "engine_mapping": "prototype_mapped",
+      "name": "Cali Orange",
+      "generation": "F2 Fem",
+      "breeder": null,
+      "environment_type": "tropical",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "character": "Citrus Sentinel",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Citrus Barrier",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": "S17",
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "059",
+      "engine_id": "S127",
+      "engine_mapping": "prototype_mapped",
+      "name": "Agent Orange",
+      "generation": "S1 Fem",
+      "breeder": null,
+      "environment_type": "tropical",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "character": "Solar Alchemist",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Solar Renewal",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": "S15",
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "060",
+      "engine_id": "S128",
+      "engine_mapping": "prototype_mapped",
+      "name": "Tangie",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "tropical",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "character": "Sunscale Guardian",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Sunscale Shield",
+      "ability_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "engine_effect_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "061",
+      "engine_id": "S129",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blackberry Kush",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Blackthorn Knight",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Blackthorn Edge",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "062",
+      "engine_id": "S130",
+      "engine_mapping": "prototype_mapped",
+      "name": "Granddaddy Purple",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Amethyst Elder",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "Amethyst Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "063",
+      "engine_id": "S131",
+      "engine_mapping": "prototype_mapped",
+      "name": "Purple Punch",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Violet Brawler",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Counter Punch",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "064",
+      "engine_id": "S132",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blueberry Muffin",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Berry Hearthkeeper",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Hearth Renewal",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "065",
+      "engine_id": "S133",
+      "engine_mapping": "prototype_mapped",
+      "name": "Runtz",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Candy Marauder",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Candy Charge",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "066",
+      "engine_id": "S134",
+      "engine_mapping": "prototype_mapped",
+      "name": "The Original Z",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Prismatic Sentinel",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Prism Shield",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "067",
+      "engine_id": "S135",
+      "engine_mapping": "prototype_mapped",
+      "name": "Candyland",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Sugar Architect",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Candy Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "068",
+      "engine_id": "S136",
+      "engine_mapping": "prototype_mapped",
+      "name": "Ice Cream Cake",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Vanilla Enchantress",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Vanilla Cleanse",
+      "ability_text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "engine_effect_text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "069",
+      "engine_id": "S137",
+      "engine_mapping": "prototype_mapped",
+      "name": "OG Kush",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Obsidian Raider",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Obsidian Rush",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "070",
+      "engine_id": "S138",
+      "engine_mapping": "prototype_mapped",
+      "name": "Motorbreath",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Fume Sentinel",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Fume Guard",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "071",
+      "engine_id": "S139",
+      "engine_mapping": "prototype_mapped",
+      "name": "GMO",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Alchemical Sage",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Alchemical Cleanse",
+      "ability_text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "engine_effect_text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "072",
+      "engine_id": "S140",
+      "engine_mapping": "prototype_mapped",
+      "name": "Headband",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Vapor Tactician",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Vapor Snare",
+      "ability_text": "Awaken — One enemy cannot attack during its next turn.",
+      "engine_effect_text": "Awaken — One enemy cannot attack during its next turn.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "073",
+      "engine_id": "S141",
+      "engine_mapping": "prototype_mapped",
+      "name": "Snow Lotus",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Lotus Iceblade",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Lotus Edge",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "074",
+      "engine_id": "S142",
+      "engine_mapping": "prototype_mapped",
+      "name": "The White",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Ivory Icewarden",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "White Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "075",
+      "engine_id": "S143",
+      "engine_mapping": "prototype_mapped",
+      "name": "Jack Frost",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Winter Trickster",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Winter Bind",
+      "ability_text": "Awaken — One enemy loses 600 ATK through its next turn.",
+      "engine_effect_text": "Awaken — One enemy loses 600 ATK through its next turn.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "076",
+      "engine_id": "S144",
+      "engine_mapping": "prototype_mapped",
+      "name": "White Queen",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Glacial Queen",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Glacial Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "077",
+      "engine_id": "S145",
+      "engine_mapping": "prototype_mapped",
+      "name": "Mazar",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Sandstone Champion",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Sandstone Strike",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "078",
+      "engine_id": "S146",
+      "engine_mapping": "prototype_mapped",
+      "name": "Chocolate Thai",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Bronze Guardian",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Bronze Shield",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "079",
+      "engine_id": "S147",
+      "engine_mapping": "prototype_mapped",
+      "name": "Black Afghan",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Obsidian Seer",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Obsidian Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "080",
+      "engine_id": "S148",
+      "engine_mapping": "prototype_mapped",
+      "name": "Purple Kush",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Amethyst Monk",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Temple Renewal",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "081",
+      "engine_id": "S149",
+      "engine_mapping": "prototype_mapped",
+      "name": "1996 Haze × Blue Mango F2",
+      "generation": "Fem",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Canopy Chimera",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Canopy Shield",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "082",
+      "engine_id": "S150",
+      "engine_mapping": "prototype_mapped",
+      "name": "Pine OG",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Evergreen Colossus",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "Evergreen Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "083",
+      "engine_id": "S151",
+      "engine_mapping": "prototype_mapped",
+      "name": "Romulan",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Woodland Oracle",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Woodland Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "084",
+      "engine_id": "S152",
+      "engine_mapping": "prototype_mapped",
+      "name": "Amnesia Haze",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Mist Druid",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Mist Cleanse",
+      "ability_text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "engine_effect_text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "085",
+      "engine_id": null,
+      "engine_mapping": "held_identity",
+      "name": "Zestberry F1 × Blue Mango F3",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "tropical",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "character": "Suncrest Dragon",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Suncrest Strike",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "086",
+      "engine_id": "S154",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Mango",
+      "generation": "F2 Fem",
+      "breeder": "DTF",
+      "environment_type": "tropical",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "character": "Sapphire Matriarch",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "Sapphire Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": "Blue Mango F1 × Blue Mango F1",
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "087",
+      "engine_id": null,
+      "engine_mapping": "held_identity",
+      "name": "eftooesone",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "tropical",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "character": "Mango Moon Guardian",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Mango Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "088",
+      "engine_id": "S156",
+      "engine_mapping": "prototype_mapped",
+      "name": "Papaya",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "tropical",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "character": "Golden Fruit Guardian",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Golden Barrier",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "089",
+      "engine_id": "S157",
+      "engine_mapping": "prototype_mapped",
+      "name": "Mandarin Sunset",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "tropical",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "character": "Sunset Phoenix",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Sunset Charge",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "090",
+      "engine_id": "S158",
+      "engine_mapping": "prototype_mapped",
+      "name": "Pineapple Chunk",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "tropical",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "character": "Pineapple Colossus",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Pineapple Shield",
+      "ability_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "engine_effect_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "091",
+      "engine_id": "S159",
+      "engine_mapping": "prototype_mapped",
+      "name": "Golden Goat BX",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "tropical",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "character": "Golden Horn Sage",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Golden Renewal",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "092",
+      "engine_id": "S160",
+      "engine_mapping": "prototype_mapped",
+      "name": "Lemon OG Haze",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "tropical",
+      "environment_type_ids": [
+        "tropical"
+      ],
+      "character": "Citrus Oracle",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Citrus Cleanse",
+      "ability_text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "engine_effect_text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "093",
+      "engine_id": "S161",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blue Mystic",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Midnight Mystic",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Midnight Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "094",
+      "engine_id": "S162",
+      "engine_mapping": "prototype_mapped",
+      "name": "Member Berry",
+      "generation": "RBX1",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Berry Vanguard",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Berry Strike",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "095",
+      "engine_id": "S163",
+      "engine_mapping": "prototype_mapped",
+      "name": "Planet of the Grapes",
+      "generation": "RBX",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Violet Astral Knight",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Violet Charge",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "096",
+      "engine_id": "S164",
+      "engine_mapping": "prototype_mapped",
+      "name": "Grape Diamonds",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Diamond Sentinel",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "Diamond Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "097",
+      "engine_id": "S165",
+      "engine_mapping": "prototype_mapped",
+      "name": "Strawberry Cough",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Crimson Bard",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Crimson Renewal",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "098",
+      "engine_id": "S166",
+      "engine_mapping": "prototype_mapped",
+      "name": "Purple Sunset",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Twilight Warden",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Twilight Barrier",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "099",
+      "engine_id": "S167",
+      "engine_mapping": "prototype_mapped",
+      "name": "Raspberry Cough",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Crimson Huntress",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Crimson Victory",
+      "ability_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "engine_effect_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "100",
+      "engine_id": "S168",
+      "engine_mapping": "prototype_mapped",
+      "name": "Blackberry",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "berry",
+      "environment_type_ids": [
+        "berry"
+      ],
+      "character": "Midnight Bramble",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Midnight Shield",
+      "ability_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "engine_effect_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "101",
+      "engine_id": "S169",
+      "engine_mapping": "prototype_mapped",
+      "name": "Bubble Gum",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Candy Guardian",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "Candy Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "102",
+      "engine_id": "S170",
+      "engine_mapping": "prototype_mapped",
+      "name": "Mandarin Cookies",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Cookieblade Duelist",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Cookieblade Strike",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "103",
+      "engine_id": "S171",
+      "engine_mapping": "prototype_mapped",
+      "name": "ETHOS Apex",
+      "generation": "R1",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Prism Champion",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Prism Charge",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "104",
+      "engine_id": "S172",
+      "engine_mapping": "prototype_mapped",
+      "name": "Sugar Bomb Punch",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Sugar Brawler",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Sugar Victory",
+      "ability_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "engine_effect_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "105",
+      "engine_id": "S173",
+      "engine_mapping": "prototype_mapped",
+      "name": "Slush Mint Cake",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Mint Citadel Guardian",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Mint Barrier",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "106",
+      "engine_id": "S174",
+      "engine_mapping": "prototype_mapped",
+      "name": "Strawberry Cookies",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Rose Biscuit Warden",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Rose Shield",
+      "ability_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "engine_effect_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "107",
+      "engine_id": "S175",
+      "engine_mapping": "prototype_mapped",
+      "name": "Grandpa's Cookies",
+      "generation": "#8",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Confectioner Sage",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Confectioner Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "108",
+      "engine_id": "S176",
+      "engine_mapping": "prototype_mapped",
+      "name": "Vanilla Kush",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "sweet",
+      "environment_type_ids": [
+        "sweet"
+      ],
+      "character": "Vanilla Oracle",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Vanilla Renewal",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "109",
+      "engine_id": null,
+      "engine_mapping": "held_identity",
+      "name": "Green Mango",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Emerald Mango Basilisk",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Emerald Strike",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "110",
+      "engine_id": "S178",
+      "engine_mapping": "prototype_mapped",
+      "name": "Lilac Diesel",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Lilac Fume Sentinel",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "Lilac Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "111",
+      "engine_id": "S179",
+      "engine_mapping": "prototype_mapped",
+      "name": "CrescendO",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Industrial Tempest",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Industrial Charge",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "112",
+      "engine_id": "S180",
+      "engine_mapping": "prototype_mapped",
+      "name": "Super Skunk",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Smog Guardian",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Smog Barrier",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "113",
+      "engine_id": "S181",
+      "engine_mapping": "prototype_mapped",
+      "name": "Swiss Cheese",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Amber Fume Keeper",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Amber Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "114",
+      "engine_id": "S182",
+      "engine_mapping": "prototype_mapped",
+      "name": "AK-48",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Iron Vanguard",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Iron Victory",
+      "ability_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "engine_effect_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "115",
+      "engine_id": "S183",
+      "engine_mapping": "prototype_mapped",
+      "name": "AK-47",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Obsidian Marshal",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Obsidian Shield",
+      "ability_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "engine_effect_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "116",
+      "engine_id": "S184",
+      "engine_mapping": "prototype_mapped",
+      "name": "Chronic",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "gas",
+      "environment_type_ids": [
+        "gas"
+      ],
+      "character": "Resin Sage",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Resin Renewal",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "117",
+      "engine_id": "S185",
+      "engine_mapping": "prototype_mapped",
+      "name": "Snow Bud",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Snowcrest Guardian",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "Snowcrest Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "118",
+      "engine_id": "S186",
+      "engine_mapping": "prototype_mapped",
+      "name": "SnowStorm 2",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Blizzard Ram",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Blizzard Strike",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "119",
+      "engine_id": "S187",
+      "engine_mapping": "prototype_mapped",
+      "name": "Tundra #2",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Tundra Sentinel",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Tundra Barrier",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "120",
+      "engine_id": "S188",
+      "engine_mapping": "prototype_mapped",
+      "name": "White Gold",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Golden Ice Queen",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Golden Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "121",
+      "engine_id": "S189",
+      "engine_mapping": "prototype_mapped",
+      "name": "White Skunk",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Frostclaw Raider",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Frostclaw Charge",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "122",
+      "engine_id": "S190",
+      "engine_mapping": "prototype_mapped",
+      "name": "Silver Haze",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Silver Aurora Knight",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Silver Victory",
+      "ability_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "engine_effect_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "123",
+      "engine_id": "S191",
+      "engine_mapping": "prototype_mapped",
+      "name": "White Chapel",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Ice Chapel Keeper",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Ice Renewal",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "124",
+      "engine_id": "S192",
+      "engine_mapping": "prototype_mapped",
+      "name": "Chrystal",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "frost",
+      "environment_type_ids": [
+        "frost"
+      ],
+      "character": "Crystal Bulwark",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Crystal Shield",
+      "ability_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "engine_effect_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "125",
+      "engine_id": "S193",
+      "engine_mapping": "prototype_mapped",
+      "name": "Critical Kush",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Stonebreaker Titan",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Stonebreaker Strike",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "126",
+      "engine_id": "S194",
+      "engine_mapping": "prototype_mapped",
+      "name": "LSD",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Sandstone Illusionist",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Sandstone Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "127",
+      "engine_id": "S195",
+      "engine_mapping": "prototype_mapped",
+      "name": "Ayahuasca Purple",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Amethyst Stone Warden",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "Amethyst Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "128",
+      "engine_id": "S196",
+      "engine_mapping": "prototype_mapped",
+      "name": "Aurora Indica",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Amber Earth Sentinel",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Amber Barrier",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "129",
+      "engine_id": "S197",
+      "engine_mapping": "prototype_mapped",
+      "name": "Kosher Kush",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Temple Champion",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Temple Charge",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "130",
+      "engine_id": "S198",
+      "engine_mapping": "prototype_mapped",
+      "name": "Warlock",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Obsidian Warlock",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Obsidian Victory",
+      "ability_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "engine_effect_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "131",
+      "engine_id": "S199",
+      "engine_mapping": "prototype_mapped",
+      "name": "Pamir Gold",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Highland Gold Guardian",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Highland Shield",
+      "ability_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "engine_effect_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "132",
+      "engine_id": "S200",
+      "engine_mapping": "prototype_mapped",
+      "name": "L.A. Ripper",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "earth",
+      "environment_type_ids": [
+        "earth"
+      ],
+      "character": "Earth Rune Sage",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Earth Renewal",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "133",
+      "engine_id": "S201",
+      "engine_mapping": "prototype_mapped",
+      "name": "Jock Horror",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Shadowwood Hunter",
+      "atk": 2300,
+      "defense": 1700,
+      "ability_name": "Shadowwood Strike",
+      "ability_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "engine_effect_text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "134",
+      "engine_id": "S202",
+      "engine_mapping": "prototype_mapped",
+      "name": "Power Plant",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Verdant Colossus",
+      "atk": 1800,
+      "defense": 2300,
+      "ability_name": "Verdant Guard",
+      "ability_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "engine_effect_text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "135",
+      "engine_id": "S203",
+      "engine_mapping": "prototype_mapped",
+      "name": "Arise",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Dawnwood Druid",
+      "atk": 1800,
+      "defense": 2200,
+      "ability_name": "Dawnwood Wisdom",
+      "ability_text": "Awaken — Draw one card.",
+      "engine_effect_text": "Awaken — Draw one card.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "136",
+      "engine_id": "S204",
+      "engine_mapping": "prototype_mapped",
+      "name": "Jack the Ripper",
+      "generation": "F2",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Thornblade Rogue",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Thornblade Charge",
+      "ability_text": "Gain 400 ATK during your first attack after deployment.",
+      "engine_effect_text": "Gain 400 ATK during your first attack after deployment.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "137",
+      "engine_id": "S205",
+      "engine_mapping": "prototype_mapped",
+      "name": "Liberty Haze",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Woodland Liberator",
+      "atk": 2200,
+      "defense": 1800,
+      "ability_name": "Woodland Victory",
+      "ability_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "engine_effect_text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "pedigree": null,
+      "role": "attack",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "138",
+      "engine_id": "S206",
+      "engine_mapping": "prototype_mapped",
+      "name": "Laughing Buddha",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Forest Mystic",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Forest Renewal",
+      "ability_text": "Awaken — Restore 600 LP.",
+      "engine_effect_text": "Awaken — Restore 600 LP.",
+      "pedigree": null,
+      "role": "support",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "139",
+      "engine_id": "S207",
+      "engine_mapping": "prototype_mapped",
+      "name": "G13 Haze",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Canopy Sentinel",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Canopy Barrier",
+      "ability_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "engine_effect_text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    },
+    {
+      "collector_id": "140",
+      "engine_id": "S208",
+      "engine_mapping": "prototype_mapped",
+      "name": "Euforia",
+      "generation": "",
+      "breeder": null,
+      "environment_type": "forest",
+      "environment_type_ids": [
+        "forest"
+      ],
+      "character": "Emerald Aegis",
+      "atk": 1900,
+      "defense": 2100,
+      "ability_name": "Emerald Shield",
+      "ability_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "engine_effect_text": "Guard — Reduce incoming combat LP damage by 400.",
+      "pedigree": null,
+      "role": "defense",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "release_status": "hold_for_reconciliation",
+      "candidate_legacy_engine_id": null,
+      "source_record": "docs/genetic-wars/genesis-140-proposal.json",
+      "source_version": "genesis-140-proposal.5"
+    }
+  ],
+  "unassigned_existing_strains": [
+    {
+      "engine_id": "S14",
+      "name": "Original Haze",
+      "atk": 2200,
+      "defense": 2000,
+      "engine_status": "draft",
+      "collector_id": null,
+      "legacy_proposed_environment": "storm",
+      "proposed_environment": null
+    },
+    {
+      "engine_id": "S15",
+      "name": "Agent Orange",
+      "atk": 2700,
+      "defense": 1500,
+      "engine_status": "draft",
+      "collector_id": null,
+      "legacy_proposed_environment": "solar",
+      "proposed_environment": null
+    },
+    {
+      "engine_id": "S17",
+      "name": "Cali Orange",
+      "atk": 2300,
+      "defense": 1900,
+      "engine_status": "draft",
+      "collector_id": null,
+      "legacy_proposed_environment": "solar",
+      "proposed_environment": null
+    },
+    {
+      "engine_id": "S18",
+      "name": "Blueberry Butcher",
+      "atk": 2700,
+      "defense": 1500,
+      "engine_status": "draft",
+      "collector_id": null,
+      "legacy_proposed_environment": "crystal",
+      "proposed_environment": null
+    },
+    {
+      "engine_id": "S19",
+      "name": "Somango XXL",
+      "atk": 2600,
+      "defense": 1600,
+      "engine_status": "draft",
+      "collector_id": null,
+      "legacy_proposed_environment": "tropical",
+      "proposed_environment": null
+    },
+    {
+      "engine_id": "S20",
+      "name": "Frequency Shift",
+      "atk": 2500,
+      "defense": 1500,
+      "engine_status": "draft",
+      "collector_id": null,
+      "legacy_proposed_environment": "storm",
+      "proposed_environment": null
+    }
+  ],
+  "existing_environment_cards": [
+    {
+      "engine_id": "N01",
+      "name": "Frozen Wasteland",
+      "text": "All strains lose 200 ATK.",
+      "status": "prototype"
+    },
+    {
+      "engine_id": "N02",
+      "name": "Solar Field",
+      "text": "All strains gain 200 ATK.",
+      "status": "prototype"
+    },
+    {
+      "engine_id": "N03",
+      "name": "Tropical Paradise",
+      "text": "All revealed Tropical strains on both sides gain 300 ATK.",
+      "status": "prototype"
+    },
+    {
+      "engine_id": "N04",
+      "name": "Forest Sanctuary",
+      "text": "All revealed Forest-affinity strains gain 300 DEF.",
+      "status": "prototype"
+    },
+    {
+      "engine_id": "N05",
+      "name": "Citrus Sunrise",
+      "text": "All revealed Citrus-affinity strains gain 300 ATK.",
+      "status": "prototype"
+    },
+    {
+      "engine_id": "N06",
+      "name": "Floral Twilight",
+      "text": "All revealed Floral-affinity strains gain 300 DEF.",
+      "status": "prototype"
+    },
+    {
+      "engine_id": "N07",
+      "name": "Earthbound Valley",
+      "text": "All revealed Earth-affinity strains gain 300 DEF.",
+      "status": "prototype"
+    },
+    {
+      "engine_id": "N08",
+      "name": "Genetic Eclipse",
+      "text": "All Ascension bonuses are reduced by 1000 while active, to a minimum bonus of zero.",
+      "status": "prototype"
+    },
+    {
+      "engine_id": "N09",
+      "name": "Still Air",
+      "text": "All strains lose 200 ATK and gain 200 DEF.",
+      "status": "prototype"
+    }
+  ],
+  "migration_notes": [
+    "Seven types and exact emblem art approved by owner.",
+    "Numerical bonuses and individual strain assignments remain provisional pending playtesting/reconciliation.",
+    "Keep internal engine IDs distinct from printed collector numbers.",
+    "Legacy environment cards are retained as historical engine snapshots; reconcile effects and IDs before migration.",
+    "Unassigned legacy strains need review; do not infer a type from an obsolete type.",
+    "No seed purchasing changes.",
+    "Cards 021–032 are provisional balance-expansion candidates; preserve original 001–020 collector IDs.",
+    "All 21 unordered Duo Environment combinations; ENV-001–012 unchanged; ENV-013–028 provisional names, effects and artwork briefs."
+  ],
+  "type_counts_first_20": {
+    "tropical": 8,
+    "berry": 4,
+    "sweet": 4,
+    "gas": 3,
+    "frost": 1,
+    "earth": 0,
+    "forest": 0
+  },
+  "environment_card_register": [
+    {
+      "collector_id": "ENV-001",
+      "name": "Tropical Paradise",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "tropical"
+      ],
+      "boost_atk": 300,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/tropical.png"
+      ],
+      "effect_text": "All revealed Tropical strains gain +300 ATK and +100 DEF.",
+      "artwork_brief": "Palm trees, mangoes, sunset and waterfall lagoon",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": "N03",
+      "type_bonuses": {
+        "tropical": {
+          "atk": 300,
+          "def": 100
+        }
+      },
+      "engine_id": "N03"
+    },
+    {
+      "collector_id": "ENV-002",
+      "name": "Berry Highlands",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "berry"
+      ],
+      "boost_atk": 200,
+      "boost_def": 200,
+      "emblems": [
+        "assets/environment/berry.png"
+      ],
+      "effect_text": "All revealed Berry strains gain +200 ATK and +200 DEF.",
+      "artwork_brief": "Blueberries, blackberries, violet moonlit forest and waterfalls",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "berry": {
+          "atk": 200,
+          "def": 200
+        }
+      },
+      "engine_id": "N10"
+    },
+    {
+      "collector_id": "ENV-003",
+      "name": "Candy Kingdom",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "sweet"
+      ],
+      "boost_atk": 100,
+      "boost_def": 300,
+      "emblems": [
+        "assets/environment/sweet.png"
+      ],
+      "effect_text": "All revealed Sweet strains gain +100 ATK and +300 DEF.",
+      "artwork_brief": "Pink candy castle, bubbles and rainbow river",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 300
+        }
+      },
+      "engine_id": "N11"
+    },
+    {
+      "collector_id": "ENV-004",
+      "name": "Gas Wasteland",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "gas"
+      ],
+      "boost_atk": 400,
+      "boost_def": 0,
+      "emblems": [
+        "assets/environment/gas.png"
+      ],
+      "effect_text": "All revealed Gas strains gain +400 ATK.",
+      "artwork_brief": "Acid green smoke, industrial volcanic landscape, amber resin",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "gas": {
+          "atk": 400,
+          "def": 0
+        }
+      },
+      "engine_id": "N12"
+    },
+    {
+      "collector_id": "ENV-005",
+      "name": "Frozen Tundra",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "frost"
+      ],
+      "boost_atk": 0,
+      "boost_def": 400,
+      "emblems": [
+        "assets/environment/frost.png"
+      ],
+      "effect_text": "All revealed Frost strains gain +400 DEF.",
+      "artwork_brief": "Snowy mountains, ice crystals and aurora",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "frost": {
+          "atk": 0,
+          "def": 400
+        }
+      },
+      "engine_id": "N13"
+    },
+    {
+      "collector_id": "ENV-006",
+      "name": "Ancient Mountains",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "earth"
+      ],
+      "boost_atk": 100,
+      "boost_def": 300,
+      "emblems": [
+        "assets/environment/earth.png"
+      ],
+      "effect_text": "All revealed Earth strains gain +100 ATK and +300 DEF.",
+      "artwork_brief": "Sandstone cliffs, rooted tree and stone temple",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "earth": {
+          "atk": 100,
+          "def": 300
+        }
+      },
+      "engine_id": "N14"
+    },
+    {
+      "collector_id": "ENV-007",
+      "name": "Evergreen Sanctuary",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "forest"
+      ],
+      "boost_atk": 200,
+      "boost_def": 200,
+      "emblems": [
+        "assets/environment/forest.png"
+      ],
+      "effect_text": "All revealed Forest strains gain +200 ATK and +200 DEF.",
+      "artwork_brief": "Evergreen woodland, moss, ferns, mushrooms and sunbeams",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "forest": {
+          "atk": 200,
+          "def": 200
+        }
+      },
+      "engine_id": "N15"
+    },
+    {
+      "collector_id": "ENV-008",
+      "name": "Twilight Lagoon",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "berry"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/tropical.png",
+        "assets/environment/berry.png"
+      ],
+      "effect_text": "Each matching Tropical or Berry type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "Tropical lagoon meets violet berry woodland at twilight.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "engine_id": "N16"
+    },
+    {
+      "collector_id": "ENV-009",
+      "name": "Sugar and Smoke",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "sweet",
+        "gas"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/sweet.png",
+        "assets/environment/gas.png"
+      ],
+      "effect_text": "Each matching Sweet or Gas type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "Iridescent candy citadel meets acid-green industrial volcanic mist.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "engine_id": "N17"
+    },
+    {
+      "collector_id": "ENV-010",
+      "name": "Winterwood",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "frost",
+        "forest"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/frost.png",
+        "assets/environment/forest.png"
+      ],
+      "effect_text": "Each matching Frost or Forest type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "Snowy evergreen forest, aurora and crystalline frozen river.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "engine_id": "N18"
+    },
+    {
+      "collector_id": "ENV-011",
+      "name": "Ancient Wilds",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "earth",
+        "forest"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/earth.png",
+        "assets/environment/forest.png"
+      ],
+      "effect_text": "Each matching Earth or Forest type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "Sandstone temples and cliffs meet mossy evergreen woodland.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "earth": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "engine_id": "N19"
+    },
+    {
+      "collector_id": "ENV-012",
+      "name": "Frozen Highlands",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "frost",
+        "berry"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/frost.png",
+        "assets/environment/berry.png"
+      ],
+      "effect_text": "Each matching Frost or Berry type grants +100 ATK and +100 DEF.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "engine_id": "N20"
+    },
+    {
+      "collector_id": "ENV-013",
+      "engine_id": "N21",
+      "name": "Candied Oasis",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "sweet"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/tropical.png",
+        "assets/environment/sweet.png"
+      ],
+      "effect_text": "Each matching Tropical or Sweet type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Palm trees, mangoes, sunset and waterfall lagoon with Pink candy castle, bubbles and rainbow river. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-014",
+      "engine_id": "N22",
+      "name": "Volcanic Lagoon",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "gas"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/tropical.png",
+        "assets/environment/gas.png"
+      ],
+      "effect_text": "Each matching Tropical or Gas type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Palm trees, mangoes, sunset and waterfall lagoon with Acid green smoke, industrial volcanic landscape, amber resin. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-015",
+      "engine_id": "N23",
+      "name": "Frozen Paradise",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "frost"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/tropical.png",
+        "assets/environment/frost.png"
+      ],
+      "effect_text": "Each matching Tropical or Frost type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Palm trees, mangoes, sunset and waterfall lagoon with Snowy mountains, ice crystals and aurora. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-016",
+      "engine_id": "N24",
+      "name": "Sunken Temple",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "earth"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/tropical.png",
+        "assets/environment/earth.png"
+      ],
+      "effect_text": "Each matching Tropical or Earth type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Palm trees, mangoes, sunset and waterfall lagoon with Sandstone cliffs, rooted tree and stone temple. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-017",
+      "engine_id": "N25",
+      "name": "Emerald Canopy",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "forest"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/tropical.png",
+        "assets/environment/forest.png"
+      ],
+      "effect_text": "Each matching Tropical or Forest type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Palm trees, mangoes, sunset and waterfall lagoon with Evergreen woodland, moss, ferns, mushrooms and sunbeams. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-018",
+      "engine_id": "N26",
+      "name": "Sugarberry Hollow",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "berry",
+        "sweet"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/berry.png",
+        "assets/environment/sweet.png"
+      ],
+      "effect_text": "Each matching Berry or Sweet type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Blueberries, blackberries, violet moonlit forest and waterfalls with Pink candy castle, bubbles and rainbow river. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-019",
+      "engine_id": "N27",
+      "name": "Midnight Fumes",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "berry",
+        "gas"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/berry.png",
+        "assets/environment/gas.png"
+      ],
+      "effect_text": "Each matching Berry or Gas type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Blueberries, blackberries, violet moonlit forest and waterfalls with Acid green smoke, industrial volcanic landscape, amber resin. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-020",
+      "engine_id": "N28",
+      "name": "Amethyst Highlands",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "berry",
+        "earth"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/berry.png",
+        "assets/environment/earth.png"
+      ],
+      "effect_text": "Each matching Berry or Earth type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Blueberries, blackberries, violet moonlit forest and waterfalls with Sandstone cliffs, rooted tree and stone temple. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-021",
+      "engine_id": "N29",
+      "name": "Moonlit Grove",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "berry",
+        "forest"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/berry.png",
+        "assets/environment/forest.png"
+      ],
+      "effect_text": "Each matching Berry or Forest type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Blueberries, blackberries, violet moonlit forest and waterfalls with Evergreen woodland, moss, ferns, mushrooms and sunbeams. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-022",
+      "engine_id": "N30",
+      "name": "Crystal Confection",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "sweet",
+        "frost"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/sweet.png",
+        "assets/environment/frost.png"
+      ],
+      "effect_text": "Each matching Sweet or Frost type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Pink candy castle, bubbles and rainbow river with Snowy mountains, ice crystals and aurora. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-023",
+      "engine_id": "N31",
+      "name": "Amber Candy Citadel",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "sweet",
+        "earth"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/sweet.png",
+        "assets/environment/earth.png"
+      ],
+      "effect_text": "Each matching Sweet or Earth type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Pink candy castle, bubbles and rainbow river with Sandstone cliffs, rooted tree and stone temple. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-024",
+      "engine_id": "N32",
+      "name": "Enchanted Sugarwood",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "sweet",
+        "forest"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/sweet.png",
+        "assets/environment/forest.png"
+      ],
+      "effect_text": "Each matching Sweet or Forest type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Pink candy castle, bubbles and rainbow river with Evergreen woodland, moss, ferns, mushrooms and sunbeams. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-025",
+      "engine_id": "N33",
+      "name": "Glacial Foundry",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "gas",
+        "frost"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/gas.png",
+        "assets/environment/frost.png"
+      ],
+      "effect_text": "Each matching Gas or Frost type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Acid green smoke, industrial volcanic landscape, amber resin with Snowy mountains, ice crystals and aurora. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-026",
+      "engine_id": "N34",
+      "name": "Obsidian Badlands",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "gas",
+        "earth"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/gas.png",
+        "assets/environment/earth.png"
+      ],
+      "effect_text": "Each matching Gas or Earth type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Acid green smoke, industrial volcanic landscape, amber resin with Sandstone cliffs, rooted tree and stone temple. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-027",
+      "engine_id": "N35",
+      "name": "Smoldering Woodland",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "gas",
+        "forest"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/gas.png",
+        "assets/environment/forest.png"
+      ],
+      "effect_text": "Each matching Gas or Forest type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Acid green smoke, industrial volcanic landscape, amber resin with Evergreen woodland, moss, ferns, mushrooms and sunbeams. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    {
+      "collector_id": "ENV-028",
+      "engine_id": "N36",
+      "name": "Frostbound Peaks",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "frost",
+        "earth"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/frost.png",
+        "assets/environment/earth.png"
+      ],
+      "effect_text": "Each matching Frost or Earth type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "One coherent fantasy landscape combining Snowy mountains, ice crystals and aurora with Sandstone cliffs, rooted tree and stone temple. No embedded text or symbols; exact approved emblems composited centrally.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    }
+  ],
+  "type_counts_all_strains": {
+    "tropical": 20,
+    "berry": 20,
+    "sweet": 20,
+    "gas": 20,
+    "frost": 20,
+    "earth": 20,
+    "forest": 20
+  }
+}

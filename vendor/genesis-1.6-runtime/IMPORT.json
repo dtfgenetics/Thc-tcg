@@ -1,0 +1,21 @@
+{
+  "sourceCommit": "58f115a3913d4485c37f951dc73d8adfa9276d3d",
+  "sourceTree": "571d931be5b3f656e1d1abcd909bfa75a78ddf06",
+  "status": "partial_exact_runtime_import",
+  "trackedSourceFiles": 46,
+  "importedFiles": 11,
+  "files": {
+    "engine.js": "ef200a779a412f9362140a209d9417d169006e62",
+    "rules.json": "1041a8fb11ff2620da32ba5801027be17806c89c",
+    "cards.json": "88c50734f5aff9036d74ea195002f3df0a1e7aaa",
+    "master.json": "1134a81f86d8a99b9603f576b9d1a9f5f4544e8f",
+    "RULES.md": "9a42237d4f60bae87a080944da6ad865dcc058b6",
+    "README.md": "0d66a4623fec119a133347e16890a5c92afb4096",
+    "AGENTS.md": "42c54fff2530bb6d2d6582527e2d798d924b2f98",
+    "ui.html": "faa11379fe00bbaae7dbd767e8b166c7b8cb8f06",
+    "index.html": "864ee2c1095fc351ea4af5085d33641caee7c4a3",
+    "card-contract.js": "fe9c95431391d556e8d4477491ba9a85887c277e",
+    "card-contract.css": "5cec6b8c817a6f245134703711de4ddd84ac82c5"
+  },
+  "remaining": "35 original files including seven PNGs, build and regression scripts, Python print tools and derived SQLite. Full pinned import remains issue #4. Do not release prototype."
+}
