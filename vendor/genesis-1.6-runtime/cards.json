@@ -1,0 +1,4681 @@
+[
+  {
+    "id": "S01",
+    "name": "6 Thousand Dollar Snake",
+    "atk": 2400,
+    "def": 1800,
+    "lineage": "Blue Mango F3 × Cali Orange",
+    "effect": "venom",
+    "type": "Strain",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 400 for this battle.",
+    "families": [
+      "blue",
+      "mango",
+      "citrus"
+    ],
+    "affinities": [
+      "tropical",
+      "citrus"
+    ],
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "F1 Reg",
+    "collectorId": "001",
+    "abilityName": "Venom Strike"
+  },
+  {
+    "id": "S02",
+    "name": "Blue Cali Glue",
+    "atk": 1600,
+    "def": 2400,
+    "lineage": "Cali Glue × Blueberry Butcher",
+    "effect": "resin",
+    "type": "Strain",
+    "text": "Awaken — One enemy cannot attack during its next turn.",
+    "families": [
+      "blue",
+      "glue"
+    ],
+    "affinities": [
+      "earth"
+    ],
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "F1 Reg",
+    "collectorId": "002",
+    "abilityName": "Resin Trap"
+  },
+  {
+    "id": "S03",
+    "name": "Blue Bubblegum",
+    "atk": 1700,
+    "def": 2100,
+    "lineage": "Bubblelicious × Blueberry Butcher",
+    "effect": "bubble",
+    "type": "Strain",
+    "text": "Bubble Shield — Once per field stay, prevent combat destruction and resulting LP damage.",
+    "families": [
+      "blue",
+      "bubblegum"
+    ],
+    "affinities": [
+      "floral"
+    ],
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "F1 Reg",
+    "collectorId": "003",
+    "abilityName": "Bubble Shield"
+  },
+  {
+    "id": "S04",
+    "name": "Blue Mango",
+    "atk": 2000,
+    "def": 2200,
+    "lineage": "Blue Mango F2 × Blue Mango F2",
+    "effect": "regen",
+    "type": "Strain",
+    "text": "End — Restore 400 LP.",
+    "families": [
+      "blue",
+      "mango"
+    ],
+    "affinities": [
+      "tropical"
+    ],
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "F3 Reg",
+    "collectorId": "004",
+    "abilityName": "Regeneration"
+  },
+  {
+    "id": "S05",
+    "name": "Berry Blue",
+    "atk": 1700,
+    "def": 2300,
+    "lineage": "Blueberry Butcher × Blueberry Butcher",
+    "effect": "freeze",
+    "type": "Strain",
+    "text": "Awaken — One enemy loses 600 ATK through its next turn.",
+    "families": [
+      "blue"
+    ],
+    "affinities": [
+      "berry"
+    ],
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "F2",
+    "collectorId": "005",
+    "abilityName": "Deep Freeze"
+  },
+  {
+    "id": "S06",
+    "name": "Blue Frequency",
+    "atk": 2400,
+    "def": 1800,
+    "lineage": "Frequency Shift × Blueberry Butcher",
+    "effect": "pulse",
+    "type": "Strain",
+    "text": "Strike — Gain 400 ATK if another Frequency strain is allied.",
+    "families": [
+      "blue",
+      "frequency"
+    ],
+    "affinities": [
+      "herbal"
+    ],
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "F1 Reg",
+    "collectorId": "006",
+    "abilityName": "Frequency Pulse"
+  },
+  {
+    "id": "S07",
+    "name": "Zestberry",
+    "atk": 2400,
+    "def": 1600,
+    "lineage": "Blue Mango F2 × Cali Orange",
+    "effect": "surge",
+    "type": "Strain",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "families": [
+      "blue",
+      "mango",
+      "citrus"
+    ],
+    "affinities": [
+      "citrus"
+    ],
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "F1",
+    "collectorId": "007",
+    "abilityName": "Citrus Surge"
+  },
+  {
+    "id": "S08",
+    "name": "Green Poison",
+    "atk": 2200,
+    "def": 2000,
+    "lineage": null,
+    "effect": "poison",
+    "type": "Strain",
+    "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+    "families": [
+      "poison"
+    ],
+    "affinities": [
+      "herbal"
+    ],
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "F2 Fem",
+    "collectorId": "008",
+    "abilityName": "Poison Cloud"
+  },
+  {
+    "id": "S09",
+    "name": "Mighty Mango",
+    "atk": 2400,
+    "def": 1600,
+    "lineage": "Blue Mango F2 × Somango XXL",
+    "effect": "smash",
+    "type": "Strain",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "families": [
+      "blue",
+      "mango"
+    ],
+    "affinities": [
+      "tropical"
+    ],
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "F1 BX1",
+    "collectorId": "009",
+    "abilityName": "Titan Smash"
+  },
+  {
+    "id": "S10",
+    "name": "Mango Bubbles",
+    "atk": 1900,
+    "def": 2300,
+    "lineage": "Blue Bubblegum F1 × Blue Mango F2",
+    "effect": "burst",
+    "type": "Strain",
+    "text": "Fall — When destroyed by combat, deal 400 LP damage to your opponent.",
+    "families": [
+      "blue",
+      "mango",
+      "bubblegum"
+    ],
+    "affinities": [
+      "tropical",
+      "floral"
+    ],
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "F1",
+    "collectorId": "010",
+    "abilityName": "Bubble Burst"
+  },
+  {
+    "id": "E01",
+    "name": "Resin Armor",
+    "type": "Equipment",
+    "effect": "armor",
+    "text": "Attach: +400 DEF.",
+    "devastation": false,
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null
+  },
+  {
+    "id": "E02",
+    "name": "Crystal Blade",
+    "type": "Equipment",
+    "effect": "blade",
+    "text": "Attach: +400 ATK.",
+    "devastation": false,
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null
+  },
+  {
+    "id": "E03",
+    "name": "Root Revival",
+    "type": "Equipment",
+    "effect": "heal",
+    "text": "Restore 600 LP.",
+    "devastation": false,
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null
+  },
+  {
+    "id": "E04",
+    "name": "Cleanse",
+    "type": "Equipment",
+    "effect": "cleanse",
+    "text": "Remove one active Persistent Pressure.",
+    "devastation": false,
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null
+  },
+  {
+    "id": "N01",
+    "name": "Frozen Wasteland",
+    "type": "Environment",
+    "effect": "frost",
+    "text": "All strains lose 200 ATK.",
+    "devastation": false,
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null,
+    "operation": {
+      "kind": "modifier",
+      "atk": -200
+    }
+  },
+  {
+    "id": "N02",
+    "name": "Solar Field",
+    "type": "Environment",
+    "effect": "sun",
+    "text": "All strains gain 200 ATK.",
+    "devastation": false,
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null,
+    "operation": {
+      "kind": "modifier",
+      "atk": 200
+    }
+  },
+  {
+    "id": "P01",
+    "name": "Spider Mites",
+    "type": "Pressure",
+    "effect": "mites",
+    "text": "End of each turn: all active strains permanently lose 1000 ATK and DEF. No stacking.",
+    "devastation": false,
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null,
+    "operation": {
+      "kind": "persistentLoss",
+      "atk": 1000,
+      "def": 1000
+    }
+  },
+  {
+    "id": "P02",
+    "name": "Godfall",
+    "type": "Pressure",
+    "effect": "godfall",
+    "text": "When an opposing ascended strain attacks, banish all ascended strains.",
+    "devastation": true,
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null
+  },
+  {
+    "id": "P03",
+    "name": "Divine Barrier",
+    "type": "Pressure",
+    "effect": "barrier",
+    "text": "When attacked, cancel the attack.",
+    "devastation": false,
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null
+  },
+  {
+    "id": "P04",
+    "name": "Extinction Event",
+    "type": "Pressure",
+    "effect": "extinction",
+    "text": "When an opponent attacks, banish all active strains.",
+    "devastation": true,
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null
+  },
+  {
+    "id": "E05",
+    "name": "Ancestral Bond",
+    "type": "Equipment",
+    "effect": "bond",
+    "text": "Attach: +400 ATK while another revealed allied strain shares a family.",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null
+  },
+  {
+    "id": "E06",
+    "name": "Genetic Restoration",
+    "type": "Equipment",
+    "effect": "restore",
+    "text": "Remove up to 2000 accumulated stat loss from one revealed allied strain.",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null
+  },
+  {
+    "id": "E07",
+    "name": "Second Spring",
+    "type": "Equipment",
+    "effect": "revive",
+    "text": "Revive one discarded strain in face-up defense, without Ascension. It cannot attack this turn.",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null
+  },
+  {
+    "id": "N03",
+    "name": "Tropical Paradise",
+    "type": "Environment",
+    "effect": "canonicalEnvironment",
+    "text": "All revealed Tropical strains gain +300 ATK and +100 DEF.",
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null,
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "tropical": {
+          "atk": 300,
+          "def": 100
+        }
+      }
+    },
+    "collectorId": "ENV-001",
+    "environmentTypes": [
+      "tropical"
+    ]
+  },
+  {
+    "id": "P05",
+    "name": "Genetic Eradication",
+    "type": "Pressure",
+    "effect": "eradicate",
+    "devastation": true,
+    "text": "When an opposing ascended strain is deployed, banish it.",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "familyStatus": null,
+    "terpeneEvidence": null
+  },
+  {
+    "id": "S11",
+    "name": "Berry Lemonade",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "acid",
+    "text": "Awaken — One enemy loses 400 DEF until turn end.",
+    "atk": 2300,
+    "abilityName": "Acid Burst",
+    "lineage": "Lemon OG Haze × Blueberry Butcher",
+    "families": [
+      "blue"
+    ],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "def": 1900,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "F1",
+    "collectorId": "011"
+  },
+  {
+    "id": "S12",
+    "name": "Blue Widow",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "web",
+    "text": "Guard — Reduce the attacker’s ATK by 600 once per field stay.",
+    "atk": 2200,
+    "abilityName": "Widow’s Web",
+    "lineage": null,
+    "families": [
+      "blue"
+    ],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "def": 1800,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "F1 Fem",
+    "collectorId": "012"
+  },
+  {
+    "id": "S13",
+    "name": "Northern Lights Auto",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "aurora",
+    "text": "Guard — Reduce incoming combat LP damage by 400.",
+    "atk": 1800,
+    "abilityName": "Aurora Shield",
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "def": 2400,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "Auto Fem",
+    "collectorId": "014"
+  },
+  {
+    "id": "S14",
+    "name": "Original Haze",
+    "type": "Strain",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_s14",
+    "text": "When attacked, ignore up to 400 of attacker’s temporary ATK bonuses.",
+    "atk": 2200,
+    "abilityName": "Phantom Mist",
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "def": 2000
+  },
+  {
+    "id": "S15",
+    "name": "Agent Orange",
+    "type": "Strain",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_s15",
+    "text": "When destroying a strain as attacker, deal 400 additional LP damage.",
+    "atk": 2700,
+    "abilityName": "Solar Flare",
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "def": 1500
+  },
+  {
+    "id": "S16",
+    "name": "Rainbow Bubblegum",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "prism",
+    "text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+    "atk": 1800,
+    "abilityName": "Prismatic Barrier",
+    "lineage": "Blue Bubblegum F1 × Rainbow Belts F1",
+    "families": [
+      "blue",
+      "bubblegum"
+    ],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "def": 2200,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "F1",
+    "collectorId": "015"
+  },
+  {
+    "id": "S17",
+    "name": "Cali Orange",
+    "type": "Strain",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_s17",
+    "text": "On deployment, heal 400 LP.",
+    "atk": 2300,
+    "abilityName": "Citrus Renewal",
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "def": 1900
+  },
+  {
+    "id": "S18",
+    "name": "Blueberry Butcher",
+    "type": "Strain",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_s18",
+    "text": "Gain 400 ATK when attacking a defense-position strain with printed DEF above your printed ATK.",
+    "atk": 2700,
+    "abilityName": "Butcher’s Mark",
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "def": 1500
+  },
+  {
+    "id": "S19",
+    "name": "Somango XXL",
+    "type": "Strain",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_s19",
+    "text": "Gain 400 DEF when defending in Defense Position.",
+    "atk": 2600,
+    "abilityName": "Colossal Defense",
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "def": 1600
+  },
+  {
+    "id": "S20",
+    "name": "Frequency Shift",
+    "type": "Strain",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_s20",
+    "text": "On deployment, another revealed allied strain gains 600 ATK until turn end.",
+    "atk": 2500,
+    "abilityName": "Resonance",
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "def": 1500
+  },
+  {
+    "id": "E08",
+    "name": "Protective Canopy",
+    "type": "Equipment",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_e08",
+    "text": "Prevent one attached strain’s destruction, then discard this Equipment."
+  },
+  {
+    "id": "E09",
+    "name": "Anchor of Ancestry",
+    "type": "Equipment",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_e09",
+    "text": "Attached strain gains 400 DEF if another revealed ally shares a family."
+  },
+  {
+    "id": "E10",
+    "name": "Renewal Charm",
+    "type": "Equipment",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_e10",
+    "text": "Heal 800 LP."
+  },
+  {
+    "id": "E11",
+    "name": "Pressure Breaker",
+    "type": "Equipment",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_e11",
+    "text": "Remove a chosen active persistent Pressure."
+  },
+  {
+    "id": "E12",
+    "name": "Divine Ward",
+    "type": "Equipment",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_e12",
+    "text": "Prevent the next banishment of attached strain, then discard this Equipment."
+  },
+  {
+    "id": "E13",
+    "name": "Spectrum Lens",
+    "type": "Equipment",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_e13",
+    "text": "Attached Citrus-affinity strain gains 600 ATK."
+  },
+  {
+    "id": "E14",
+    "name": "Forest Aegis",
+    "type": "Equipment",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_e14",
+    "text": "Attached Forest-affinity strain gains 600 DEF."
+  },
+  {
+    "id": "E15",
+    "name": "Vitality Surge",
+    "type": "Equipment",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_e15",
+    "text": "Restore up to 1000 accumulated stat loss from each revealed allied strain."
+  },
+  {
+    "id": "N04",
+    "name": "Forest Sanctuary",
+    "type": "Environment",
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_n04",
+    "text": "All revealed Forest-affinity strains gain 300 DEF.",
+    "operation": {
+      "kind": "modifier",
+      "def": 300,
+      "affinity": "forest"
+    }
+  },
+  {
+    "id": "N05",
+    "name": "Citrus Sunrise",
+    "type": "Environment",
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_n05",
+    "text": "All revealed Citrus-affinity strains gain 300 ATK.",
+    "operation": {
+      "kind": "modifier",
+      "atk": 300,
+      "affinity": "citrus"
+    }
+  },
+  {
+    "id": "N06",
+    "name": "Floral Twilight",
+    "type": "Environment",
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_n06",
+    "text": "All revealed Floral-affinity strains gain 300 DEF.",
+    "operation": {
+      "kind": "modifier",
+      "def": 300,
+      "affinity": "floral"
+    }
+  },
+  {
+    "id": "N07",
+    "name": "Earthbound Valley",
+    "type": "Environment",
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_n07",
+    "text": "All revealed Earth-affinity strains gain 300 DEF.",
+    "operation": {
+      "kind": "modifier",
+      "def": 300,
+      "affinity": "earth"
+    }
+  },
+  {
+    "id": "N08",
+    "name": "Genetic Eclipse",
+    "type": "Environment",
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_n08",
+    "text": "All Ascension bonuses are reduced by 1000 while active, to a minimum bonus of zero.",
+    "operation": {
+      "kind": "modifier",
+      "ascensionReduction": 1000
+    }
+  },
+  {
+    "id": "N09",
+    "name": "Still Air",
+    "type": "Environment",
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_n09",
+    "text": "All strains lose 200 ATK and gain 200 DEF.",
+    "operation": {
+      "kind": "modifier",
+      "atk": -200,
+      "def": 200
+    }
+  },
+  {
+    "id": "P06",
+    "name": "Powdery Mildew",
+    "type": "Pressure",
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_p06",
+    "text": "Persistent: end of every turn, all active strains accumulate 1000 DEF loss.",
+    "devastation": false,
+    "operation": {
+      "kind": "persistentLoss",
+      "def": 1000
+    }
+  },
+  {
+    "id": "P07",
+    "name": "Root Rot",
+    "type": "Pressure",
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_p07",
+    "text": "Persistent: end of every turn, all active strains accumulate 1000 ATK loss.",
+    "devastation": false,
+    "operation": {
+      "kind": "persistentLoss",
+      "atk": 1000
+    }
+  },
+  {
+    "id": "P08",
+    "name": "Thrip Invasion",
+    "type": "Pressure",
+    "status": "prototype",
+    "revision": 2,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_p08",
+    "text": "Persistent: end of every turn, all active strains accumulate 500 ATK and DEF loss.",
+    "devastation": false,
+    "operation": {
+      "kind": "persistentLoss",
+      "atk": 500,
+      "def": 500
+    }
+  },
+  {
+    "id": "P09",
+    "name": "Genetic Suppression",
+    "type": "Pressure",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_p09",
+    "text": "When an ascended opposing strain attacks, reduce its Ascension bonus by 2000 for that combat.",
+    "devastation": false
+  },
+  {
+    "id": "P10",
+    "name": "Wildfire",
+    "type": "Pressure",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_p10",
+    "text": "When opponent deploys a third strain, banish all their active strains.",
+    "devastation": true
+  },
+  {
+    "id": "P11",
+    "name": "Genetic Oblivion",
+    "type": "Pressure",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_p11",
+    "text": "When an opposing strain attacks, banish that strain.",
+    "devastation": true
+  },
+  {
+    "id": "P12",
+    "name": "Terminal Infection",
+    "type": "Pressure",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_p12",
+    "text": "Persistent: at end of every turn, banish strains with zero DEF.",
+    "devastation": true
+  },
+  {
+    "id": "P13",
+    "name": "Dormancy",
+    "type": "Pressure",
+    "status": "draft",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "draft_p13",
+    "text": "When an opposing strain attacks, cancel that attack.",
+    "devastation": false
+  },
+  {
+    "id": "N10",
+    "name": "Berry Highlands",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "All revealed Berry strains gain +200 ATK and +200 DEF.",
+    "collectorId": "ENV-002",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "berry": {
+          "atk": 200,
+          "def": 200
+        }
+      }
+    },
+    "environmentTypes": [
+      "berry"
+    ]
+  },
+  {
+    "id": "N11",
+    "name": "Candy Kingdom",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "All revealed Sweet strains gain +100 ATK and +300 DEF.",
+    "collectorId": "ENV-003",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "sweet": {
+          "atk": 100,
+          "def": 300
+        }
+      }
+    },
+    "environmentTypes": [
+      "sweet"
+    ]
+  },
+  {
+    "id": "N12",
+    "name": "Gas Wasteland",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "All revealed Gas strains gain +400 ATK.",
+    "collectorId": "ENV-004",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "gas": {
+          "atk": 400,
+          "def": 0
+        }
+      }
+    },
+    "environmentTypes": [
+      "gas"
+    ]
+  },
+  {
+    "id": "N13",
+    "name": "Frozen Tundra",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "All revealed Frost strains gain +400 DEF.",
+    "collectorId": "ENV-005",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "frost": {
+          "atk": 0,
+          "def": 400
+        }
+      }
+    },
+    "environmentTypes": [
+      "frost"
+    ]
+  },
+  {
+    "id": "N14",
+    "name": "Ancient Mountains",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "All revealed Earth strains gain +100 ATK and +300 DEF.",
+    "collectorId": "ENV-006",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "earth": {
+          "atk": 100,
+          "def": 300
+        }
+      }
+    },
+    "environmentTypes": [
+      "earth"
+    ]
+  },
+  {
+    "id": "N15",
+    "name": "Evergreen Sanctuary",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "All revealed Forest strains gain +200 ATK and +200 DEF.",
+    "collectorId": "ENV-007",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "forest": {
+          "atk": 200,
+          "def": 200
+        }
+      }
+    },
+    "environmentTypes": [
+      "forest"
+    ]
+  },
+  {
+    "id": "N16",
+    "name": "Twilight Lagoon",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Tropical or Berry type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-008",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "tropical",
+      "berry"
+    ]
+  },
+  {
+    "id": "N17",
+    "name": "Sugar and Smoke",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Sweet or Gas type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-009",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "sweet",
+      "gas"
+    ]
+  },
+  {
+    "id": "N18",
+    "name": "Winterwood",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Frost or Forest type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-010",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "frost",
+      "forest"
+    ]
+  },
+  {
+    "id": "N19",
+    "name": "Ancient Wilds",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Earth or Forest type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-011",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "earth": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "earth",
+      "forest"
+    ]
+  },
+  {
+    "id": "N20",
+    "name": "Frozen Highlands",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Frost or Berry type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-012",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "frost",
+      "berry"
+    ]
+  },
+  {
+    "id": "S21",
+    "type": "Strain",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "families": [
+      "blue"
+    ],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "name": "Blue Dream Auto",
+    "generation": "F2 Auto",
+    "collectorId": "013",
+    "atk": 1800,
+    "text": "Awaken — Draw one card.",
+    "effect": "dream",
+    "status": "prototype",
+    "lineage": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "abilityName": "Dreamwalk",
+    "def": 2000
+  },
+  {
+    "id": "S22",
+    "type": "Strain",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "families": [
+      "blue",
+      "mango"
+    ],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "name": "Blue Mango",
+    "generation": "F1 Reg",
+    "collectorId": "016",
+    "atk": 2200,
+    "text": "Strike — Gain 400 ATK if another Mango strain is allied.",
+    "effect": "roar",
+    "status": "prototype",
+    "lineage": "Somango XXL × Blueberry Butcher",
+    "environmentTypes": [
+      "tropical"
+    ],
+    "abilityName": "Ancestral Roar",
+    "def": 1800
+  },
+  {
+    "id": "S23",
+    "type": "Strain",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "families": [
+      "blue",
+      "mango"
+    ],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "name": "Blue Mango",
+    "generation": "F2 Reg",
+    "collectorId": "017",
+    "atk": 1900,
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "effect": "royal",
+    "status": "prototype",
+    "lineage": "Blue Mango F1 × Blue Mango F1",
+    "environmentTypes": [
+      "tropical"
+    ],
+    "abilityName": "Royal Guard",
+    "def": 2300
+  },
+  {
+    "id": "S24",
+    "type": "Strain",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "families": [
+      "blue",
+      "mango"
+    ],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "name": "Blue Mango",
+    "generation": "F4 Reg",
+    "collectorId": "018",
+    "atk": 2300,
+    "text": "Awaken — Restore 600 LP.",
+    "effect": "renew",
+    "status": "prototype",
+    "lineage": "Blue Mango F3 × Blue Mango F3",
+    "environmentTypes": [
+      "tropical"
+    ],
+    "abilityName": "Ancient Renewal",
+    "def": 2100
+  },
+  {
+    "id": "S25",
+    "type": "Strain",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "families": [
+      "blue",
+      "bubblegum"
+    ],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "name": "Blue Bubblegum",
+    "generation": "F2",
+    "collectorId": "019",
+    "atk": 2000,
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "effect": "illusion",
+    "status": "prototype",
+    "lineage": "Blue Bubblegum F1 × Blue Bubblegum F1",
+    "environmentTypes": [
+      "sweet"
+    ],
+    "abilityName": "Illusion Guard",
+    "def": 2000
+  },
+  {
+    "id": "S26",
+    "type": "Strain",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "families": [
+      "blue",
+      "mango",
+      "citrus"
+    ],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "name": "Blue Mango F3 × Agent Orange",
+    "generation": "F1 Reg",
+    "collectorId": "020",
+    "atk": 2300,
+    "text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+    "effect": "solar",
+    "status": "prototype",
+    "lineage": "Blue Mango F3 × Agent Orange",
+    "environmentTypes": [
+      "tropical"
+    ],
+    "abilityName": "Solar Strike",
+    "def": 1700
+  },
+  {
+    "id": "S27",
+    "name": "Skunk #1",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "poison",
+    "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "021",
+    "abilityName": "Pungent Strike"
+  },
+  {
+    "id": "S28",
+    "name": "White Widow",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "web",
+    "text": "Guard — Reduce the attacker’s ATK by 600 once per field stay.",
+    "atk": 2000,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "022",
+    "abilityName": "Ice Web"
+  },
+  {
+    "id": "S29",
+    "name": "White Rhino",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "023",
+    "abilityName": "Glacial Guard"
+  },
+  {
+    "id": "S30",
+    "name": "Ice",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "freeze",
+    "text": "Awaken — One enemy loses 600 ATK through its next turn.",
+    "atk": 2000,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "024",
+    "abilityName": "Frost Bind"
+  },
+  {
+    "id": "S31",
+    "name": "Hindu Kush",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "025",
+    "abilityName": "Mountain Guard"
+  },
+  {
+    "id": "S32",
+    "name": "Afghan Kush",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "regen",
+    "text": "End — Restore 400 LP.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "026",
+    "abilityName": "Stone Renewal"
+  },
+  {
+    "id": "S33",
+    "name": "Hash Plant",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "aurora",
+    "text": "Guard — Reduce incoming combat LP damage by 400.",
+    "atk": 2000,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "027",
+    "abilityName": "Amber Bulwark"
+  },
+  {
+    "id": "S34",
+    "name": "Master Kush",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "smash",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "atk": 2200,
+    "def": 1900,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "028",
+    "abilityName": "Stonebreaker"
+  },
+  {
+    "id": "S35",
+    "name": "Jack Herer",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "acid",
+    "text": "Awaken — One enemy loses 400 DEF until turn end.",
+    "atk": 2100,
+    "def": 1900,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "029",
+    "abilityName": "Thorn Mark"
+  },
+  {
+    "id": "S36",
+    "name": "Pine Tar Kush",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "resin",
+    "text": "Awaken — One enemy cannot attack during its next turn.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "030",
+    "abilityName": "Root Snare"
+  },
+  {
+    "id": "S37",
+    "name": "Trainwreck",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "031",
+    "abilityName": "Wild Charge"
+  },
+  {
+    "id": "S38",
+    "name": "Dutch Treat",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "unverified",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "032",
+    "abilityName": "Forest Wisdom"
+  },
+  {
+    "id": "N21",
+    "name": "Candied Oasis",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Tropical or Sweet type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-013",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "tropical",
+      "sweet"
+    ]
+  },
+  {
+    "id": "N22",
+    "name": "Volcanic Lagoon",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Tropical or Gas type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-014",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "tropical",
+      "gas"
+    ]
+  },
+  {
+    "id": "N23",
+    "name": "Frozen Paradise",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Tropical or Frost type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-015",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "tropical",
+      "frost"
+    ]
+  },
+  {
+    "id": "N24",
+    "name": "Sunken Temple",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Tropical or Earth type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-016",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "tropical",
+      "earth"
+    ]
+  },
+  {
+    "id": "N25",
+    "name": "Emerald Canopy",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Tropical or Forest type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-017",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "tropical",
+      "forest"
+    ]
+  },
+  {
+    "id": "N26",
+    "name": "Sugarberry Hollow",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Berry or Sweet type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-018",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "berry",
+      "sweet"
+    ]
+  },
+  {
+    "id": "N27",
+    "name": "Midnight Fumes",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Berry or Gas type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-019",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "berry",
+      "gas"
+    ]
+  },
+  {
+    "id": "N28",
+    "name": "Amethyst Highlands",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Berry or Earth type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-020",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "berry",
+      "earth"
+    ]
+  },
+  {
+    "id": "N29",
+    "name": "Moonlit Grove",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Berry or Forest type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-021",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "berry",
+      "forest"
+    ]
+  },
+  {
+    "id": "N30",
+    "name": "Crystal Confection",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Sweet or Frost type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-022",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "sweet",
+      "frost"
+    ]
+  },
+  {
+    "id": "N31",
+    "name": "Amber Candy Citadel",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Sweet or Earth type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-023",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "sweet",
+      "earth"
+    ]
+  },
+  {
+    "id": "N32",
+    "name": "Enchanted Sugarwood",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Sweet or Forest type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-024",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "sweet",
+      "forest"
+    ]
+  },
+  {
+    "id": "N33",
+    "name": "Glacial Foundry",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Gas or Frost type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-025",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "gas",
+      "frost"
+    ]
+  },
+  {
+    "id": "N34",
+    "name": "Obsidian Badlands",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Gas or Earth type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-026",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "gas",
+      "earth"
+    ]
+  },
+  {
+    "id": "N35",
+    "name": "Smoldering Woodland",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Gas or Forest type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-027",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "gas",
+      "forest"
+    ]
+  },
+  {
+    "id": "N36",
+    "name": "Frostbound Peaks",
+    "type": "Environment",
+    "status": "prototype",
+    "effect": "canonicalEnvironment",
+    "text": "Each matching Frost or Earth type grants +100 ATK and +100 DEF.",
+    "collectorId": "ENV-028",
+    "operation": {
+      "kind": "modifier",
+      "typeBoosts": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      }
+    },
+    "environmentTypes": [
+      "frost",
+      "earth"
+    ]
+  },
+  {
+    "id": "S101",
+    "name": "Blueberry Butcher",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "smash",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "033",
+    "abilityName": "Butcher’s Edge"
+  },
+  {
+    "id": "S102",
+    "name": "Frequency Shift",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "034",
+    "abilityName": "Phase Shield"
+  },
+  {
+    "id": "S103",
+    "name": "Blueberry",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "035",
+    "abilityName": "Mystic Harvest"
+  },
+  {
+    "id": "S104",
+    "name": "Grape Ape",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1900,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "036",
+    "abilityName": "Violet Guard"
+  },
+  {
+    "id": "S105",
+    "name": "Bubblelicious",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "037",
+    "abilityName": "Sugar Rush"
+  },
+  {
+    "id": "S106",
+    "name": "Rainbow Belts F1",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "solar",
+    "text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "038",
+    "abilityName": "Spectrum Strike"
+  },
+  {
+    "id": "S107",
+    "name": "Wedding Cake",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "renew",
+    "text": "Awaken — Restore 600 LP.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "039",
+    "abilityName": "Celebration"
+  },
+  {
+    "id": "S108",
+    "name": "Gelato",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "acid",
+    "text": "Awaken — One enemy loses 400 DEF until turn end.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "040",
+    "abilityName": "Sugar Shatter"
+  },
+  {
+    "id": "S109",
+    "name": "Gorilla Glue #4",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1900,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "041",
+    "abilityName": "Amber Guard"
+  },
+  {
+    "id": "S110",
+    "name": "Cali Glue",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "prism",
+    "text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": "Cali Orange × Gorilla Glue #4",
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "042",
+    "abilityName": "Resin Cleanse"
+  },
+  {
+    "id": "S111",
+    "name": "Sour Diesel",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "043",
+    "abilityName": "Diesel Charge"
+  },
+  {
+    "id": "S112",
+    "name": "Chemdog",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "044",
+    "abilityName": "Chemical Barrier"
+  },
+  {
+    "id": "S113",
+    "name": "White Russian",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "smash",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "045",
+    "abilityName": "Frozen Blade"
+  },
+  {
+    "id": "S114",
+    "name": "Snow White",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "renew",
+    "text": "Awaken — Restore 600 LP.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "046",
+    "abilityName": "Snow Renewal"
+  },
+  {
+    "id": "S115",
+    "name": "Snowcap",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "047",
+    "abilityName": "Avalanche"
+  },
+  {
+    "id": "S116",
+    "name": "White Fire OG",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "solar",
+    "text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "048",
+    "abilityName": "Frostfire Strike"
+  },
+  {
+    "id": "S117",
+    "name": "Black Domina",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "smash",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "049",
+    "abilityName": "Obsidian Edge"
+  },
+  {
+    "id": "S118",
+    "name": "LA Confidential",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "050",
+    "abilityName": "Silent Guard"
+  },
+  {
+    "id": "S119",
+    "name": "Bubba Kush",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "poison",
+    "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "051",
+    "abilityName": "Earthquake"
+  },
+  {
+    "id": "S120",
+    "name": "Pakistani Chitral Kush",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "052",
+    "abilityName": "Ancient Wisdom"
+  },
+  {
+    "id": "S121",
+    "name": "Original Haze IBL S1",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "aurora",
+    "text": "Guard — Reduce incoming combat LP damage by 400.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "053",
+    "abilityName": "Ancient Shelter"
+  },
+  {
+    "id": "S122",
+    "name": "Durban Poison",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "poison",
+    "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "054",
+    "abilityName": "Wild Venom"
+  },
+  {
+    "id": "S123",
+    "name": "Super Silver Haze",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1900,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "055",
+    "abilityName": "Silver Canopy"
+  },
+  {
+    "id": "S124",
+    "name": "Kali Mist",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "solar",
+    "text": "Strike — Gain 400 ATK against a strain in Attack Position.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "056",
+    "abilityName": "Mist Strike"
+  },
+  {
+    "id": "S125",
+    "name": "Somango XXL",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "",
+    "collectorId": "057",
+    "abilityName": "Canopy Guard"
+  },
+  {
+    "id": "S126",
+    "name": "Cali Orange",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "F2 Fem",
+    "collectorId": "058",
+    "abilityName": "Citrus Barrier"
+  },
+  {
+    "id": "S127",
+    "name": "Agent Orange",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "renew",
+    "text": "Awaken — Restore 600 LP.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "S1 Fem",
+    "collectorId": "059",
+    "abilityName": "Solar Renewal"
+  },
+  {
+    "id": "S128",
+    "name": "Tangie",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "aurora",
+    "text": "Guard — Reduce incoming combat LP damage by 400.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "",
+    "collectorId": "060",
+    "abilityName": "Sunscale Shield"
+  },
+  {
+    "id": "S129",
+    "name": "Blackberry Kush",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "smash",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "061",
+    "abilityName": "Blackthorn Edge"
+  },
+  {
+    "id": "S130",
+    "name": "Granddaddy Purple",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "062",
+    "abilityName": "Amethyst Guard"
+  },
+  {
+    "id": "S131",
+    "name": "Purple Punch",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "063",
+    "abilityName": "Counter Punch"
+  },
+  {
+    "id": "S132",
+    "name": "Blueberry Muffin",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "renew",
+    "text": "Awaken — Restore 600 LP.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "064",
+    "abilityName": "Hearth Renewal"
+  },
+  {
+    "id": "S133",
+    "name": "Runtz",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "065",
+    "abilityName": "Candy Charge"
+  },
+  {
+    "id": "S134",
+    "name": "The Original Z",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "066",
+    "abilityName": "Prism Shield"
+  },
+  {
+    "id": "S135",
+    "name": "Candyland",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "067",
+    "abilityName": "Candy Wisdom"
+  },
+  {
+    "id": "S136",
+    "name": "Ice Cream Cake",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "prism",
+    "text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "068",
+    "abilityName": "Vanilla Cleanse"
+  },
+  {
+    "id": "S137",
+    "name": "OG Kush",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "069",
+    "abilityName": "Obsidian Rush"
+  },
+  {
+    "id": "S138",
+    "name": "Motorbreath",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "070",
+    "abilityName": "Fume Guard"
+  },
+  {
+    "id": "S139",
+    "name": "GMO",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "prism",
+    "text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "071",
+    "abilityName": "Alchemical Cleanse"
+  },
+  {
+    "id": "S140",
+    "name": "Headband",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "resin",
+    "text": "Awaken — One enemy cannot attack during its next turn.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "072",
+    "abilityName": "Vapor Snare"
+  },
+  {
+    "id": "S141",
+    "name": "Snow Lotus",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "smash",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "073",
+    "abilityName": "Lotus Edge"
+  },
+  {
+    "id": "S142",
+    "name": "The White",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "074",
+    "abilityName": "White Guard"
+  },
+  {
+    "id": "S143",
+    "name": "Jack Frost",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "freeze",
+    "text": "Awaken — One enemy loses 600 ATK through its next turn.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "075",
+    "abilityName": "Winter Bind"
+  },
+  {
+    "id": "S144",
+    "name": "White Queen",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "076",
+    "abilityName": "Glacial Wisdom"
+  },
+  {
+    "id": "S145",
+    "name": "Mazar",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "smash",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "077",
+    "abilityName": "Sandstone Strike"
+  },
+  {
+    "id": "S146",
+    "name": "Chocolate Thai",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "078",
+    "abilityName": "Bronze Shield"
+  },
+  {
+    "id": "S147",
+    "name": "Black Afghan",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "079",
+    "abilityName": "Obsidian Wisdom"
+  },
+  {
+    "id": "S148",
+    "name": "Purple Kush",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "renew",
+    "text": "Awaken — Restore 600 LP.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "080",
+    "abilityName": "Temple Renewal"
+  },
+  {
+    "id": "S149",
+    "name": "1996 Haze × Blue Mango F2",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "Fem",
+    "collectorId": "081",
+    "abilityName": "Canopy Shield"
+  },
+  {
+    "id": "S150",
+    "name": "Pine OG",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "082",
+    "abilityName": "Evergreen Guard"
+  },
+  {
+    "id": "S151",
+    "name": "Romulan",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "083",
+    "abilityName": "Woodland Wisdom"
+  },
+  {
+    "id": "S152",
+    "name": "Amnesia Haze",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "prism",
+    "text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "084",
+    "abilityName": "Mist Cleanse"
+  },
+  {
+    "id": "S154",
+    "name": "Blue Mango",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": "Blue Mango F1 × Blue Mango F1",
+    "families": [
+      "blue",
+      "mango"
+    ],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "F2 Fem",
+    "collectorId": "086",
+    "abilityName": "Sapphire Guard"
+  },
+  {
+    "id": "S156",
+    "name": "Papaya",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "",
+    "collectorId": "088",
+    "abilityName": "Golden Barrier"
+  },
+  {
+    "id": "S157",
+    "name": "Mandarin Sunset",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "",
+    "collectorId": "089",
+    "abilityName": "Sunset Charge"
+  },
+  {
+    "id": "S158",
+    "name": "Pineapple Chunk",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "aurora",
+    "text": "Guard — Reduce incoming combat LP damage by 400.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "",
+    "collectorId": "090",
+    "abilityName": "Pineapple Shield"
+  },
+  {
+    "id": "S159",
+    "name": "Golden Goat BX",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "renew",
+    "text": "Awaken — Restore 600 LP.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "",
+    "collectorId": "091",
+    "abilityName": "Golden Renewal"
+  },
+  {
+    "id": "S160",
+    "name": "Lemon OG Haze",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "prism",
+    "text": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "tropical"
+    ],
+    "generation": "",
+    "collectorId": "092",
+    "abilityName": "Citrus Cleanse"
+  },
+  {
+    "id": "S161",
+    "name": "Blue Mystic",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "093",
+    "abilityName": "Midnight Wisdom"
+  },
+  {
+    "id": "S162",
+    "name": "Member Berry",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "smash",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "RBX1",
+    "collectorId": "094",
+    "abilityName": "Berry Strike"
+  },
+  {
+    "id": "S163",
+    "name": "Planet of the Grapes",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "RBX",
+    "collectorId": "095",
+    "abilityName": "Violet Charge"
+  },
+  {
+    "id": "S164",
+    "name": "Grape Diamonds",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "096",
+    "abilityName": "Diamond Guard"
+  },
+  {
+    "id": "S165",
+    "name": "Strawberry Cough",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "renew",
+    "text": "Awaken — Restore 600 LP.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "097",
+    "abilityName": "Crimson Renewal"
+  },
+  {
+    "id": "S166",
+    "name": "Purple Sunset",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "098",
+    "abilityName": "Twilight Barrier"
+  },
+  {
+    "id": "S167",
+    "name": "Raspberry Cough",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "poison",
+    "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "099",
+    "abilityName": "Crimson Victory"
+  },
+  {
+    "id": "S168",
+    "name": "Blackberry",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "aurora",
+    "text": "Guard — Reduce incoming combat LP damage by 400.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "berry"
+    ],
+    "generation": "",
+    "collectorId": "100",
+    "abilityName": "Midnight Shield"
+  },
+  {
+    "id": "S169",
+    "name": "Bubble Gum",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "101",
+    "abilityName": "Candy Guard"
+  },
+  {
+    "id": "S170",
+    "name": "Mandarin Cookies",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "smash",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "102",
+    "abilityName": "Cookieblade Strike"
+  },
+  {
+    "id": "S171",
+    "name": "ETHOS Apex",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "R1",
+    "collectorId": "103",
+    "abilityName": "Prism Charge"
+  },
+  {
+    "id": "S172",
+    "name": "Sugar Bomb Punch",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "poison",
+    "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "104",
+    "abilityName": "Sugar Victory"
+  },
+  {
+    "id": "S173",
+    "name": "Slush Mint Cake",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "105",
+    "abilityName": "Mint Barrier"
+  },
+  {
+    "id": "S174",
+    "name": "Strawberry Cookies",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "aurora",
+    "text": "Guard — Reduce incoming combat LP damage by 400.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "106",
+    "abilityName": "Rose Shield"
+  },
+  {
+    "id": "S175",
+    "name": "Grandpa's Cookies",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "#8",
+    "collectorId": "107",
+    "abilityName": "Confectioner Wisdom"
+  },
+  {
+    "id": "S176",
+    "name": "Vanilla Kush",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "renew",
+    "text": "Awaken — Restore 600 LP.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "sweet"
+    ],
+    "generation": "",
+    "collectorId": "108",
+    "abilityName": "Vanilla Renewal"
+  },
+  {
+    "id": "S178",
+    "name": "Lilac Diesel",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "110",
+    "abilityName": "Lilac Guard"
+  },
+  {
+    "id": "S179",
+    "name": "CrescendO",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "111",
+    "abilityName": "Industrial Charge"
+  },
+  {
+    "id": "S180",
+    "name": "Super Skunk",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "112",
+    "abilityName": "Smog Barrier"
+  },
+  {
+    "id": "S181",
+    "name": "Swiss Cheese",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "113",
+    "abilityName": "Amber Wisdom"
+  },
+  {
+    "id": "S182",
+    "name": "AK-48",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "poison",
+    "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "114",
+    "abilityName": "Iron Victory"
+  },
+  {
+    "id": "S183",
+    "name": "AK-47",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "aurora",
+    "text": "Guard — Reduce incoming combat LP damage by 400.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "115",
+    "abilityName": "Obsidian Shield"
+  },
+  {
+    "id": "S184",
+    "name": "Chronic",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "renew",
+    "text": "Awaken — Restore 600 LP.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "gas"
+    ],
+    "generation": "",
+    "collectorId": "116",
+    "abilityName": "Resin Renewal"
+  },
+  {
+    "id": "S185",
+    "name": "Snow Bud",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "117",
+    "abilityName": "Snowcrest Guard"
+  },
+  {
+    "id": "S186",
+    "name": "SnowStorm 2",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "smash",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "118",
+    "abilityName": "Blizzard Strike"
+  },
+  {
+    "id": "S187",
+    "name": "Tundra #2",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "119",
+    "abilityName": "Tundra Barrier"
+  },
+  {
+    "id": "S188",
+    "name": "White Gold",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "120",
+    "abilityName": "Golden Wisdom"
+  },
+  {
+    "id": "S189",
+    "name": "White Skunk",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "121",
+    "abilityName": "Frostclaw Charge"
+  },
+  {
+    "id": "S190",
+    "name": "Silver Haze",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "poison",
+    "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "122",
+    "abilityName": "Silver Victory"
+  },
+  {
+    "id": "S191",
+    "name": "White Chapel",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "renew",
+    "text": "Awaken — Restore 600 LP.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "123",
+    "abilityName": "Ice Renewal"
+  },
+  {
+    "id": "S192",
+    "name": "Chrystal",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "aurora",
+    "text": "Guard — Reduce incoming combat LP damage by 400.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "frost"
+    ],
+    "generation": "",
+    "collectorId": "124",
+    "abilityName": "Crystal Shield"
+  },
+  {
+    "id": "S193",
+    "name": "Critical Kush",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "smash",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "125",
+    "abilityName": "Stonebreaker Strike"
+  },
+  {
+    "id": "S194",
+    "name": "LSD",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "126",
+    "abilityName": "Sandstone Wisdom"
+  },
+  {
+    "id": "S195",
+    "name": "Ayahuasca Purple",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "127",
+    "abilityName": "Amethyst Guard"
+  },
+  {
+    "id": "S196",
+    "name": "Aurora Indica",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "128",
+    "abilityName": "Amber Barrier"
+  },
+  {
+    "id": "S197",
+    "name": "Kosher Kush",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "129",
+    "abilityName": "Temple Charge"
+  },
+  {
+    "id": "S198",
+    "name": "Warlock",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "poison",
+    "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "130",
+    "abilityName": "Obsidian Victory"
+  },
+  {
+    "id": "S199",
+    "name": "Pamir Gold",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "aurora",
+    "text": "Guard — Reduce incoming combat LP damage by 400.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "131",
+    "abilityName": "Highland Shield"
+  },
+  {
+    "id": "S200",
+    "name": "L.A. Ripper",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "renew",
+    "text": "Awaken — Restore 600 LP.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "earth"
+    ],
+    "generation": "",
+    "collectorId": "132",
+    "abilityName": "Earth Renewal"
+  },
+  {
+    "id": "S201",
+    "name": "Jock Horror",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "smash",
+    "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+    "atk": 2300,
+    "def": 1700,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "133",
+    "abilityName": "Shadowwood Strike"
+  },
+  {
+    "id": "S202",
+    "name": "Power Plant",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "royal",
+    "text": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+    "atk": 1800,
+    "def": 2300,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "134",
+    "abilityName": "Verdant Guard"
+  },
+  {
+    "id": "S203",
+    "name": "Arise",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "dream",
+    "text": "Awaken — Draw one card.",
+    "atk": 1800,
+    "def": 2200,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "135",
+    "abilityName": "Dawnwood Wisdom"
+  },
+  {
+    "id": "S204",
+    "name": "Jack the Ripper",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "surge",
+    "text": "Gain 400 ATK during your first attack after deployment.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "F2",
+    "collectorId": "136",
+    "abilityName": "Thornblade Charge"
+  },
+  {
+    "id": "S205",
+    "name": "Liberty Haze",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "poison",
+    "text": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+    "atk": 2200,
+    "def": 1800,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "137",
+    "abilityName": "Woodland Victory"
+  },
+  {
+    "id": "S206",
+    "name": "Laughing Buddha",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "renew",
+    "text": "Awaken — Restore 600 LP.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "138",
+    "abilityName": "Forest Renewal"
+  },
+  {
+    "id": "S207",
+    "name": "G13 Haze",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "illusion",
+    "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "139",
+    "abilityName": "Canopy Barrier"
+  },
+  {
+    "id": "S208",
+    "name": "Euforia",
+    "type": "Strain",
+    "status": "prototype",
+    "revision": 1,
+    "rarity": null,
+    "artwork": null,
+    "effect": "aurora",
+    "text": "Guard — Reduce incoming combat LP damage by 400.",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": null,
+    "families": [],
+    "affinities": [],
+    "familyStatus": "provisional",
+    "terpeneEvidence": null,
+    "environmentTypes": [
+      "forest"
+    ],
+    "generation": "",
+    "collectorId": "140",
+    "abilityName": "Emerald Shield"
+  }
+]
