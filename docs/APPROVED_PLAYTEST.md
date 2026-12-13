@@ -1,0 +1,6 @@
+# Approved local playtest cards
+Issue #7. Cootie Pie (collector 143) was accepted by the owner with a single footer correction. The prior proposal had 1900/2100 and Sweet Relief; the accepted Buddha proof has 2100/2200 and Sacred Fumes. Keep both historical records; use only the accepted proof in this local overlay. S143 belongs to Jack Frost; assign unused S209. Reuse the existing illusion Guard effect with the identical effect text. Earth/Gas matches the two canonical emblems. No new family or pedigree assumptions. F1 is the proof's label; exact backcross generation remains unverified. Lebanese Rainbow and Rainbow Bright remain held until their data/edition is reconciled.
+
+The derived local game offers **Approved artwork playtest** in match setup; the existing hand, field and gallery render the new card. Original engine/rules/catalog files remain unchanged. This is an opt-in local prototype, not a competitive release. Approved printed artwork is not evidence of game balance or permission for public distribution. Binary assets remain in the separately supplied checksum-verified pack.
+
+Run `node --test packages/catalog/artwork.test.mjs packages/catalog/approved-playtest.test.mjs packages/engine/runtime-import.test.mjs` and then `node scripts/build-artwork-preview.mjs /path/to/unpacked-pack`.
