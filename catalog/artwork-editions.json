@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "scope": "Existing user card art, cropped digital review derivatives; never release or gameplay approval",
+  "sourceRoster": "genesis-140-proposal.10",
+  "sourceRosterBlob": "68571acd6ca3c4e8b1d63a0fb903f84387228cde",
+  "sourceRuntimeBlob": "88c50734f5aff9036d74ea195002f3df0a1e7aaa",
+  "artwork": [
+    {
+      "collectorId": "001",
+      "gameplayId": "S01",
+      "path": "assets/artwork/001.webp",
+      "sha256": "2f0cfb993cb4c90c61199387127ed4a2d83958a7595a5aac2a5bc75ddfa16549",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "002",
+      "gameplayId": "S02",
+      "path": "assets/artwork/002.webp",
+      "sha256": "c36ae67816feee8abf7d5b8ecf8c9a84e11cb763eac3e19e1089bd961936adfe",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "003",
+      "gameplayId": "S03",
+      "path": "assets/artwork/003.webp",
+      "sha256": "8541279ebd672ba32bee0b646fa4b8ea009dbc5a5147f4e44881c846ff9025af",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "004",
+      "gameplayId": "S04",
+      "path": "assets/artwork/004.webp",
+      "sha256": "1475f10d904f1f29526f1371d116f3c6b6b9fb4d0ba57fdfe51be20362c23ec6",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "005",
+      "gameplayId": "S05",
+      "path": "assets/artwork/005.webp",
+      "sha256": "c089d58c53291ba5e7c094834deecb8e6cdaf97f80682f491864898ce4c6b567",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "006",
+      "gameplayId": "S06",
+      "path": "assets/artwork/006.webp",
+      "sha256": "a0f9aa47333a51d73e30da4cd95d1a26f361e99ea60b0e7ee5246e19ce1c9683",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "007",
+      "gameplayId": "S07",
+      "path": "assets/artwork/007.webp",
+      "sha256": "945797ef1c3626680478193dc79696829bed18a7bc9a7d6a6b436b118d7f48d9",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "008",
+      "gameplayId": "S08",
+      "path": "assets/artwork/008.webp",
+      "sha256": "be5846a6858022d1176292454d438f8a4a9aee7ae48b1cdab20e22a0a5bcefcb",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "009",
+      "gameplayId": "S09",
+      "path": "assets/artwork/009.webp",
+      "sha256": "b0c380578241c6cc876acba61843d1620fe9c60950c2593b61dc318af17ec9d0",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "010",
+      "gameplayId": "S10",
+      "path": "assets/artwork/010.webp",
+      "sha256": "9c07a8dc90b88ae482172b5226e80d053a8dfb4124008cb7802ee9bf1131ce45",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "011",
+      "gameplayId": "S11",
+      "path": "assets/artwork/011.webp",
+      "sha256": "2bf5a51f1b9db2fd05c4a124b5dfc45a1fc5424248b237d190a00e9d921f7646",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "012",
+      "gameplayId": "S12",
+      "path": "assets/artwork/012.webp",
+      "sha256": "62c1b675f1a9ad818c032c801b8dcc0dbc887527abbb5da97ac988e33adc112f",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "013",
+      "gameplayId": "S21",
+      "path": "assets/artwork/013.webp",
+      "sha256": "fe4ffe4f0247b5c88e6f2676f74fc5af4a1d60bc5d138670b59a66f4124ba862",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "014",
+      "gameplayId": "S13",
+      "path": "assets/artwork/014.webp",
+      "sha256": "7b15904424b4687ccf8d3a6d1acaf74c51a1ee14d5963cd1781abce60640b50b",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "015",
+      "gameplayId": "S16",
+      "path": "assets/artwork/015.webp",
+      "sha256": "ac1e5e6a80a5bebc9116efaba0bd89b81cc52959df4b3c2026815663f4398ea3",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "016",
+      "gameplayId": "S22",
+      "path": "assets/artwork/016.webp",
+      "sha256": "331a6d869f6d67679b78ca6c503c38c1392f863e258ef7d7a4e15e682fa0022b",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "017",
+      "gameplayId": "S23",
+      "path": "assets/artwork/017.webp",
+      "sha256": "f8808cc6a1444997283fa8ab12ebbcd0713fbbff888f90c63d83435322b8b675",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "018",
+      "gameplayId": "S24",
+      "path": "assets/artwork/018.webp",
+      "sha256": "1036bdad3b715e463e5cd18af956579f1601f29aa5adbd38de8638ceff12bc32",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "019",
+      "gameplayId": "S25",
+      "path": "assets/artwork/019.webp",
+      "sha256": "50fb1914106d21176005f7c19552f9f30a65142ad3e116c92d1887c3dd92ba9a",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "020",
+      "gameplayId": "S26",
+      "path": "assets/artwork/020.webp",
+      "sha256": "8b2743304482251a8accdd66e263cb59b69e71dc92bc599a74728a1469804dfc",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "042",
+      "gameplayId": "S110",
+      "path": "assets/artwork/042.webp",
+      "sha256": "6a371e18184c09dafc927da271d54cff9efb72d8f41b9bb860ee2f5da8750caa",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "141",
+      "gameplayId": null,
+      "path": "assets/artwork/141.webp",
+      "sha256": "751e0de5543dbd507c82eda1a75626c9607f7907cba4b7deb67b3c8bb571b748",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "142",
+      "gameplayId": null,
+      "path": "assets/artwork/142.webp",
+      "sha256": "5705a51bec4f9cfb1559288e89a180664c75da5ce039da4f017b6d371e1452c3",
+      "status": "review_only"
+    },
+    {
+      "collectorId": "143",
+      "gameplayId": null,
+      "path": "assets/artwork/143.webp",
+      "sha256": "b1f538d84515f28879d6478873021bcad2d16f21dcb24fffd0c4314f49e79856",
+      "status": "review_only"
+    }
+  ],
+  "emblems": [
+    {
+      "type": "tropical",
+      "path": "assets/environment/tropical.png",
+      "sha256": "efa8da0287c3f57af59f56fc4b931e90d40f2a6f5fd62dca090a17a8797d5900"
+    },
+    {
+      "type": "berry",
+      "path": "assets/environment/berry.png",
+      "sha256": "fb50a4f5fc15efeac05c28584826fdfe48fc2aa1a8831387e34a089932fbe0c5"
+    },
+    {
+      "type": "sweet",
+      "path": "assets/environment/sweet.png",
+      "sha256": "619170f4b063c1d8161c8ac835ab502d34917307657ef3f95cf199fce370bf4a"
+    },
+    {
+      "type": "gas",
+      "path": "assets/environment/gas.png",
+      "sha256": "4a7d496dd9ddcf63ae541c2f1a5b25ca03b4642b40a9953a53744538b8e8166a"
+    },
+    {
+      "type": "frost",
+      "path": "assets/environment/frost.png",
+      "sha256": "4cc692b6184bcd7b454c389d0c3a202bc808972201d29d1822c16d7b4c560529"
+    },
+    {
+      "type": "earth",
+      "path": "assets/environment/earth.png",
+      "sha256": "8c4a7bd4612c494690a6ab57b6ca19850aedece63b276da055c5a013de7dfa10"
+    },
+    {
+      "type": "forest",
+      "path": "assets/environment/forest.png",
+      "sha256": "a546e8324219f3560349961ac334412348fac423ab01fb21e3a49b7f4c1e7ea4"
+    }
+  ],
+  "expansionProofs": [
+    {
+      "collectorId": "141",
+      "name": "Lebanese Rainbow",
+      "character": "Rainbow Rosebush",
+      "breeder": "Alwaysweet",
+      "generation": null,
+      "lineage": "Lebanese × Rainbow Bright",
+      "types": [
+        "earth"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Rainbow Barrage",
+      "text": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "status": "proposed_preview_only"
+    },
+    {
+      "collectorId": "142",
+      "name": "Rainbow Bright",
+      "generation": "IBL",
+      "breeder": "Alwaysweet",
+      "character": "Prismatic Guardian",
+      "ancestry": [
+        "Velveta Breath",
+        "French Cookies",
+        "Unicorn Poop",
+        "Sluricane"
+      ],
+      "types": [
+        "forest"
+      ],
+      "typeStatus": "Forest visual requested; final Chimera pairing and breeder edition pending reconciliation",
+      "atk": 1800,
+      "def": 2100,
+      "ability": "Prismatic Guard",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "status": "proposed_preview_only"
+    },
+    {
+      "collectorId": "143",
+      "name": "Cootie Pie",
+      "generation": "F1",
+      "generationStatus": "Printed proof approved; exact backcross generation not independently confirmed",
+      "breeder": "Alwaysweet",
+      "character": "Buddha Chimera",
+      "lineage": "The One IBL × Rainbow Bright",
+      "parentBreeders": [
+        "Clackamas Coot",
+        "Mystic Mark"
+      ],
+      "types": [
+        "earth",
+        "gas"
+      ],
+      "atk": 2100,
+      "def": 2200,
+      "ability": "Sacred Fumes",
+      "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "status": "owner_accepted_artwork_proof_not_runtime_approved"
+    }
+  ]
+}
