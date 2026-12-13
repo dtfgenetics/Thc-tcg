@@ -1,0 +1,27 @@
+
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createContext,Script} from 'node:vm';
+import {effectCatalog,extendEngineSource,effectIds} from './registered-effects.mjs';
+const read=p=>readFileSync(new URL('../../vendor/genesis-1.6/'+p,import.meta.url),'utf8');
+const raw=JSON.parse(read('cards.json')),rules=JSON.parse(read('rules.json')),source=read('engine.js');
+const ctx=createContext({GW_CATALOG:effectCatalog(raw),GW_RULES:rules});
+new Script(extendEngineSource(source)).runInContext(ctx);
+const g=ctx.GW;
+const unit=(id,pos='attack',eq=[],ascend=0,loss=0)=>({id,pos,eq,ascend,loss,attacked:false,changed:false,born:-1,first:true});
+const base=()=>{const s=g.make([g.starter,g.starterTwo],()=>0.5,[true,true]);s.turn=2;return s;};
+const pass=s=>{let n=0;while(s.pending){assert.ok(++n<20);g.pass(s,s.pending.priority);}};
+test('all 13 effects enabled only in derived catalog',()=>{assert.equal(g.cards.length,201);assert.equal(effectIds.length,13);for(const id of effectIds){assert.equal(g.db[id].status,'prototype');assert.equal(raw.find(c=>c.id===id).status,'draft');}assert.throws(()=>extendEngineSource('bad'));const changed=structuredClone(raw);changed.find(c=>c.id==='E08').text='wrong';assert.throws(()=>effectCatalog(changed));});
+test('E08 protects once, then is discarded; no LP immunity',()=>{const s=base();s.phase='battle';s.p[0].field=[unit('S06')];s.p[1].field=[unit('S02','attack',['E08'])];g.declare(s,0,0);pass(s);assert.equal(s.p[1].field.length,1);assert.ok(s.p[1].discard.includes('E08'));assert.equal(s.p[1].lp,9200);s.p[0].field[0].attacked=false;g.declare(s,0,0);pass(s);assert.equal(s.p[1].field.length,0);});
+test('E09 shared family excludes hidden ally',()=>{const s=base();s.phase='equipment';s.p[0].field=[unit('S01'),unit('S02')];s.p[0].hand=['E09'];g.equip(s,0,0);assert.equal(g.stat(s,s.p[0].field[0],'def'),2200);s.p[0].field[1].pos='hidden';assert.equal(g.stat(s,s.p[0].field[0],'def'),1800);});
+test('E10 heals 800 capped at max LP',()=>{const s=base();s.phase='equipment';s.p[0].lp=8500;s.p[0].hand=['E10','E10'];g.equip(s,0);assert.equal(s.p[0].lp,9300);g.equip(s,0);assert.equal(s.p[0].lp,10000);});
+test('E11 chosen persistent pressure, invalid choice preserves hand',()=>{const s=base();s.phase='equipment';s.p[0].pressure='P01';s.p[1].pressure='P06';s.p[0].hand=['E11'];assert.throws(()=>g.equip(s,0,2));assert.equal(s.p[0].hand[0],'E11');g.equip(s,0,1);assert.equal(s.p[0].pressure,'P01');assert.equal(s.p[1].pressure,null);assert.ok(s.p[1].discard.includes('P06'));});
+test('E12 prevents next banishment, then discarded',()=>{const s=base();s.phase='battle';s.p[0].field=[unit('S06','attack',['E12'])];s.p[1].hand=['P11','P11'];g.declare(s,0,-1);g.trap(s,0);pass(s);assert.equal(s.p[0].field.length,1);assert.ok(s.p[0].discard.includes('E12'));assert.equal(s.p[1].lp,7600);s.p[0].field[0].attacked=false;g.declare(s,0,-1);g.trap(s,0);pass(s);assert.equal(s.p[0].field.length,0);});
+test('E13/E14 validate affinity and provisional Forest type',()=>{const s=base();s.phase='equipment';const f=g.cards.find(c=>c.environmentTypes?.includes('forest')&&c.type==='Strain');s.p[0].field=[unit('S01'),unit(f.id)];s.p[0].hand=['E13','E14'];assert.throws(()=>g.equip(s,1,0));g.equip(s,0,0);g.equip(s,0,1);assert.equal(g.stat(s,s.p[0].field[0],'atk'),3000);assert.equal(g.stat(s,s.p[0].field[1],'def'),f.def+600);});
+test('E15 restores each stat independently, only revealed allies',()=>{const s=base();s.phase='equipment';s.p[0].field=[unit('S01','attack',[],0,1500),unit('S02','hidden',[],0,1500)];s.p[0].field[0].defLoss=400;s.p[0].hand=['E15'];g.equip(s,0);assert.equal(g.loss(s.p[0].field[0],'atk'),500);assert.equal(g.loss(s.p[0].field[0],'def'),0);assert.equal(g.loss(s.p[0].field[1],'atk'),1500);});
+test('P09 only ascended attack and capped temporary reduction',()=>{const s=base();s.phase='battle';s.p[0].field=[unit('S01')];s.p[1].hand=['P09'];g.declare(s,0,-1);assert.throws(()=>g.trap(s,0));assert.equal(s.p[1].hand[0],'P09');pass(s);s.p[0].field[0].attacked=false;s.p[0].field[0].ascend=1;g.declare(s,0,-1);g.trap(s,0);pass(s);assert.equal(s.p[1].lp,5200);assert.equal(g.stat(s,s.p[0].field[0],'atk'),3400);});
+test('P10 triggers third deployment, not first or full-field replacement',()=>{for(const n of [0,2,3]){const s=base();s.phase='deploy';s.p[0].field=Array.from({length:n},()=>unit('S01'));s.p[0].hand=['S04'];s.p[1].hand=['P10'];g.deploy(s,0,'attack',0,0);if(n===2){g.trap(s,0);pass(s);assert.equal(s.p[0].banished.length,3);}else{assert.throws(()=>g.trap(s,0));assert.equal(s.p[1].hand[0],'P10');pass(s);}}});
+test('P11 banishes attacker before damage',()=>{const s=base();s.phase='battle';s.p[0].field=[unit('S01')];s.p[1].hand=['P11'];g.declare(s,0,-1);g.trap(s,0);pass(s);assert.ok(s.p[0].banished.includes('S01'));assert.equal(s.p[1].lp,10000);});
+test('P12 persistent end-turn zero DEF check after existing stat loss',()=>{const s=base();s.phase='battle';s.p[0].field=[unit('S01','attack',[],0,800)];s.p[0].pressure='P06';s.p[1].hand=['P12'];g.declare(s,0,-1);g.trap(s,0);pass(s);g.advance(s);assert.ok(s.p[0].banished.includes('S01'));assert.equal(s.p[1].pressure,'P12');});
+test('P13 cancels attack and consumes attack opportunity',()=>{const s=base();s.phase='battle';s.p[0].field=[unit('S01')];s.p[1].set=['P13'];g.declare(s,0,-1);g.trap(s,0,true);pass(s);assert.equal(s.p[1].lp,10000);assert.ok(s.p[0].field[0].attacked);assert.equal(s.p[1].set.length,0);});
