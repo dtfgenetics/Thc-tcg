@@ -1,0 +1,1194 @@
+{
+  "schema_version": 1,
+  "scope": "Working Environment catalog, not release, rules activation or engine migration. Base effects are preserved. The two concepts are recommendations only and not included in the card count.",
+  "source": {
+    "baseline": "vendor/genesis-1.6/master.json",
+    "baseline_sha256": "949334a67c1330bc21a85e3a08f234368b413e4de45ea1390b25ebf64a593af4",
+    "draft_boost_decision": "2026-12-13 owner direction: no lower stat bonus for more types",
+    "artwork_scope": "Standalone art reviewed in the December 13 Drive intake; absence here is not proof no assets exist elsewhere."
+  },
+  "rules_for_new_drafts": {
+    "atk_per_distinct_matching_type": 100,
+    "def_per_distinct_matching_type": 100,
+    "applies_to": "both players’ revealed Strains",
+    "active_environment_limit": 1,
+    "replacement": "no stacking; remove earlier Environment",
+    "scope": "Draft, not loaded by game engine. Do not alter existing single or Duo effects. No extra cap for broad environments."
+  },
+  "cards": [
+    {
+      "id": "ENV-001",
+      "name": "Tropical Paradise",
+      "format": "foundational",
+      "eligible_type_ids": [
+        "tropical"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 300,
+          "def": 100
+        }
+      },
+      "effect_text": "All revealed Tropical strains gain +300 ATK and +100 DEF.",
+      "engine_id": "N03",
+      "emblem_ids": [
+        "TYPE-01"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-002",
+      "name": "Berry Highlands",
+      "format": "foundational",
+      "eligible_type_ids": [
+        "berry"
+      ],
+      "type_bonuses": {
+        "berry": {
+          "atk": 200,
+          "def": 200
+        }
+      },
+      "effect_text": "All revealed Berry strains gain +200 ATK and +200 DEF.",
+      "engine_id": "N10",
+      "emblem_ids": [
+        "TYPE-02"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-003",
+      "name": "Candy Kingdom",
+      "format": "foundational",
+      "eligible_type_ids": [
+        "sweet"
+      ],
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 300
+        }
+      },
+      "effect_text": "All revealed Sweet strains gain +100 ATK and +300 DEF.",
+      "engine_id": "N11",
+      "emblem_ids": [
+        "TYPE-03"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-004",
+      "name": "Gas Wasteland",
+      "format": "foundational",
+      "eligible_type_ids": [
+        "gas"
+      ],
+      "type_bonuses": {
+        "gas": {
+          "atk": 400,
+          "def": 0
+        }
+      },
+      "effect_text": "All revealed Gas strains gain +400 ATK.",
+      "engine_id": "N12",
+      "emblem_ids": [
+        "TYPE-04"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-005",
+      "name": "Frozen Tundra",
+      "format": "foundational",
+      "eligible_type_ids": [
+        "frost"
+      ],
+      "type_bonuses": {
+        "frost": {
+          "atk": 0,
+          "def": 400
+        }
+      },
+      "effect_text": "All revealed Frost strains gain +400 DEF.",
+      "engine_id": "N13",
+      "emblem_ids": [
+        "TYPE-05"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-006",
+      "name": "Ancient Mountains",
+      "format": "foundational",
+      "eligible_type_ids": [
+        "earth"
+      ],
+      "type_bonuses": {
+        "earth": {
+          "atk": 100,
+          "def": 300
+        }
+      },
+      "effect_text": "All revealed Earth strains gain +100 ATK and +300 DEF.",
+      "engine_id": "N14",
+      "emblem_ids": [
+        "TYPE-06"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-007",
+      "name": "Evergreen Sanctuary",
+      "format": "foundational",
+      "eligible_type_ids": [
+        "forest"
+      ],
+      "type_bonuses": {
+        "forest": {
+          "atk": 200,
+          "def": 200
+        }
+      },
+      "effect_text": "All revealed Forest strains gain +200 ATK and +200 DEF.",
+      "engine_id": "N15",
+      "emblem_ids": [
+        "TYPE-07"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-008",
+      "name": "Twilight Lagoon",
+      "format": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "berry"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Tropical or Berry type grants +100 ATK and +100 DEF.",
+      "engine_id": "N16",
+      "emblem_ids": [
+        "TYPE-01",
+        "TYPE-02"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-009",
+      "name": "Sugar and Smoke",
+      "format": "duo",
+      "eligible_type_ids": [
+        "sweet",
+        "gas"
+      ],
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Sweet or Gas type grants +100 ATK and +100 DEF.",
+      "engine_id": "N17",
+      "emblem_ids": [
+        "TYPE-03",
+        "TYPE-04"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-010",
+      "name": "Winterwood",
+      "format": "duo",
+      "eligible_type_ids": [
+        "frost",
+        "forest"
+      ],
+      "type_bonuses": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Frost or Forest type grants +100 ATK and +100 DEF.",
+      "engine_id": "N18",
+      "emblem_ids": [
+        "TYPE-05",
+        "TYPE-07"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-011",
+      "name": "Ancient Wilds",
+      "format": "duo",
+      "eligible_type_ids": [
+        "earth",
+        "forest"
+      ],
+      "type_bonuses": {
+        "earth": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Earth or Forest type grants +100 ATK and +100 DEF.",
+      "engine_id": "N19",
+      "emblem_ids": [
+        "TYPE-06",
+        "TYPE-07"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-012",
+      "name": "Frozen Highlands",
+      "format": "duo",
+      "eligible_type_ids": [
+        "frost",
+        "berry"
+      ],
+      "type_bonuses": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Frost or Berry type grants +100 ATK and +100 DEF.",
+      "engine_id": "N20",
+      "emblem_ids": [
+        "TYPE-05",
+        "TYPE-02"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-013",
+      "name": "Candied Oasis",
+      "format": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "sweet"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Tropical or Sweet type grants +100 ATK and +100 DEF.",
+      "engine_id": "N21",
+      "emblem_ids": [
+        "TYPE-01",
+        "TYPE-03"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-014",
+      "name": "Volcanic Lagoon",
+      "format": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "gas"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Tropical or Gas type grants +100 ATK and +100 DEF.",
+      "engine_id": "N22",
+      "emblem_ids": [
+        "TYPE-01",
+        "TYPE-04"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-015",
+      "name": "Frozen Paradise",
+      "format": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "frost"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Tropical or Frost type grants +100 ATK and +100 DEF.",
+      "engine_id": "N23",
+      "emblem_ids": [
+        "TYPE-01",
+        "TYPE-05"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "no_standalone_art_match_in_dec13_drive_intake"
+    },
+    {
+      "id": "ENV-016",
+      "name": "Sunken Temple",
+      "format": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "earth"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Tropical or Earth type grants +100 ATK and +100 DEF.",
+      "engine_id": "N24",
+      "emblem_ids": [
+        "TYPE-01",
+        "TYPE-06"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-017",
+      "name": "Emerald Canopy",
+      "format": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "forest"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Tropical or Forest type grants +100 ATK and +100 DEF.",
+      "engine_id": "N25",
+      "emblem_ids": [
+        "TYPE-01",
+        "TYPE-07"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-018",
+      "name": "Sugarberry Hollow",
+      "format": "duo",
+      "eligible_type_ids": [
+        "berry",
+        "sweet"
+      ],
+      "type_bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Berry or Sweet type grants +100 ATK and +100 DEF.",
+      "engine_id": "N26",
+      "emblem_ids": [
+        "TYPE-02",
+        "TYPE-03"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-019",
+      "name": "Midnight Fumes",
+      "format": "duo",
+      "eligible_type_ids": [
+        "berry",
+        "gas"
+      ],
+      "type_bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Berry or Gas type grants +100 ATK and +100 DEF.",
+      "engine_id": "N27",
+      "emblem_ids": [
+        "TYPE-02",
+        "TYPE-04"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-020",
+      "name": "Amethyst Highlands",
+      "format": "duo",
+      "eligible_type_ids": [
+        "berry",
+        "earth"
+      ],
+      "type_bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Berry or Earth type grants +100 ATK and +100 DEF.",
+      "engine_id": "N28",
+      "emblem_ids": [
+        "TYPE-02",
+        "TYPE-06"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-021",
+      "name": "Moonlit Grove",
+      "format": "duo",
+      "eligible_type_ids": [
+        "berry",
+        "forest"
+      ],
+      "type_bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Berry or Forest type grants +100 ATK and +100 DEF.",
+      "engine_id": "N29",
+      "emblem_ids": [
+        "TYPE-02",
+        "TYPE-07"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-022",
+      "name": "Crystal Confection",
+      "format": "duo",
+      "eligible_type_ids": [
+        "sweet",
+        "frost"
+      ],
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Sweet or Frost type grants +100 ATK and +100 DEF.",
+      "engine_id": "N30",
+      "emblem_ids": [
+        "TYPE-03",
+        "TYPE-05"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "standalone_review_proof_located"
+    },
+    {
+      "id": "ENV-023",
+      "name": "Amber Candy Citadel",
+      "format": "duo",
+      "eligible_type_ids": [
+        "sweet",
+        "earth"
+      ],
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Sweet or Earth type grants +100 ATK and +100 DEF.",
+      "engine_id": "N31",
+      "emblem_ids": [
+        "TYPE-03",
+        "TYPE-06"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "no_standalone_art_match_in_dec13_drive_intake"
+    },
+    {
+      "id": "ENV-024",
+      "name": "Enchanted Sugarwood",
+      "format": "duo",
+      "eligible_type_ids": [
+        "sweet",
+        "forest"
+      ],
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Sweet or Forest type grants +100 ATK and +100 DEF.",
+      "engine_id": "N32",
+      "emblem_ids": [
+        "TYPE-03",
+        "TYPE-07"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "no_standalone_art_match_in_dec13_drive_intake"
+    },
+    {
+      "id": "ENV-025",
+      "name": "Glacial Foundry",
+      "format": "duo",
+      "eligible_type_ids": [
+        "gas",
+        "frost"
+      ],
+      "type_bonuses": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Gas or Frost type grants +100 ATK and +100 DEF.",
+      "engine_id": "N33",
+      "emblem_ids": [
+        "TYPE-04",
+        "TYPE-05"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "no_standalone_art_match_in_dec13_drive_intake"
+    },
+    {
+      "id": "ENV-026",
+      "name": "Obsidian Badlands",
+      "format": "duo",
+      "eligible_type_ids": [
+        "gas",
+        "earth"
+      ],
+      "type_bonuses": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Gas or Earth type grants +100 ATK and +100 DEF.",
+      "engine_id": "N34",
+      "emblem_ids": [
+        "TYPE-04",
+        "TYPE-06"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "no_standalone_art_match_in_dec13_drive_intake"
+    },
+    {
+      "id": "ENV-027",
+      "name": "Smoldering Woodland",
+      "format": "duo",
+      "eligible_type_ids": [
+        "gas",
+        "forest"
+      ],
+      "type_bonuses": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Gas or Forest type grants +100 ATK and +100 DEF.",
+      "engine_id": "N35",
+      "emblem_ids": [
+        "TYPE-04",
+        "TYPE-07"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "no_standalone_art_match_in_dec13_drive_intake"
+    },
+    {
+      "id": "ENV-028",
+      "name": "Frostbound Peaks",
+      "format": "duo",
+      "eligible_type_ids": [
+        "frost",
+        "earth"
+      ],
+      "type_bonuses": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching Frost or Earth type grants +100 ATK and +100 DEF.",
+      "engine_id": "N36",
+      "emblem_ids": [
+        "TYPE-05",
+        "TYPE-06"
+      ],
+      "source": "genesis_1_6_baseline",
+      "stage": "existing_genesis_prototype",
+      "artwork_review": "no_standalone_art_match_in_dec13_drive_intake"
+    },
+    {
+      "id": "Q-01",
+      "name": "Monsoon Wilds",
+      "format": "quad",
+      "eligible_type_ids": [
+        "tropical",
+        "berry",
+        "earth",
+        "forest"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching type on a revealed Strain grants +100 ATK and +100 DEF. Applies to both players.",
+      "engine_id": null,
+      "emblem_ids": [
+        "TYPE-01",
+        "TYPE-02",
+        "TYPE-06",
+        "TYPE-07"
+      ],
+      "source": "dec13_owner_boost_rule_and_printable_drafts",
+      "stage": "catalog_draft_not_engine_enabled",
+      "artwork_review": "classic_frame_review_proof_not_print_approved"
+    },
+    {
+      "id": "Q-02",
+      "name": "Ember Orchard",
+      "format": "quad",
+      "eligible_type_ids": [
+        "tropical",
+        "sweet",
+        "gas",
+        "earth"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching type on a revealed Strain grants +100 ATK and +100 DEF. Applies to both players.",
+      "engine_id": null,
+      "emblem_ids": [
+        "TYPE-01",
+        "TYPE-03",
+        "TYPE-04",
+        "TYPE-06"
+      ],
+      "source": "dec13_owner_boost_rule_and_printable_drafts",
+      "stage": "catalog_draft_not_engine_enabled",
+      "artwork_review": "classic_frame_review_proof_not_print_approved"
+    },
+    {
+      "id": "Q-03",
+      "name": "Glacial Bloom",
+      "format": "quad",
+      "eligible_type_ids": [
+        "berry",
+        "sweet",
+        "frost",
+        "forest"
+      ],
+      "type_bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching type on a revealed Strain grants +100 ATK and +100 DEF. Applies to both players.",
+      "engine_id": null,
+      "emblem_ids": [
+        "TYPE-02",
+        "TYPE-03",
+        "TYPE-05",
+        "TYPE-07"
+      ],
+      "source": "dec13_owner_boost_rule_and_printable_drafts",
+      "stage": "catalog_draft_not_engine_enabled",
+      "artwork_review": "classic_frame_review_proof_not_print_approved"
+    },
+    {
+      "id": "Q-04",
+      "name": "Ashen Aurora",
+      "format": "quad",
+      "eligible_type_ids": [
+        "gas",
+        "frost",
+        "earth",
+        "forest"
+      ],
+      "type_bonuses": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching type on a revealed Strain grants +100 ATK and +100 DEF. Applies to both players.",
+      "engine_id": null,
+      "emblem_ids": [
+        "TYPE-04",
+        "TYPE-05",
+        "TYPE-06",
+        "TYPE-07"
+      ],
+      "source": "dec13_owner_boost_rule_and_printable_drafts",
+      "stage": "catalog_draft_not_engine_enabled",
+      "artwork_review": "classic_frame_review_proof_not_print_approved"
+    },
+    {
+      "id": "Q-05",
+      "name": "Blackwater Caldera",
+      "format": "quad",
+      "eligible_type_ids": [
+        "tropical",
+        "berry",
+        "gas",
+        "frost"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching type on a revealed Strain grants +100 ATK and +100 DEF. Applies to both players.",
+      "engine_id": null,
+      "emblem_ids": [
+        "TYPE-01",
+        "TYPE-02",
+        "TYPE-04",
+        "TYPE-05"
+      ],
+      "source": "dec13_owner_boost_rule_and_printable_drafts",
+      "stage": "catalog_draft_not_engine_enabled",
+      "artwork_review": "classic_frame_review_proof_not_print_approved"
+    },
+    {
+      "id": "Q-06",
+      "name": "Sugarfrost Canopy",
+      "format": "quad",
+      "eligible_type_ids": [
+        "tropical",
+        "sweet",
+        "frost",
+        "forest"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching type on a revealed Strain grants +100 ATK and +100 DEF. Applies to both players.",
+      "engine_id": null,
+      "emblem_ids": [
+        "TYPE-01",
+        "TYPE-03",
+        "TYPE-05",
+        "TYPE-07"
+      ],
+      "source": "dec13_owner_boost_rule_and_printable_drafts",
+      "stage": "catalog_draft_not_engine_enabled",
+      "artwork_review": "classic_frame_review_proof_not_print_approved"
+    },
+    {
+      "id": "T-01",
+      "name": "Sunken Honeyvault",
+      "format": "triad",
+      "eligible_type_ids": [
+        "tropical",
+        "sweet",
+        "earth"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching type on a revealed Strain grants +100 ATK and +100 DEF. Applies to both players.",
+      "engine_id": null,
+      "emblem_ids": [
+        "TYPE-01",
+        "TYPE-03",
+        "TYPE-06"
+      ],
+      "source": "dec13_owner_boost_rule_and_printable_drafts",
+      "stage": "catalog_draft_not_engine_enabled",
+      "artwork_review": "classic_frame_review_proof_not_print_approved"
+    },
+    {
+      "id": "T-02",
+      "name": "Umbral Briar",
+      "format": "triad",
+      "eligible_type_ids": [
+        "berry",
+        "gas",
+        "forest"
+      ],
+      "type_bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching type on a revealed Strain grants +100 ATK and +100 DEF. Applies to both players.",
+      "engine_id": null,
+      "emblem_ids": [
+        "TYPE-02",
+        "TYPE-04",
+        "TYPE-07"
+      ],
+      "source": "dec13_owner_boost_rule_and_printable_drafts",
+      "stage": "catalog_draft_not_engine_enabled",
+      "artwork_review": "classic_frame_review_proof_not_print_approved"
+    },
+    {
+      "id": "T-03",
+      "name": "Opal Iceworks",
+      "format": "triad",
+      "eligible_type_ids": [
+        "sweet",
+        "frost",
+        "earth"
+      ],
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching type on a revealed Strain grants +100 ATK and +100 DEF. Applies to both players.",
+      "engine_id": null,
+      "emblem_ids": [
+        "TYPE-03",
+        "TYPE-05",
+        "TYPE-06"
+      ],
+      "source": "dec13_owner_boost_rule_and_printable_drafts",
+      "stage": "catalog_draft_not_engine_enabled",
+      "artwork_review": "classic_frame_review_proof_not_print_approved"
+    },
+    {
+      "id": "T-04",
+      "name": "Violet Fume Coast",
+      "format": "triad",
+      "eligible_type_ids": [
+        "tropical",
+        "berry",
+        "gas"
+      ],
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "effect_text": "Each matching type on a revealed Strain grants +100 ATK and +100 DEF. Applies to both players.",
+      "engine_id": null,
+      "emblem_ids": [
+        "TYPE-01",
+        "TYPE-02",
+        "TYPE-04"
+      ],
+      "source": "dec13_owner_boost_rule_and_printable_drafts",
+      "stage": "catalog_draft_not_engine_enabled",
+      "artwork_review": "classic_frame_review_proof_not_print_approved"
+    }
+  ],
+  "audit": {
+    "count_by_number_of_types": {
+      "1": {
+        "logged": 7,
+        "possible": 7,
+        "unused": 0
+      },
+      "2": {
+        "logged": 21,
+        "possible": 21,
+        "unused": 0
+      },
+      "3": {
+        "logged": 4,
+        "possible": 35,
+        "unused": 31
+      },
+      "4": {
+        "logged": 6,
+        "possible": 35,
+        "unused": 29
+      }
+    },
+    "catalog_card_count": 38,
+    "draft_count": 10,
+    "prioritize_art_for_existing_ids": [
+      "ENV-015",
+      "ENV-023",
+      "ENV-024",
+      "ENV-025",
+      "ENV-026",
+      "ENV-027",
+      "ENV-028"
+    ],
+    "recommended_optional_candidates": [
+      {
+        "name": "Boreal Citadel",
+        "eligible_type_ids": [
+          "earth",
+          "frost",
+          "forest"
+        ],
+        "reason": "Defense-oriented three-type option not present among the four drafts. Use after playtest, as a candidate only."
+      },
+      {
+        "name": "Moonberry Orchard",
+        "eligible_type_ids": [
+          "berry",
+          "sweet",
+          "forest"
+        ],
+        "reason": "Three-type Forest option built around Sweet/Berry support. Use after playtest, as a candidate only."
+      }
+    ],
+    "next_balance_test": "Compare matching-turn frequency, deck coverage, win rates and average total boost for Duo, Triad and Quad at the same per-type bonus. If wider cards dominate, test deck-copy limits or activation costs rather than weakening per-type boosts."
+  }
+}
