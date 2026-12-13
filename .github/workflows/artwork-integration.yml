@@ -1,0 +1,27 @@
+name: Artwork integration
+on:
+  pull_request:
+    paths:
+      - 'packages/catalog/**'
+      - 'catalog/artwork-editions.json'
+      - 'scripts/build-artwork-preview.mjs'
+      - 'vendor/genesis-1.6-runtime/**'
+      - '.github/workflows/artwork-integration.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'packages/catalog/**'
+      - 'catalog/artwork-editions.json'
+      - 'scripts/build-artwork-preview.mjs'
+      - '.github/workflows/artwork-integration.yml'
+permissions:
+  contents: read
+jobs:
+  artwork-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test packages/catalog/artwork.test.mjs packages/engine/runtime-import.test.mjs
