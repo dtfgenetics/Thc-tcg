@@ -1,0 +1,194 @@
+{
+  "status": "DIMENSION PROOF ONLY - all artwork held",
+  "sheet_inches": [
+    8.5,
+    11
+  ],
+  "sheet_px": [
+    5100,
+    6600
+  ],
+  "ppi": 600,
+  "card_inches": [
+    2.5,
+    3.5
+  ],
+  "trim_px": [
+    1500,
+    2100
+  ],
+  "bleed_master_target_px": [
+    1650,
+    2250
+  ],
+  "cards": [
+    {
+      "id": "ENV-001",
+      "source": "tropical_paradise_trading_card.png",
+      "original_px": [
+        1060,
+        1484
+      ],
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "scale": 1.4150943396226414,
+      "native_effective_ppi": 424.0,
+      "padding_xy": [
+        0,
+        0
+      ],
+      "sheet_xy_px": [
+        300,
+        150
+      ],
+      "sha256": "9d0595abab13eeb0a69f00ce847ae8edf9ba83da1e09aad395dd1e884bedf8c3",
+      "approved_for_gameplay": false
+    },
+    {
+      "id": "ENV-002",
+      "source": "berry_highlands_genetic_wars_card.png",
+      "original_px": [
+        1060,
+        1484
+      ],
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "scale": 1.4150943396226414,
+      "native_effective_ppi": 424.0,
+      "padding_xy": [
+        0,
+        0
+      ],
+      "sheet_xy_px": [
+        1800,
+        150
+      ],
+      "sha256": "53a947e30b52b296f24fba0c405d2dce5f6bc9b6073de786616d3877b6f97b57",
+      "approved_for_gameplay": false
+    },
+    {
+      "id": "ENV-003",
+      "source": "sweet_candy_kingdom_trading_card.png",
+      "original_px": [
+        1060,
+        1484
+      ],
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "scale": 1.4150943396226414,
+      "native_effective_ppi": 424.0,
+      "padding_xy": [
+        0,
+        0
+      ],
+      "sheet_xy_px": [
+        3300,
+        150
+      ],
+      "sha256": "b074bac9d23746eb76b3380e0722d3f8332f5ce2e27148e95269d5a1e4f0bc26",
+      "approved_for_gameplay": false
+    },
+    {
+      "id": "ENV-004",
+      "source": "gas_wasteland_environment_card.png",
+      "original_px": [
+        1060,
+        1484
+      ],
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "scale": 1.4150943396226414,
+      "native_effective_ppi": 424.0,
+      "padding_xy": [
+        0,
+        0
+      ],
+      "sheet_xy_px": [
+        300,
+        2250
+      ],
+      "sha256": "a661d127c5b40f98cce7d63b0dd7ad080175b9b0b63765b0fd989337f3d9b069",
+      "approved_for_gameplay": false
+    },
+    {
+      "id": "ENV-005",
+      "source": "frost_aurora_environment_card.png",
+      "original_px": [
+        1086,
+        1448
+      ],
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "scale": 1.3812154696132597,
+      "native_effective_ppi": 434.4,
+      "padding_xy": [
+        0,
+        50
+      ],
+      "sheet_xy_px": [
+        1800,
+        2250
+      ],
+      "sha256": "477e8e1abe31cc832b615a91d321641e9a678403357edb3ec2e61a4f52060e7d",
+      "approved_for_gameplay": false
+    },
+    {
+      "id": "ENV-006",
+      "source": "earth_temple_genetic_wars_environment_card.png",
+      "original_px": [
+        1086,
+        1448
+      ],
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "scale": 1.3812154696132597,
+      "native_effective_ppi": 434.4,
+      "padding_xy": [
+        0,
+        50
+      ],
+      "sheet_xy_px": [
+        3300,
+        2250
+      ],
+      "sha256": "a90ea53eafe52a4f0d005d3679fa6cdc319bde68e9a13bd1f8a26cd61746d32a",
+      "approved_for_gameplay": false
+    },
+    {
+      "id": "ENV-007",
+      "source": "forest_sanctuary_environment_card.png",
+      "original_px": [
+        1086,
+        1448
+      ],
+      "trim_px": [
+        1500,
+        2100
+      ],
+      "scale": 1.3812154696132597,
+      "native_effective_ppi": 434.4,
+      "padding_xy": [
+        0,
+        50
+      ],
+      "sheet_xy_px": [
+        300,
+        4350
+      ],
+      "sha256": "d9dfc1ee4c59f862a40ead51694e32443ea30cf11757333e4b7edf0439cf7250",
+      "approved_for_gameplay": false
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "status": "reference_proofs_pending_approval",
+  "canvas_px": [
+    1060,
+    1484
+  ],
+  "trim_inches": [
+    2.5,
+    3.5
+  ],
+  "ppi": 424,
+  "branding": {
+    "top": "THC only",
+    "top_left": "Exact approved matching PNG, never regenerate; preserve aspect ratio and label",
+    "footer_center": "DTF for DTF-bred strains; actual breeder credit for others",
+    "footer_bottom": "GENETIC WARS TCG",
+    "footer_right": "Permanent collector number",
+    "rarity_printed": false,
+    "seed_man": false,
+    "character": "Unique fantasy creature or character must dominate artwork",
+    "print_inches": [
+      2.5,
+      3.5
+    ],
+    "sheet": "US Letter portrait 3x3 shared edges",
+    "minimum_effective_ppi": 300,
+    "environment_emblem_placement": "center, two side by side for Duo; exact PNG source",
+    "strain_emblem_placement": "upper left; two side by side for Chimera; exact PNG source"
+  },
+  "types": [
+    {
+      "id": "tropical",
+      "emblem_id": "TYPE-01",
+      "name": "Tropical",
+      "foundational_environment": "Tropical Paradise",
+      "boost_atk": 300,
+      "boost_def": 100,
+      "emblem_asset": "assets/environment/tropical.png",
+      "original_filename": "tropical_lagoon_fantasy_emblem.png",
+      "sha256": "efa8da0287c3f57af59f56fc4b931e90d40f2a6f5fd62dca090a17a8797d5900",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Palm trees, mangoes, sunset and waterfall lagoon",
+      "palette": [
+        "#EDB447",
+        "#168B80",
+        "#204C38"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-001"
+    },
+    {
+      "id": "berry",
+      "emblem_id": "TYPE-02",
+      "name": "Berry",
+      "foundational_environment": "Berry Highlands",
+      "boost_atk": 200,
+      "boost_def": 200,
+      "emblem_asset": "assets/environment/berry.png",
+      "original_filename": "enchanted_berry_moonlit_emblem.png",
+      "sha256": "fb50a4f5fc15efeac05c28584826fdfe48fc2aa1a8831387e34a089932fbe0c5",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Blueberries, blackberries, violet moonlit forest and waterfalls",
+      "palette": [
+        "#AA85EF",
+        "#30234F",
+        "#174DB0"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-002"
+    },
+    {
+      "id": "sweet",
+      "emblem_id": "TYPE-03",
+      "name": "Sweet",
+      "foundational_environment": "Candy Kingdom",
+      "boost_atk": 100,
+      "boost_def": 300,
+      "emblem_asset": "assets/environment/sweet.png",
+      "original_filename": "sweet_realm_candy_castle_emblem.png",
+      "sha256": "619170f4b063c1d8161c8ac835ab502d34917307657ef3f95cf199fce370bf4a",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Pink candy castle, bubbles and rainbow river",
+      "palette": [
+        "#F58ED1",
+        "#51254D",
+        "#63E5EC"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-003"
+    },
+    {
+      "id": "gas",
+      "emblem_id": "TYPE-04",
+      "name": "Gas",
+      "foundational_environment": "Gas Wasteland",
+      "boost_atk": 400,
+      "boost_def": 0,
+      "emblem_asset": "assets/environment/gas.png",
+      "original_filename": "gas_toxic_alchemy_world.png",
+      "sha256": "4a7d496dd9ddcf63ae541c2f1a5b25ca03b4642b40a9953a53744538b8e8166a",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Acid green smoke, industrial volcanic landscape, amber resin",
+      "palette": [
+        "#B8E94D",
+        "#293B22",
+        "#D6A243"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-004"
+    },
+    {
+      "id": "frost",
+      "emblem_id": "TYPE-05",
+      "name": "Frost",
+      "foundational_environment": "Frozen Tundra",
+      "boost_atk": 0,
+      "boost_def": 400,
+      "emblem_asset": "assets/environment/frost.png",
+      "original_filename": "frost_aurora_ice_medallion.png",
+      "sha256": "4cc692b6184bcd7b454c389d0c3a202bc808972201d29d1822c16d7b4c560529",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Snowy mountains, ice crystals and aurora",
+      "palette": [
+        "#9EE6FF",
+        "#204159",
+        "#E1F5FF"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-005"
+    },
+    {
+      "id": "earth",
+      "emblem_id": "TYPE-06",
+      "name": "Earth",
+      "foundational_environment": "Ancient Mountains",
+      "boost_atk": 100,
+      "boost_def": 300,
+      "emblem_asset": "assets/environment/earth.png",
+      "original_filename": "earth_s_ancient_temple_emblem.png",
+      "sha256": "8c4a7bd4612c494690a6ab57b6ca19850aedece63b276da055c5a013de7dfa10",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Sandstone cliffs, rooted tree and stone temple",
+      "palette": [
+        "#C6A175",
+        "#423727",
+        "#B67624"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-006"
+    },
+    {
+      "id": "forest",
+      "emblem_id": "TYPE-07",
+      "name": "Forest",
+      "foundational_environment": "Evergreen Sanctuary",
+      "boost_atk": 200,
+      "boost_def": 200,
+      "emblem_asset": "assets/environment/forest.png",
+      "original_filename": "enchanted_forest_jeweled_emblem.png",
+      "sha256": "a546e8324219f3560349961ac334412348fac423ab01fb21e3a49b7f4c1e7ea4",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG RGBA",
+      "emblem": "Evergreen woodland, moss, ferns, mushrooms and sunbeams",
+      "palette": [
+        "#71CF8B",
+        "#183D2D",
+        "#E8BC45"
+      ],
+      "artwork_status": "user_approved",
+      "balance_status": "provisional",
+      "environment_card_id": "ENV-007"
+    }
+  ],
+  "environment_cards": [
+    {
+      "collector_id": "ENV-001",
+      "name": "Tropical Paradise",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "tropical"
+      ],
+      "boost_atk": 300,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/tropical.png"
+      ],
+      "effect_text": "All revealed Tropical strains gain +300 ATK and +100 DEF.",
+      "artwork_brief": "Palm trees, mangoes, sunset and waterfall lagoon",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": "N03",
+      "type_bonuses": {
+        "tropical": {
+          "atk": 300,
+          "def": 100
+        }
+      },
+      "engine_id": "N03"
+    },
+    {
+      "collector_id": "ENV-002",
+      "name": "Berry Highlands",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "berry"
+      ],
+      "boost_atk": 200,
+      "boost_def": 200,
+      "emblems": [
+        "assets/environment/berry.png"
+      ],
+      "effect_text": "All revealed Berry strains gain +200 ATK and +200 DEF.",
+      "artwork_brief": "Blueberries, blackberries, violet moonlit forest and waterfalls",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "berry": {
+          "atk": 200,
+          "def": 200
+        }
+      },
+      "engine_id": "N10"
+    },
+    {
+      "collector_id": "ENV-003",
+      "name": "Candy Kingdom",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "sweet"
+      ],
+      "boost_atk": 100,
+      "boost_def": 300,
+      "emblems": [
+        "assets/environment/sweet.png"
+      ],
+      "effect_text": "All revealed Sweet strains gain +100 ATK and +300 DEF.",
+      "artwork_brief": "Pink candy castle, bubbles and rainbow river",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 300
+        }
+      },
+      "engine_id": "N11"
+    },
+    {
+      "collector_id": "ENV-004",
+      "name": "Gas Wasteland",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "gas"
+      ],
+      "boost_atk": 400,
+      "boost_def": 0,
+      "emblems": [
+        "assets/environment/gas.png"
+      ],
+      "effect_text": "All revealed Gas strains gain +400 ATK.",
+      "artwork_brief": "Acid green smoke, industrial volcanic landscape, amber resin",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "gas": {
+          "atk": 400,
+          "def": 0
+        }
+      },
+      "engine_id": "N12"
+    },
+    {
+      "collector_id": "ENV-005",
+      "name": "Frozen Tundra",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "frost"
+      ],
+      "boost_atk": 0,
+      "boost_def": 400,
+      "emblems": [
+        "assets/environment/frost.png"
+      ],
+      "effect_text": "All revealed Frost strains gain +400 DEF.",
+      "artwork_brief": "Snowy mountains, ice crystals and aurora",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "frost": {
+          "atk": 0,
+          "def": 400
+        }
+      },
+      "engine_id": "N13"
+    },
+    {
+      "collector_id": "ENV-006",
+      "name": "Ancient Mountains",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "earth"
+      ],
+      "boost_atk": 100,
+      "boost_def": 300,
+      "emblems": [
+        "assets/environment/earth.png"
+      ],
+      "effect_text": "All revealed Earth strains gain +100 ATK and +300 DEF.",
+      "artwork_brief": "Sandstone cliffs, rooted tree and stone temple",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "earth": {
+          "atk": 100,
+          "def": 300
+        }
+      },
+      "engine_id": "N14"
+    },
+    {
+      "collector_id": "ENV-007",
+      "name": "Evergreen Sanctuary",
+      "category": "environment",
+      "subtype": "foundational",
+      "eligible_type_ids": [
+        "forest"
+      ],
+      "boost_atk": 200,
+      "boost_def": 200,
+      "emblems": [
+        "assets/environment/forest.png"
+      ],
+      "effect_text": "All revealed Forest strains gain +200 ATK and +200 DEF.",
+      "artwork_brief": "Evergreen woodland, moss, ferns, mushrooms and sunbeams",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "forest": {
+          "atk": 200,
+          "def": 200
+        }
+      },
+      "engine_id": "N15"
+    },
+    {
+      "collector_id": "ENV-008",
+      "name": "Twilight Lagoon",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "tropical",
+        "berry"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/tropical.png",
+        "assets/environment/berry.png"
+      ],
+      "effect_text": "Each matching Tropical or Berry type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "Tropical lagoon meets violet berry woodland at twilight.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "engine_id": "N16"
+    },
+    {
+      "collector_id": "ENV-009",
+      "name": "Sugar and Smoke",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "sweet",
+        "gas"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/sweet.png",
+        "assets/environment/gas.png"
+      ],
+      "effect_text": "Each matching Sweet or Gas type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "Iridescent candy citadel meets acid-green industrial volcanic mist.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "engine_id": "N17"
+    },
+    {
+      "collector_id": "ENV-010",
+      "name": "Winterwood",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "frost",
+        "forest"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/frost.png",
+        "assets/environment/forest.png"
+      ],
+      "effect_text": "Each matching Frost or Forest type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "Snowy evergreen forest, aurora and crystalline frozen river.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "engine_id": "N18"
+    },
+    {
+      "collector_id": "ENV-011",
+      "name": "Ancient Wilds",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "earth",
+        "forest"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/earth.png",
+        "assets/environment/forest.png"
+      ],
+      "effect_text": "Each matching Earth or Forest type grants +100 ATK and +100 DEF.",
+      "artwork_brief": "Sandstone temples and cliffs meet mossy evergreen woodland.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "earth": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "engine_id": "N19"
+    },
+    {
+      "collector_id": "ENV-012",
+      "name": "Frozen Highlands",
+      "category": "environment",
+      "subtype": "duo",
+      "eligible_type_ids": [
+        "frost",
+        "berry"
+      ],
+      "boost_atk": 100,
+      "boost_def": 100,
+      "emblems": [
+        "assets/environment/frost.png",
+        "assets/environment/berry.png"
+      ],
+      "effect_text": "Each matching Frost or Berry type grants +100 ATK and +100 DEF.",
+      "artwork_status": "pending",
+      "balance_status": "provisional",
+      "legacy_engine_id": null,
+      "type_bonuses": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "engine_id": "N20"
+    }
+  ],
+  "reference_models": {
+    "ENV-001": {
+      "file": "ENV-001_Tropical_Paradise_REFERENCE.png",
+      "emblem_rect_px": [
+        234,
+        280,
+        592,
+        592
+      ]
+    },
+    "016": {
+      "file": "016_Blue_Mango_F1_REFERENCE.png",
+      "emblem_rect_px": [
+        37,
+        21,
+        254,
+        254
+      ]
+    }
+  },
+  "placement_rules": {
+    "single_environment": "one exact source emblem centered in artwork area",
+    "duo_environment": "two distinct original emblems side by side, centered as a group; per-type effect text from master",
+    "single_strain": "exact original emblem upper left",
+    "chimera_strain": "two distinct original emblems side by side in upper-left region; resize header/title to prevent overlap"
+  },
+  "notes": [
+    "Reference script reproduces these two specific cards; extend existing shared renderer for all other IDs.",
+    "Environment boosts provisional; strain 016 held for engine mapping reconciliation.",
+    "No remote repository changes in this batch."
+  ]
+}

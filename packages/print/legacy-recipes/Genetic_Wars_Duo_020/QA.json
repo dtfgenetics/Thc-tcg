@@ -1,0 +1,169 @@
+{
+  "id": "ENV-020",
+  "name": "Amethyst Highlands",
+  "effect": "Each matching Berry or Earth type grants +100 ATK and +100 DEF.",
+  "types": [
+    "berry",
+    "earth"
+  ],
+  "type_bonuses": {
+    "berry": {
+      "atk": 100,
+      "def": 100
+    },
+    "earth": {
+      "atk": 100,
+      "def": 100
+    }
+  },
+  "trim_px": [
+    1500,
+    2100
+  ],
+  "bleed_px": [
+    1650,
+    2250
+  ],
+  "export_ppi": 600,
+  "native_background_effective_ppi": 659.9,
+  "native_frame_ppi": 424,
+  "emblems": [
+    {
+      "type": "berry",
+      "rect": [
+        105,
+        440,
+        725,
+        1060
+      ],
+      "source_sha256": "fb50a4f5fc15efeac05c28584826fdfe48fc2aa1a8831387e34a089932fbe0c5",
+      "composite_verified": true
+    },
+    {
+      "type": "earth",
+      "rect": [
+        775,
+        440,
+        1395,
+        1060
+      ],
+      "source_sha256": "8c4a7bd4612c494690a6ab57b6ca19850aedece63b276da055c5a013de7dfa10",
+      "composite_verified": true
+    }
+  ],
+  "text_boxes": [
+    {
+      "text": "THC",
+      "bounds": [
+        597,
+        78,
+        903,
+        186
+      ],
+      "font_px": 140
+    },
+    {
+      "text": "AMETHYST HIGHLANDS",
+      "bounds": [
+        156,
+        1134,
+        1343,
+        1211
+      ],
+      "font_px": 96
+    },
+    {
+      "text": "DUO ENVIRONMENT",
+      "bounds": [
+        371,
+        1299,
+        1129,
+        1347
+      ],
+      "font_px": 63
+    },
+    {
+      "text": "All revealed strains:",
+      "bounds": [
+        453,
+        1376,
+        1046,
+        1423
+      ],
+      "font_px": 58
+    },
+    {
+      "text": "Each matching Berry or Earth type",
+      "bounds": [
+        231,
+        1430,
+        1268,
+        1489
+      ],
+      "font_px": 58
+    },
+    {
+      "text": "grants +100 ATK and +100 DEF.",
+      "bounds": [
+        264,
+        1491,
+        1235,
+        1550
+      ],
+      "font_px": 58
+    },
+    {
+      "text": "PER MATCHING TYPE",
+      "bounds": [
+        463,
+        1551,
+        1037,
+        1591
+      ],
+      "font_px": 49
+    },
+    {
+      "text": "+100 ATK",
+      "bounds": [
+        154,
+        1652,
+        688,
+        1728
+      ],
+      "font_px": 94
+    },
+    {
+      "text": "+100 DEF",
+      "bounds": [
+        813,
+        1652,
+        1345,
+        1728
+      ],
+      "font_px": 94
+    },
+    {
+      "text": "GENETIC WARS TCG",
+      "bounds": [
+        398,
+        1842,
+        1102,
+        1897
+      ],
+      "font_px": 69
+    },
+    {
+      "text": "ENV-020",
+      "bounds": [
+        1101,
+        1956,
+        1382,
+        2003
+      ],
+      "font_px": 59
+    }
+  ],
+  "status": "dimensionally verified visual proof; owner and physical print approval pending",
+  "bleed_method": "edge extension; printer-specific acceptance pending",
+  "background_source": "new standalone AI landscape"
+}

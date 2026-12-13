@@ -1,0 +1,168 @@
+{
+  "id": "ENV-014",
+  "name": "Volcanic Lagoon",
+  "effect": "Each matching Tropical or Gas type grants +100 ATK and +100 DEF.",
+  "types": [
+    "tropical",
+    "gas"
+  ],
+  "type_bonuses": {
+    "tropical": {
+      "atk": 100,
+      "def": 100
+    },
+    "gas": {
+      "atk": 100,
+      "def": 100
+    }
+  },
+  "trim_px": [
+    1500,
+    2100
+  ],
+  "bleed_px": [
+    1650,
+    2250
+  ],
+  "export_ppi": 600,
+  "native_background_effective_ppi": 330.0,
+  "native_frame_ppi": 424,
+  "emblems": [
+    {
+      "type": "tropical",
+      "rect": [
+        105,
+        440,
+        725,
+        1060
+      ],
+      "source_sha256": "efa8da0287c3f57af59f56fc4b931e90d40f2a6f5fd62dca090a17a8797d5900",
+      "composite_verified": true
+    },
+    {
+      "type": "gas",
+      "rect": [
+        775,
+        440,
+        1395,
+        1060
+      ],
+      "source_sha256": "4a7d496dd9ddcf63ae541c2f1a5b25ca03b4642b40a9953a53744538b8e8166a",
+      "composite_verified": true
+    }
+  ],
+  "text_boxes": [
+    {
+      "text": "THC",
+      "bounds": [
+        597,
+        78,
+        903,
+        186
+      ],
+      "font_px": 140
+    },
+    {
+      "text": "VOLCANIC LAGOON",
+      "bounds": [
+        214,
+        1131,
+        1285,
+        1214
+      ],
+      "font_px": 105
+    },
+    {
+      "text": "DUO ENVIRONMENT",
+      "bounds": [
+        371,
+        1299,
+        1129,
+        1347
+      ],
+      "font_px": 63
+    },
+    {
+      "text": "All revealed strains:",
+      "bounds": [
+        453,
+        1376,
+        1046,
+        1423
+      ],
+      "font_px": 58
+    },
+    {
+      "text": "Each matching Tropical or Gas type",
+      "bounds": [
+        220,
+        1430,
+        1280,
+        1489
+      ],
+      "font_px": 58
+    },
+    {
+      "text": "grants +100 ATK and +100 DEF.",
+      "bounds": [
+        264,
+        1491,
+        1235,
+        1550
+      ],
+      "font_px": 58
+    },
+    {
+      "text": "PER MATCHING TYPE",
+      "bounds": [
+        463,
+        1551,
+        1037,
+        1591
+      ],
+      "font_px": 49
+    },
+    {
+      "text": "+100 ATK",
+      "bounds": [
+        154,
+        1652,
+        688,
+        1728
+      ],
+      "font_px": 94
+    },
+    {
+      "text": "+100 DEF",
+      "bounds": [
+        813,
+        1652,
+        1345,
+        1728
+      ],
+      "font_px": 94
+    },
+    {
+      "text": "GENETIC WARS TCG",
+      "bounds": [
+        398,
+        1842,
+        1102,
+        1897
+      ],
+      "font_px": 69
+    },
+    {
+      "text": "ENV-014",
+      "bounds": [
+        1101,
+        1956,
+        1382,
+        2003
+      ],
+      "font_px": 59
+    }
+  ],
+  "status": "dimensionally verified visual proof; owner and physical print approval pending",
+  "bleed_method": "edge extension; printer-specific acceptance pending"
+}
