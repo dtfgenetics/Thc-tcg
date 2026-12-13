@@ -1,0 +1,1202 @@
+{
+  "version": "2026-12-13",
+  "repository": "dtfgenetics/Thc-tcg",
+  "baseline": {
+    "repository": "dtfgenetics/Thc",
+    "ref": "docs/genetic-wars-card-roster-20261212",
+    "blob": "76852d3a8617d7510416ca5c96fe81373786933d",
+    "version": "genesis-1.6-runtime-register"
+  },
+  "scope": "57 distinct numbered strain image files visually reviewed; excludes seed packaging, emblem source images, and 10 earlier environment drafts. Existing runtime comparison is provisional, not owner approval of stats.",
+  "print_contract": {
+    "trim_inches": [
+      2.5,
+      3.5
+    ],
+    "sheet_inches": [
+      8.5,
+      11
+    ],
+    "grid": [
+      3,
+      3
+    ],
+    "scale": "100%",
+    "master_px": [
+      1500,
+      2100
+    ],
+    "shared_cut_lines": true
+  },
+  "release_policy": "Owner-submitted art is preserved. Candidate means core gameplay matches, NOT release approved. Require exact emblem composition, pedigree and breeder reconciliation, unique IDs, approved art master, physical proof and runtime agreement. Do not publish or overwrite until gates pass.",
+  "counts": {
+    "candidate": 10,
+    "legacy": 10,
+    "conflict": 33,
+    "repair": 2,
+    "unregistered": 2,
+    "total": 57,
+    "fully_released": 0
+  },
+  "records": [
+    {
+      "source_file": "1000024381.png",
+      "canonical_id": "001",
+      "name": "6 Thousand Dollar Snake",
+      "generation": "F1 Reg",
+      "review_status": "legacy",
+      "notes": "Seed Man/rarity; duration not explicit",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024382.png",
+      "canonical_id": "003",
+      "name": "Blue Bubblegum",
+      "generation": "F1 Reg",
+      "review_status": "legacy",
+      "notes": "Placeholder lineage; Seed Man/rarity; unclear one-attack shield",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024383.png",
+      "canonical_id": "002",
+      "name": "Blue Cali Glue",
+      "generation": "F1 Reg",
+      "review_status": "conflict",
+      "notes": "DEF 2800 vs 2400; placeholder lineage; obsolete layout",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024385.png",
+      "canonical_id": "001",
+      "name": "6 Thousand Dollar Snake",
+      "generation": "F1 Reg",
+      "review_status": "legacy",
+      "notes": "Seed Man/rarity; duration not explicit",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024386.png",
+      "canonical_id": "004",
+      "name": "Blue Mango",
+      "generation": "F3 Reg",
+      "review_status": "conflict",
+      "notes": "F1 parents printed instead of F2 × F2; obsolete layout",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024387.png",
+      "canonical_id": "005",
+      "name": "Berry Blue",
+      "generation": "F2",
+      "review_status": "legacy",
+      "notes": "Old layout; expanded trigger wording needs review",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024389.png",
+      "canonical_id": "005",
+      "name": "Berry Blue",
+      "generation": "F2",
+      "review_status": "legacy",
+      "notes": "Old layout; no exact pedigree",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024390.png",
+      "canonical_id": "006",
+      "name": "Blue Frequency",
+      "generation": "F1 Reg",
+      "review_status": "legacy",
+      "notes": "Stats, effect and pedigree match; replace Seed Man/rarity with canonical Berry emblem",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024391.png",
+      "canonical_id": "002",
+      "name": "Blue Cali Glue",
+      "generation": "F1 Reg",
+      "review_status": "conflict",
+      "notes": "Cali Orange × GG4 is Cali Glue pedigree, not Blue Cali Glue; obsolete layout",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024392.png",
+      "canonical_id": "007",
+      "name": "Zestberry",
+      "generation": "F1",
+      "review_status": "conflict",
+      "notes": "ATK 2600 vs 2400; obsolete layout",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024393.png",
+      "canonical_id": "009",
+      "name": "Mighty Mango",
+      "generation": "F1 BX1",
+      "review_status": "conflict",
+      "notes": "ATK 2800 vs 2400; obsolete layout",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024394.png",
+      "canonical_id": "010",
+      "name": "Mango Bubbles",
+      "generation": "F1",
+      "review_status": "legacy",
+      "notes": "Correct parents and stats; obsolete layout; clarify combat destruction trigger",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024395.png",
+      "canonical_id": "011",
+      "name": "Berry Lemonade",
+      "generation": "F1",
+      "review_status": "conflict",
+      "notes": "Wrong pedigree: Blue Mango F2 × Lemon OG Haze; obsolete layout",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024396.png",
+      "canonical_id": "008",
+      "name": "Green Poison",
+      "generation": "F2 Fem",
+      "review_status": "legacy",
+      "notes": "Correct stats; clarify attacker victory; verify parentage; obsolete layout",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024397.png",
+      "canonical_id": "014",
+      "name": "Northern Lights Auto",
+      "generation": "Auto Fem",
+      "review_status": "legacy",
+      "notes": "Correct stats and ability; obsolete layout; lineage unverified",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024398.png",
+      "canonical_id": "015",
+      "name": "Rainbow Bubblegum",
+      "generation": "F1",
+      "review_status": "legacy",
+      "notes": "Correct stats and parents; missing collaboration credit; obsolete layout",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024431.png",
+      "canonical_id": "009",
+      "name": "Mighty Mango",
+      "generation": "F1 BX1",
+      "review_status": "conflict",
+      "notes": "ATK 2800 vs 2400",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024432.png",
+      "canonical_id": "010",
+      "name": "Mango Bubbles",
+      "generation": "F1",
+      "review_status": "conflict",
+      "notes": "Dual types Tropical/Sweet vs runtime Sweet; clarify combat destruction",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024433.png",
+      "canonical_id": "011",
+      "name": "Berry Lemonade",
+      "generation": "F1",
+      "review_status": "conflict",
+      "notes": "Dual Berry/Sweet vs runtime Berry; missing actual pedigree",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024434.png",
+      "canonical_id": "001",
+      "name": "6 Thousand Dollar Snake",
+      "generation": "F1 Reg",
+      "review_status": "candidate",
+      "notes": "Correct ID, stats, lineage and effect; exact emblem not verified",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024435.png",
+      "canonical_id": "002",
+      "name": "Blue Cali Glue",
+      "generation": "F1 Reg",
+      "review_status": "conflict",
+      "notes": "Fem variant not registered; wrong pedigree, stats and ability",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024436.png",
+      "canonical_id": "086",
+      "name": "Blue Mango",
+      "generation": "F2 Fem",
+      "review_status": "conflict",
+      "notes": "Printed 002; F1 parents shown for F2; stats and ability differ",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024437.png",
+      "canonical_id": "012",
+      "name": "Blue Widow",
+      "generation": "F1 Fem",
+      "review_status": "candidate",
+      "notes": "Correct ID, stats, type and ability; noncanonical Gas emblem; pedigree incomplete",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024438.png",
+      "canonical_id": "017",
+      "name": "Blue Mango",
+      "generation": "F2 Reg",
+      "review_status": "conflict",
+      "notes": "Dual Tropical/Berry vs runtime Tropical; defense-position condition omitted",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024439.png",
+      "canonical_id": "013",
+      "name": "Blue Dream Auto",
+      "generation": "F2 Auto",
+      "review_status": "conflict",
+      "notes": "Frost vs runtime Berry; stats and ability match",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024440.png",
+      "canonical_id": "018",
+      "name": "Blue Mango",
+      "generation": "F4 Reg",
+      "review_status": "conflict",
+      "notes": "Dual Tropical/Berry vs runtime Tropical; stats/ability/parents match",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024441.png",
+      "canonical_id": "014",
+      "name": "Northern Lights Auto",
+      "generation": "Auto Fem",
+      "review_status": "candidate",
+      "notes": "Correct ID, stats, Frost and ability; emblem not canonical; pedigree unverified",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024442.png",
+      "canonical_id": "019",
+      "name": "Blue Bubblegum",
+      "generation": "F2",
+      "review_status": "conflict",
+      "notes": "Dual Sweet/Berry vs runtime Sweet; stats and parents match",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024443.png",
+      "canonical_id": "015",
+      "name": "Rainbow Bubblegum",
+      "generation": "F1",
+      "review_status": "conflict",
+      "notes": "Dual Sweet/Berry vs runtime Sweet; collaboration credit missing",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024444.png",
+      "canonical_id": "020",
+      "name": "Blue Mango F3 × Agent Orange",
+      "generation": "F1 Reg",
+      "review_status": "conflict",
+      "notes": "ATK 2500 vs 2300; F3 label vs F1 cross; orange icon not approved type",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024445.png",
+      "canonical_id": "016",
+      "name": "Blue Mango",
+      "generation": "F1 Reg",
+      "review_status": "conflict",
+      "notes": "Dual Tropical/Berry vs runtime Tropical; stats/ability/parents match",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024446.png",
+      "canonical_id": "057",
+      "name": "Somango XXL",
+      "generation": "",
+      "review_status": "conflict",
+      "notes": "Printed 025; stats and ability differ",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024447.png",
+      "canonical_id": "059",
+      "name": "Agent Orange",
+      "generation": "S1 Fem",
+      "review_status": "conflict",
+      "notes": "Printed 021; dual Tropical/Sweet, stats and ability differ",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024448.png",
+      "canonical_id": "058",
+      "name": "Cali Orange",
+      "generation": "F2 Fem",
+      "review_status": "conflict",
+      "notes": "Printed 022; dual Tropical/Sweet; ability differs",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024449.png",
+      "canonical_id": "053",
+      "name": "Original Haze IBL S1",
+      "generation": "",
+      "review_status": "conflict",
+      "notes": "Printed 023; dual Forest/Earth; stats and ability differ",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024450.png",
+      "canonical_id": "081",
+      "name": "1996 Haze × Blue Mango F2",
+      "generation": "Fem",
+      "review_status": "conflict",
+      "notes": "Printed 024; dual Tropical/Forest; stats and ability differ",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024451.png",
+      "canonical_id": "002",
+      "name": "Blue Cali Glue",
+      "generation": "F1 Reg",
+      "review_status": "conflict",
+      "notes": "Wrong Blue Dream × GG4 pedigree; stats and ability differ",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024452.png",
+      "canonical_id": "002",
+      "name": "Blue Cali Glue",
+      "generation": "F1 Reg",
+      "review_status": "candidate",
+      "notes": "Correct ID, stats, pedigree and effect; exact emblem not verified",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024453.png",
+      "canonical_id": "042",
+      "name": "Cali Glue",
+      "generation": "",
+      "review_status": "candidate",
+      "notes": "Correct ID, stats, pedigree and effect; exact emblem not verified",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024454.png",
+      "canonical_id": "037",
+      "name": "Bubblelicious",
+      "generation": "",
+      "review_status": "conflict",
+      "notes": "Printed 021; stats and ability differ; breeder credit needs verification",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024455.png",
+      "canonical_id": "041",
+      "name": "Gorilla Glue #4",
+      "generation": "",
+      "review_status": "conflict",
+      "notes": "Printed 022; stats and ability differ; clone/source credit needs verification",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024456.png",
+      "canonical_id": "033",
+      "name": "Blueberry Butcher",
+      "generation": "",
+      "review_status": "conflict",
+      "notes": "Printed 023; stats and ability differ; breeder credit unverified",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024457.png",
+      "canonical_id": "034",
+      "name": "Frequency Shift",
+      "generation": "",
+      "review_status": "conflict",
+      "notes": "Printed 024; Frost vs Berry; stats and ability differ; Irie Genetics credit needed",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024458.png",
+      "canonical_id": "053",
+      "name": "Original Haze IBL S1",
+      "generation": "",
+      "review_status": "conflict",
+      "notes": "Printed 025; stats and ability differ",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024474.png",
+      "canonical_id": "021",
+      "name": "Skunk #1",
+      "generation": "",
+      "review_status": "candidate",
+      "notes": "Correct ID, type, stats and effect; lineage omitted; emblem not verified",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024478.png",
+      "canonical_id": "022",
+      "name": "White Widow",
+      "generation": "",
+      "review_status": "candidate",
+      "notes": "Correct ID, type, stats and effect; pedigree/breeder and emblem verification pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024481.png",
+      "canonical_id": "004",
+      "name": "Blue Mango",
+      "generation": "F3 Reg",
+      "review_status": "candidate",
+      "notes": "Correct ID, type, stats, parents and effect; emblem not verified",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024482.png",
+      "canonical_id": "005",
+      "name": "Berry Blue",
+      "generation": "F2",
+      "review_status": "candidate",
+      "notes": "Correct ID, type, stats, parents and effect; emblem not verified",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024483.png",
+      "canonical_id": "059",
+      "name": "Agent Orange",
+      "generation": "S1 Fem",
+      "review_status": "conflict",
+      "notes": "Printed 023; stats and ability differ",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024484.png",
+      "canonical_id": "058",
+      "name": "Cali Orange",
+      "generation": "F2 Fem",
+      "review_status": "conflict",
+      "notes": "Printed 024; stats and ability differ",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024485.png",
+      "canonical_id": "053",
+      "name": "Original Haze IBL S1",
+      "generation": "",
+      "review_status": "conflict",
+      "notes": "Printed 025; stats and ability differ",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024486.png",
+      "canonical_id": "081",
+      "name": "1996 Haze × Blue Mango F2",
+      "generation": "Fem",
+      "review_status": "conflict",
+      "notes": "Printed 026; dual Tropical/Forest; stats and ability differ",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024490.png",
+      "canonical_id": "023",
+      "name": "White Rhino",
+      "generation": "",
+      "review_status": "repair",
+      "notes": "WROST typo; ID, stats and defense effect match; emblem verification pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024491.png",
+      "canonical_id": "141",
+      "name": "Lebanese Rainbow",
+      "generation": "F1",
+      "review_status": "unregistered",
+      "notes": "Lebanese Rainbow; Alwayssweet; absent from 140-card baseline",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024498.png",
+      "canonical_id": "024",
+      "name": "Ice",
+      "generation": "",
+      "review_status": "repair",
+      "notes": "Frost Bind duration differs: end of your next turn vs enemy's next turn",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024499.png",
+      "canonical_id": "025",
+      "name": "Hindu Kush",
+      "generation": "",
+      "review_status": "candidate",
+      "notes": "Correct ID, type, stats and defense effect; breeder/lineage and emblem verification pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "source_file": "1000024501.png",
+      "canonical_id": "143",
+      "name": "Cootie Pie",
+      "generation": "F1",
+      "review_status": "unregistered",
+      "notes": "Cootie Pie; Alwayssweet; absent from 140-card baseline",
+      "print_release": false,
+      "website_release": false
+    }
+  ],
+  "environment_proofs": [
+    {
+      "collector_id": "ENV-001",
+      "name": "Tropical Paradise",
+      "types": [
+        "tropical"
+      ],
+      "bonuses": {
+        "tropical": {
+          "atk": 300,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-002",
+      "name": "Berry Highlands",
+      "types": [
+        "berry"
+      ],
+      "bonuses": {
+        "berry": {
+          "atk": 200,
+          "def": 200
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-003",
+      "name": "Candy Kingdom",
+      "types": [
+        "sweet"
+      ],
+      "bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 300
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-004",
+      "name": "Gas Wasteland",
+      "types": [
+        "gas"
+      ],
+      "bonuses": {
+        "gas": {
+          "atk": 400,
+          "def": 0
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-005",
+      "name": "Frozen Tundra",
+      "types": [
+        "frost"
+      ],
+      "bonuses": {
+        "frost": {
+          "atk": 0,
+          "def": 400
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-006",
+      "name": "Ancient Mountains",
+      "types": [
+        "earth"
+      ],
+      "bonuses": {
+        "earth": {
+          "atk": 100,
+          "def": 300
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-007",
+      "name": "Evergreen Sanctuary",
+      "types": [
+        "forest"
+      ],
+      "bonuses": {
+        "forest": {
+          "atk": 200,
+          "def": 200
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-008",
+      "name": "Twilight Lagoon",
+      "types": [
+        "tropical",
+        "berry"
+      ],
+      "bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-009",
+      "name": "Sugar and Smoke",
+      "types": [
+        "sweet",
+        "gas"
+      ],
+      "bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-010",
+      "name": "Winterwood",
+      "types": [
+        "frost",
+        "forest"
+      ],
+      "bonuses": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-011",
+      "name": "Ancient Wilds",
+      "types": [
+        "earth",
+        "forest"
+      ],
+      "bonuses": {
+        "earth": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-012",
+      "name": "Frozen Highlands",
+      "types": [
+        "frost",
+        "berry"
+      ],
+      "bonuses": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "berry": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-013",
+      "name": "Candied Oasis",
+      "types": [
+        "tropical",
+        "sweet"
+      ],
+      "bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-014",
+      "name": "Volcanic Lagoon",
+      "types": [
+        "tropical",
+        "gas"
+      ],
+      "bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-015",
+      "name": "Frozen Paradise",
+      "types": [
+        "tropical",
+        "frost"
+      ],
+      "bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-016",
+      "name": "Sunken Temple",
+      "types": [
+        "tropical",
+        "earth"
+      ],
+      "bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-017",
+      "name": "Emerald Canopy",
+      "types": [
+        "tropical",
+        "forest"
+      ],
+      "bonuses": {
+        "tropical": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-018",
+      "name": "Sugarberry Hollow",
+      "types": [
+        "berry",
+        "sweet"
+      ],
+      "bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-019",
+      "name": "Midnight Fumes",
+      "types": [
+        "berry",
+        "gas"
+      ],
+      "bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "gas": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-020",
+      "name": "Amethyst Highlands",
+      "types": [
+        "berry",
+        "earth"
+      ],
+      "bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-021",
+      "name": "Moonlit Grove",
+      "types": [
+        "berry",
+        "forest"
+      ],
+      "bonuses": {
+        "berry": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-022",
+      "name": "Crystal Confection",
+      "types": [
+        "sweet",
+        "frost"
+      ],
+      "bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-023",
+      "name": "Amber Candy Citadel",
+      "types": [
+        "sweet",
+        "earth"
+      ],
+      "bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-024",
+      "name": "Enchanted Sugarwood",
+      "types": [
+        "sweet",
+        "forest"
+      ],
+      "bonuses": {
+        "sweet": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-025",
+      "name": "Glacial Foundry",
+      "types": [
+        "gas",
+        "frost"
+      ],
+      "bonuses": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "frost": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-026",
+      "name": "Obsidian Badlands",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "bonuses": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-027",
+      "name": "Smoldering Woodland",
+      "types": [
+        "gas",
+        "forest"
+      ],
+      "bonuses": {
+        "gas": {
+          "atk": 100,
+          "def": 100
+        },
+        "forest": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    },
+    {
+      "collector_id": "ENV-028",
+      "name": "Frostbound Peaks",
+      "types": [
+        "frost",
+        "earth"
+      ],
+      "bonuses": {
+        "frost": {
+          "atk": 100,
+          "def": 100
+        },
+        "earth": {
+          "atk": 100,
+          "def": 100
+        }
+      },
+      "status": "existing digital print proof; owner visual approval and physical proof pending",
+      "print_release": false,
+      "website_release": false
+    }
+  ],
+  "rebuilt_strain_proof": {
+    "id": "001",
+    "source": "Genetic_Wars_Strain_001/001_6_Thousand_Dollar_Snake.png",
+    "status": "corrected digital proof; owner layout approval pending",
+    "print_release": false,
+    "website_release": false
+  },
+  "unregistered_intake": [
+    {
+      "id": "141",
+      "name": "Lebanese Rainbow",
+      "breeder": "ALWAYSWEET",
+      "types": [
+        "earth"
+      ],
+      "atk": 2200,
+      "def": 1800,
+      "ability": "Rainbow Barrage",
+      "lineage": "Lebanese × Rainbow Bright"
+    },
+    {
+      "id": "143",
+      "name": "Cootie Pie",
+      "breeder": "ALWAYSWEET",
+      "types": [
+        "earth",
+        "gas"
+      ],
+      "atk": 2100,
+      "def": 2200,
+      "ability": "Sacred Fumes",
+      "lineage": "The One IBL × Rainbow Bright"
+    }
+  ]
+}
