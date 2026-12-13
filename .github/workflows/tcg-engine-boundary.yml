@@ -1,0 +1,26 @@
+name: Genesis Engine Boundary
+on:
+  pull_request:
+    paths:
+      - 'packages/engine/**'
+      - 'packages/protocol/**'
+      - 'vendor/genesis-1.6-runtime/**'
+      - '.github/workflows/tcg-engine-boundary.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'packages/engine/**'
+      - 'packages/protocol/**'
+      - 'vendor/genesis-1.6-runtime/**'
+      - '.github/workflows/tcg-engine-boundary.yml'
+permissions:
+  contents: read
+jobs:
+  boundary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test packages/engine/prototype-boundary.test.mjs packages/protocol/commands.test.mjs
