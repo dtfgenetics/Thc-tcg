@@ -272,5 +272,6 @@
       "text": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
       "status": "owner_accepted_artwork_proof_not_runtime_approved"
     }
-  ]
+  ],
+  "supportArtwork": []
 }
