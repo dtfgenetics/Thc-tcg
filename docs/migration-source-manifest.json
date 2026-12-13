@@ -1,0 +1,32 @@
+{
+  "source": "dtfgenetics/Thc",
+  "files": [
+    {
+      "path": "games/genetic-wars/engine/catalog.mjs",
+      "sourceCommit": "0abfef3fd11de2dfc58f1cd8bdd9c620ac825d60",
+      "blob": "740d39459a2e6a11272a293662e755f42ec66baf"
+    },
+    {
+      "path": "games/genetic-wars/test/catalog.test.mjs",
+      "sourceCommit": "0abfef3fd11de2dfc58f1cd8bdd9c620ac825d60",
+      "blob": "6e9b4767316b84351023aaed47a2a327e971d7a2"
+    },
+    {
+      "path": "docs/genetic-wars/card-roster.json",
+      "sourceCommit": "a69076e2378513bd1833acdeb07b2492be55b4c9",
+      "blob": "e58c2a731cf4ef533aaee2013c21f7faa69caed2"
+    },
+    {
+      "path": "games/genetic-wars/content/breeder-intake.mjs",
+      "sourceCommit": "0abfef3fd11de2dfc58f1cd8bdd9c620ac825d60",
+      "blob": "1d34bedc75fa3f08971f75bba78b09950a124a00"
+    },
+    {
+      "path": "games/genetic-wars/test/breeder-intake.test.mjs",
+      "sourceCommit": "0abfef3fd11de2dfc58f1cd8bdd9c620ac825d60",
+      "blob": "d5876f078c14386b45425714ebaabe16b72cb393"
+    }
+  ],
+  "localBundleHead": "58f115a3913d4485c37f951dc73d8adfa9276d3d",
+  "localBundleImported": false
+}

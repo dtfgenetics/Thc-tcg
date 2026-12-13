@@ -1,0 +1,30 @@
+{
+  "source": "dtfgenetics/Thc",
+  "files": [
+    {
+      "path": "docs/genetic-wars/project-charter.md",
+      "sourceCommit": "0abfef3fd11de2dfc58f1cd8bdd9c620ac825d60",
+      "blob": "2260d40b0c4adf91f843e984e9f1c1889a415cca"
+    },
+    {
+      "path": "docs/genetic-wars/duo-environment-artwork-roster.json",
+      "sourceCommit": "a69076e2378513bd1833acdeb07b2492be55b4c9",
+      "blob": "cdc2c8ef354a7917930c900240ed887ac343ee13"
+    },
+    {
+      "path": "docs/genetic-wars/character-roster.md",
+      "sourceCommit": "a69076e2378513bd1833acdeb07b2492be55b4c9",
+      "blob": "184bb170b8fa6315b624bb10f3a04eb65e80b9b8"
+    },
+    {
+      "path": "docs/genetic-wars/validate-genesis-roster.mjs",
+      "sourceCommit": "a69076e2378513bd1833acdeb07b2492be55b4c9",
+      "blob": "99d34654685c292309d1ad4128097cec9b173780"
+    },
+    {
+      "path": "games/genetic-wars/README.md",
+      "sourceCommit": "4f5ef06c2659e6e7bf77a85a06431520f9c214bf",
+      "blob": "fa3f95497a91e71e05929ab1efca9d062b6133a3"
+    }
+  ]
+}
