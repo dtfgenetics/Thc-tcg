@@ -1,0 +1,1674 @@
+{
+  "version": 1,
+  "source": "Integrated prototype: existing catalog plus registered effects and accepted Cootie Pie",
+  "scope": "Missing game artwork mappings, not proof that artwork has never been created",
+  "counts": {
+    "mappedRuntimeStrains": 22,
+    "heldPreviewArt": 2,
+    "missingStrainMappings": 116,
+    "missingEquipmentMappings": 15,
+    "missingPressureMappings": 13,
+    "environmentLandscapeMappings": 28,
+    "originalEmblems": 7
+  },
+  "sharedAssets": [
+    {
+      "id": "card-back",
+      "purpose": "Concealed cards; universal back",
+      "status": "concept_pending_approval"
+    },
+    {
+      "id": "battlefield",
+      "purpose": "Responsive duel board",
+      "status": "not_mapped"
+    },
+    {
+      "id": "ascension-dice",
+      "purpose": "Six reusable die faces",
+      "status": "not_mapped"
+    },
+    {
+      "id": "status-icons",
+      "purpose": "Combat, lock, suppression, ward, destruction prevention and persistent Pressure",
+      "status": "not_mapped"
+    }
+  ],
+  "queue": [
+    {
+      "gameplayId": "E08",
+      "name": "Protective Canopy",
+      "category": "Equipment",
+      "mechanic": "Prevent one attached strain’s destruction, then discard this Equipment.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "E09",
+      "name": "Anchor of Ancestry",
+      "category": "Equipment",
+      "mechanic": "Attached strain gains 400 DEF if another revealed ally shares a family.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "E10",
+      "name": "Renewal Charm",
+      "category": "Equipment",
+      "mechanic": "Heal 800 LP.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "E11",
+      "name": "Pressure Breaker",
+      "category": "Equipment",
+      "mechanic": "Remove a chosen active persistent Pressure.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "E12",
+      "name": "Divine Ward",
+      "category": "Equipment",
+      "mechanic": "Prevent the next banishment of attached strain, then discard this Equipment.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "E13",
+      "name": "Spectrum Lens",
+      "category": "Equipment",
+      "mechanic": "Attached Citrus-affinity strain gains 600 ATK.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "E14",
+      "name": "Forest Aegis",
+      "category": "Equipment",
+      "mechanic": "Attached Forest-affinity strain gains 600 DEF.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "E15",
+      "name": "Vitality Surge",
+      "category": "Equipment",
+      "mechanic": "Restore up to 1000 accumulated stat loss from each revealed allied strain.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "P09",
+      "name": "Genetic Suppression",
+      "category": "Pressure",
+      "mechanic": "When an ascended opposing strain attacks, reduce its Ascension bonus by 2000 for that combat.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "P10",
+      "name": "Wildfire",
+      "category": "Pressure",
+      "mechanic": "When opponent deploys a third strain, banish all their active strains.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "P11",
+      "name": "Genetic Oblivion",
+      "category": "Pressure",
+      "mechanic": "When an opposing strain attacks, banish that strain.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "P12",
+      "name": "Terminal Infection",
+      "category": "Pressure",
+      "mechanic": "Persistent: at end of every turn, banish strains with zero DEF.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "P13",
+      "name": "Dormancy",
+      "category": "Pressure",
+      "mechanic": "When an opposing strain attacks, cancel that attack.",
+      "artwork": "not_mapped",
+      "priority": 1
+    },
+    {
+      "gameplayId": "E01",
+      "name": "Resin Armor",
+      "category": "Equipment",
+      "mechanic": "Attach: +400 DEF.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "E02",
+      "name": "Crystal Blade",
+      "category": "Equipment",
+      "mechanic": "Attach: +400 ATK.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "E03",
+      "name": "Root Revival",
+      "category": "Equipment",
+      "mechanic": "Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "E04",
+      "name": "Cleanse",
+      "category": "Equipment",
+      "mechanic": "Remove one active Persistent Pressure.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "E05",
+      "name": "Ancestral Bond",
+      "category": "Equipment",
+      "mechanic": "Attach: +400 ATK while another revealed allied strain shares a family.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "E06",
+      "name": "Genetic Restoration",
+      "category": "Equipment",
+      "mechanic": "Remove up to 2000 accumulated stat loss from one revealed allied strain.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "E07",
+      "name": "Second Spring",
+      "category": "Equipment",
+      "mechanic": "Revive one discarded strain in face-up defense, without Ascension. It cannot attack this turn.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "P01",
+      "name": "Spider Mites",
+      "category": "Pressure",
+      "mechanic": "End of each turn: all active strains permanently lose 1000 ATK and DEF. No stacking.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "P02",
+      "name": "Godfall",
+      "category": "Pressure",
+      "mechanic": "When an opposing ascended strain attacks, banish all ascended strains.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "P03",
+      "name": "Divine Barrier",
+      "category": "Pressure",
+      "mechanic": "When attacked, cancel the attack.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "P04",
+      "name": "Extinction Event",
+      "category": "Pressure",
+      "mechanic": "When an opponent attacks, banish all active strains.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "P05",
+      "name": "Genetic Eradication",
+      "category": "Pressure",
+      "mechanic": "When an opposing ascended strain is deployed, banish it.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "P06",
+      "name": "Powdery Mildew",
+      "category": "Pressure",
+      "mechanic": "Persistent: end of every turn, all active strains accumulate 1000 DEF loss.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "P07",
+      "name": "Root Rot",
+      "category": "Pressure",
+      "mechanic": "Persistent: end of every turn, all active strains accumulate 1000 ATK loss.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "P08",
+      "name": "Thrip Invasion",
+      "category": "Pressure",
+      "mechanic": "Persistent: end of every turn, all active strains accumulate 500 ATK and DEF loss.",
+      "artwork": "not_mapped",
+      "priority": 2
+    },
+    {
+      "gameplayId": "N03",
+      "collectorId": "ENV-001",
+      "name": "Tropical Paradise",
+      "category": "Environment",
+      "mechanic": "All revealed Tropical strains gain +300 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N10",
+      "collectorId": "ENV-002",
+      "name": "Berry Highlands",
+      "category": "Environment",
+      "mechanic": "All revealed Berry strains gain +200 ATK and +200 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N11",
+      "collectorId": "ENV-003",
+      "name": "Candy Kingdom",
+      "category": "Environment",
+      "mechanic": "All revealed Sweet strains gain +100 ATK and +300 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N12",
+      "collectorId": "ENV-004",
+      "name": "Gas Wasteland",
+      "category": "Environment",
+      "mechanic": "All revealed Gas strains gain +400 ATK.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N13",
+      "collectorId": "ENV-005",
+      "name": "Frozen Tundra",
+      "category": "Environment",
+      "mechanic": "All revealed Frost strains gain +400 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N14",
+      "collectorId": "ENV-006",
+      "name": "Ancient Mountains",
+      "category": "Environment",
+      "mechanic": "All revealed Earth strains gain +100 ATK and +300 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N15",
+      "collectorId": "ENV-007",
+      "name": "Evergreen Sanctuary",
+      "category": "Environment",
+      "mechanic": "All revealed Forest strains gain +200 ATK and +200 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N16",
+      "collectorId": "ENV-008",
+      "name": "Twilight Lagoon",
+      "category": "Environment",
+      "mechanic": "Each matching Tropical or Berry type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N17",
+      "collectorId": "ENV-009",
+      "name": "Sugar and Smoke",
+      "category": "Environment",
+      "mechanic": "Each matching Sweet or Gas type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N18",
+      "collectorId": "ENV-010",
+      "name": "Winterwood",
+      "category": "Environment",
+      "mechanic": "Each matching Frost or Forest type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N19",
+      "collectorId": "ENV-011",
+      "name": "Ancient Wilds",
+      "category": "Environment",
+      "mechanic": "Each matching Earth or Forest type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N20",
+      "collectorId": "ENV-012",
+      "name": "Frozen Highlands",
+      "category": "Environment",
+      "mechanic": "Each matching Frost or Berry type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N21",
+      "collectorId": "ENV-013",
+      "name": "Candied Oasis",
+      "category": "Environment",
+      "mechanic": "Each matching Tropical or Sweet type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N22",
+      "collectorId": "ENV-014",
+      "name": "Volcanic Lagoon",
+      "category": "Environment",
+      "mechanic": "Each matching Tropical or Gas type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N23",
+      "collectorId": "ENV-015",
+      "name": "Frozen Paradise",
+      "category": "Environment",
+      "mechanic": "Each matching Tropical or Frost type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N24",
+      "collectorId": "ENV-016",
+      "name": "Sunken Temple",
+      "category": "Environment",
+      "mechanic": "Each matching Tropical or Earth type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N25",
+      "collectorId": "ENV-017",
+      "name": "Emerald Canopy",
+      "category": "Environment",
+      "mechanic": "Each matching Tropical or Forest type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N26",
+      "collectorId": "ENV-018",
+      "name": "Sugarberry Hollow",
+      "category": "Environment",
+      "mechanic": "Each matching Berry or Sweet type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N27",
+      "collectorId": "ENV-019",
+      "name": "Midnight Fumes",
+      "category": "Environment",
+      "mechanic": "Each matching Berry or Gas type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N28",
+      "collectorId": "ENV-020",
+      "name": "Amethyst Highlands",
+      "category": "Environment",
+      "mechanic": "Each matching Berry or Earth type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N29",
+      "collectorId": "ENV-021",
+      "name": "Moonlit Grove",
+      "category": "Environment",
+      "mechanic": "Each matching Berry or Forest type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N30",
+      "collectorId": "ENV-022",
+      "name": "Crystal Confection",
+      "category": "Environment",
+      "mechanic": "Each matching Sweet or Frost type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N31",
+      "collectorId": "ENV-023",
+      "name": "Amber Candy Citadel",
+      "category": "Environment",
+      "mechanic": "Each matching Sweet or Earth type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N32",
+      "collectorId": "ENV-024",
+      "name": "Enchanted Sugarwood",
+      "category": "Environment",
+      "mechanic": "Each matching Sweet or Forest type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N33",
+      "collectorId": "ENV-025",
+      "name": "Glacial Foundry",
+      "category": "Environment",
+      "mechanic": "Each matching Gas or Frost type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N34",
+      "collectorId": "ENV-026",
+      "name": "Obsidian Badlands",
+      "category": "Environment",
+      "mechanic": "Each matching Gas or Earth type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N35",
+      "collectorId": "ENV-027",
+      "name": "Smoldering Woodland",
+      "category": "Environment",
+      "mechanic": "Each matching Gas or Forest type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "N36",
+      "collectorId": "ENV-028",
+      "name": "Frostbound Peaks",
+      "category": "Environment",
+      "mechanic": "Each matching Frost or Earth type grants +100 ATK and +100 DEF.",
+      "artwork": "canonical_emblems_available_landscape_not_mapped",
+      "priority": 3
+    },
+    {
+      "gameplayId": "S101",
+      "collectorId": "033",
+      "name": "Blueberry Butcher",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S102",
+      "collectorId": "034",
+      "name": "Frequency Shift",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S103",
+      "collectorId": "035",
+      "name": "Blueberry",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S104",
+      "collectorId": "036",
+      "name": "Grape Ape",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S105",
+      "collectorId": "037",
+      "name": "Bubblelicious",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S106",
+      "collectorId": "038",
+      "name": "Rainbow Belts F1",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S107",
+      "collectorId": "039",
+      "name": "Wedding Cake",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S108",
+      "collectorId": "040",
+      "name": "Gelato",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — One enemy loses 400 DEF until turn end.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S109",
+      "collectorId": "041",
+      "name": "Gorilla Glue #4",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S111",
+      "collectorId": "043",
+      "name": "Sour Diesel",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S112",
+      "collectorId": "044",
+      "name": "Chemdog",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S113",
+      "collectorId": "045",
+      "name": "White Russian",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S114",
+      "collectorId": "046",
+      "name": "Snow White",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S115",
+      "collectorId": "047",
+      "name": "Snowcap",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S116",
+      "collectorId": "048",
+      "name": "White Fire OG",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S117",
+      "collectorId": "049",
+      "name": "Black Domina",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S118",
+      "collectorId": "050",
+      "name": "LA Confidential",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S119",
+      "collectorId": "051",
+      "name": "Bubba Kush",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S120",
+      "collectorId": "052",
+      "name": "Pakistani Chitral Kush",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S121",
+      "collectorId": "053",
+      "name": "Original Haze IBL S1",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce incoming combat LP damage by 400.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S122",
+      "collectorId": "054",
+      "name": "Durban Poison",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S123",
+      "collectorId": "055",
+      "name": "Super Silver Haze",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S124",
+      "collectorId": "056",
+      "name": "Kali Mist",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — Gain 400 ATK against a strain in Attack Position.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S125",
+      "collectorId": "057",
+      "name": "Somango XXL",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S126",
+      "collectorId": "058",
+      "name": "Cali Orange",
+      "generation": "F2 Fem",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S127",
+      "collectorId": "059",
+      "name": "Agent Orange",
+      "generation": "S1 Fem",
+      "category": "Strain",
+      "mechanic": "Awaken — Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S128",
+      "collectorId": "060",
+      "name": "Tangie",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce incoming combat LP damage by 400.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S129",
+      "collectorId": "061",
+      "name": "Blackberry Kush",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S130",
+      "collectorId": "062",
+      "name": "Granddaddy Purple",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S131",
+      "collectorId": "063",
+      "name": "Purple Punch",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S132",
+      "collectorId": "064",
+      "name": "Blueberry Muffin",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S133",
+      "collectorId": "065",
+      "name": "Runtz",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S134",
+      "collectorId": "066",
+      "name": "The Original Z",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S135",
+      "collectorId": "067",
+      "name": "Candyland",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S136",
+      "collectorId": "068",
+      "name": "Ice Cream Cake",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S137",
+      "collectorId": "069",
+      "name": "OG Kush",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S138",
+      "collectorId": "070",
+      "name": "Motorbreath",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S139",
+      "collectorId": "071",
+      "name": "GMO",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S140",
+      "collectorId": "072",
+      "name": "Headband",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — One enemy cannot attack during its next turn.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S141",
+      "collectorId": "073",
+      "name": "Snow Lotus",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S142",
+      "collectorId": "074",
+      "name": "The White",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S143",
+      "collectorId": "075",
+      "name": "Jack Frost",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — One enemy loses 600 ATK through its next turn.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S144",
+      "collectorId": "076",
+      "name": "White Queen",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S145",
+      "collectorId": "077",
+      "name": "Mazar",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S146",
+      "collectorId": "078",
+      "name": "Chocolate Thai",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S147",
+      "collectorId": "079",
+      "name": "Black Afghan",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S148",
+      "collectorId": "080",
+      "name": "Purple Kush",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S149",
+      "collectorId": "081",
+      "name": "1996 Haze × Blue Mango F2",
+      "generation": "Fem",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S150",
+      "collectorId": "082",
+      "name": "Pine OG",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S151",
+      "collectorId": "083",
+      "name": "Romulan",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S152",
+      "collectorId": "084",
+      "name": "Amnesia Haze",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S154",
+      "collectorId": "086",
+      "name": "Blue Mango",
+      "generation": "F2 Fem",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S156",
+      "collectorId": "088",
+      "name": "Papaya",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S157",
+      "collectorId": "089",
+      "name": "Mandarin Sunset",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S158",
+      "collectorId": "090",
+      "name": "Pineapple Chunk",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce incoming combat LP damage by 400.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S159",
+      "collectorId": "091",
+      "name": "Golden Goat BX",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S160",
+      "collectorId": "092",
+      "name": "Lemon OG Haze",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Remove one active temporary negative effect from a revealed ally.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S161",
+      "collectorId": "093",
+      "name": "Blue Mystic",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S162",
+      "collectorId": "094",
+      "name": "Member Berry",
+      "generation": "RBX1",
+      "category": "Strain",
+      "mechanic": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S163",
+      "collectorId": "095",
+      "name": "Planet of the Grapes",
+      "generation": "RBX",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S164",
+      "collectorId": "096",
+      "name": "Grape Diamonds",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S165",
+      "collectorId": "097",
+      "name": "Strawberry Cough",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S166",
+      "collectorId": "098",
+      "name": "Purple Sunset",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S167",
+      "collectorId": "099",
+      "name": "Raspberry Cough",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S168",
+      "collectorId": "100",
+      "name": "Blackberry",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce incoming combat LP damage by 400.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S169",
+      "collectorId": "101",
+      "name": "Bubble Gum",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S170",
+      "collectorId": "102",
+      "name": "Mandarin Cookies",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S171",
+      "collectorId": "103",
+      "name": "ETHOS Apex",
+      "generation": "R1",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S172",
+      "collectorId": "104",
+      "name": "Sugar Bomb Punch",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S173",
+      "collectorId": "105",
+      "name": "Slush Mint Cake",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S174",
+      "collectorId": "106",
+      "name": "Strawberry Cookies",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce incoming combat LP damage by 400.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S175",
+      "collectorId": "107",
+      "name": "Grandpa's Cookies",
+      "generation": "#8",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S176",
+      "collectorId": "108",
+      "name": "Vanilla Kush",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S178",
+      "collectorId": "110",
+      "name": "Lilac Diesel",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S179",
+      "collectorId": "111",
+      "name": "CrescendO",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S180",
+      "collectorId": "112",
+      "name": "Super Skunk",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S181",
+      "collectorId": "113",
+      "name": "Swiss Cheese",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S182",
+      "collectorId": "114",
+      "name": "AK-48",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S183",
+      "collectorId": "115",
+      "name": "AK-47",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce incoming combat LP damage by 400.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S184",
+      "collectorId": "116",
+      "name": "Chronic",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S185",
+      "collectorId": "117",
+      "name": "Snow Bud",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S186",
+      "collectorId": "118",
+      "name": "SnowStorm 2",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S187",
+      "collectorId": "119",
+      "name": "Tundra #2",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S188",
+      "collectorId": "120",
+      "name": "White Gold",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S189",
+      "collectorId": "121",
+      "name": "White Skunk",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S190",
+      "collectorId": "122",
+      "name": "Silver Haze",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S191",
+      "collectorId": "123",
+      "name": "White Chapel",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S192",
+      "collectorId": "124",
+      "name": "Chrystal",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce incoming combat LP damage by 400.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S193",
+      "collectorId": "125",
+      "name": "Critical Kush",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S194",
+      "collectorId": "126",
+      "name": "LSD",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S195",
+      "collectorId": "127",
+      "name": "Ayahuasca Purple",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S196",
+      "collectorId": "128",
+      "name": "Aurora Indica",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S197",
+      "collectorId": "129",
+      "name": "Kosher Kush",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S198",
+      "collectorId": "130",
+      "name": "Warlock",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S199",
+      "collectorId": "131",
+      "name": "Pamir Gold",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce incoming combat LP damage by 400.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S200",
+      "collectorId": "132",
+      "name": "L.A. Ripper",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S201",
+      "collectorId": "133",
+      "name": "Jock Horror",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S202",
+      "collectorId": "134",
+      "name": "Power Plant",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S203",
+      "collectorId": "135",
+      "name": "Arise",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S204",
+      "collectorId": "136",
+      "name": "Jack the Ripper",
+      "generation": "F2",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S205",
+      "collectorId": "137",
+      "name": "Liberty Haze",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S206",
+      "collectorId": "138",
+      "name": "Laughing Buddha",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Restore 600 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S207",
+      "collectorId": "139",
+      "name": "G13 Haze",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 400 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S208",
+      "collectorId": "140",
+      "name": "Euforia",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce incoming combat LP damage by 400.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S27",
+      "collectorId": "021",
+      "name": "Skunk #1",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Defeat — When winning combat as attacker, deal 400 additional LP damage.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S28",
+      "collectorId": "022",
+      "name": "White Widow",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce the attacker’s ATK by 600 once per field stay.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S29",
+      "collectorId": "023",
+      "name": "White Rhino",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S30",
+      "collectorId": "024",
+      "name": "Ice",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — One enemy loses 600 ATK through its next turn.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S31",
+      "collectorId": "025",
+      "name": "Hindu Kush",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — While in Defense Position, gain 400 DEF for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S32",
+      "collectorId": "026",
+      "name": "Afghan Kush",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "End — Restore 400 LP.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S33",
+      "collectorId": "027",
+      "name": "Hash Plant",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Guard — Reduce incoming combat LP damage by 400.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S34",
+      "collectorId": "028",
+      "name": "Master Kush",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Strike — When attacking a defending strain, reduce its DEF by 200 for this battle.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S35",
+      "collectorId": "029",
+      "name": "Jack Herer",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — One enemy loses 400 DEF until turn end.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S36",
+      "collectorId": "030",
+      "name": "Pine Tar Kush",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — One enemy cannot attack during its next turn.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S37",
+      "collectorId": "031",
+      "name": "Trainwreck",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Gain 400 ATK during your first attack after deployment.",
+      "artwork": "not_mapped",
+      "priority": 4
+    },
+    {
+      "gameplayId": "S38",
+      "collectorId": "032",
+      "name": "Dutch Treat",
+      "generation": "",
+      "category": "Strain",
+      "mechanic": "Awaken — Draw one card.",
+      "artwork": "not_mapped",
+      "priority": 4
+    }
+  ]
+}

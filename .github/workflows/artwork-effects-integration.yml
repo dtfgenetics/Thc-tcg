@@ -1,0 +1,33 @@
+name: Artwork and effects integration
+on:
+  pull_request:
+    paths:
+      - 'packages/catalog/**'
+      - 'packages/engine/registered-effects*'
+      - 'catalog/**'
+      - 'scripts/build-artwork-preview.mjs'
+      - 'scripts/build-effects-playtest.mjs'
+      - 'vendor/genesis-1.6/**'
+      - '.github/workflows/artwork-effects-integration.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'packages/catalog/**'
+      - 'packages/engine/registered-effects*'
+      - 'catalog/**'
+      - 'scripts/build-artwork-preview.mjs'
+      - 'scripts/build-effects-playtest.mjs'
+      - '.github/workflows/artwork-effects-integration.yml'
+permissions:
+  contents: read
+jobs:
+  integrated-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test packages/catalog/*.test.mjs packages/engine/registered-effects.test.mjs packages/engine/runtime-import.test.mjs
+      - run: node games/genetic-wars/content/verify-emblems.mjs vendor/genesis-1.6
+      - run: node scripts/build-effects-playtest.mjs

@@ -1,0 +1,25 @@
+
+import {readFileSync,mkdirSync,writeFileSync,existsSync} from 'node:fs';
+import {effectCatalog,extendEngineSource} from '../packages/engine/registered-effects.mjs';
+const root=new URL('../',import.meta.url);
+const read=p=>readFileSync(new URL('vendor/genesis-1.6/'+p,root),'utf8');
+const replace=(s,a,b)=>{if(s.split(a).length!==2)throw Error('Frozen HTML anchor changed');return s.replace(a,()=>b);};
+const cards=effectCatalog(JSON.parse(read('cards.json')));
+let html=read('index.html');
+const engine=read('engine.js').trim();
+html=replace(html,engine,extendEngineSource(engine));
+const start=html.indexOf('globalThis.GW_CATALOG='),end=html.indexOf(';\nglobalThis.GW_MASTER=',start);
+if(start<0||end<0)throw Error('Catalog anchor changed');
+html=html.slice(0,start)+'globalThis.GW_CATALOG='+JSON.stringify(cards).replace(/</g,'\\u003c')+'\n'+html.slice(end);
+const init='<script>\nlet s,show=false,selected=-1;';
+const decks='<script>const GW_EFFECT_DECKS=[ [...GW.starter.slice(0,15),"E08","E09","E10","E11","E12","E13","E14","E15","N03","N10","P09","P10","P11","P12","P13"], [...GW.starterTwo.slice(0,15),"E08","E09","E10","E11","E12","E13","E14","E15","N14","N15","P09","P10","P11","P12","P13"] ];GW_EFFECT_DECKS.forEach(d=>GW.validate(d));</script>';
+html=replace(html,init,decks+init);
+html=replace(html,'<option value="founding">Founding decks</option>','<option value="effects">Registered effects playtest</option><option value="founding">Founding decks</option>');
+html=replace(html,"const decks=mode==='types'?","const decks=mode==='effects'?GW_EFFECT_DECKS:mode==='types'?");
+html=replace(html,"$(c.effect==='revive'?'reviveTarget':'target').value","$(c.effect==='revive'?'reviveTarget':c.id==='E11'?'pressureOwner':'target').value");
+html=replace(html,'<label>Target / replace slot','<label>Pressure owner <select id="pressureOwner"><option value="0">Player 1</option><option value="1">Player 2</option></select></label><label>Target / replace slot');
+const out=new URL('dist/effects-playtest/',root);
+if(existsSync(out))throw Error('Output exists; move it aside');
+mkdirSync(out,{recursive:true});
+writeFileSync(new URL('index.html',out),html);
+console.log('Local registered-effects playtest built; original art assets not included.');
