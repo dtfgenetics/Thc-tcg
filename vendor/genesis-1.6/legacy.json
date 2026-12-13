@@ -1,0 +1,291 @@
+[
+  {
+    "id": "S01",
+    "name": "6 Thousand Dollar Snake",
+    "atk": 2400,
+    "def": 1800,
+    "lineage": "Blue Mango F3 × Cali Orange",
+    "effect": "venom",
+    "type": "Strain",
+    "text": "Venom Strike: When attacking a defending strain, reduce its DEF by 400 for this combat.",
+    "families": [
+      "blue",
+      "mango",
+      "citrus"
+    ],
+    "affinities": [
+      "tropical",
+      "citrus"
+    ]
+  },
+  {
+    "id": "S02",
+    "name": "Blue Cali Glue",
+    "atk": 1600,
+    "def": 2400,
+    "lineage": "",
+    "effect": "resin",
+    "type": "Strain",
+    "text": "Resin Trap: On face-up deployment or voluntary reveal, choose an opposing strain. On combat reveal, target the attacker; that strain cannot attack during its next turn.",
+    "families": [
+      "blue",
+      "glue"
+    ],
+    "affinities": [
+      "earth"
+    ]
+  },
+  {
+    "id": "S03",
+    "name": "Blue Bubblegum",
+    "atk": 1900,
+    "def": 2100,
+    "lineage": "",
+    "effect": "bubble",
+    "type": "Strain",
+    "text": "Bubble Shield: Once per field stay, prevent this strain’s combat destruction and its owner’s resulting LP damage.",
+    "families": [
+      "blue",
+      "bubblegum"
+    ],
+    "affinities": [
+      "floral"
+    ]
+  },
+  {
+    "id": "S04",
+    "name": "Blue Mango",
+    "atk": 2000,
+    "def": 2200,
+    "lineage": "Somango XXL × Blueberry Butcher",
+    "effect": "regen",
+    "type": "Strain",
+    "text": "Regeneration: At the end of your turn, heal 400 LP.",
+    "families": [
+      "blue",
+      "mango"
+    ],
+    "affinities": [
+      "tropical"
+    ]
+  },
+  {
+    "id": "S05",
+    "name": "Berry Blue",
+    "atk": 1700,
+    "def": 2300,
+    "lineage": "",
+    "effect": "freeze",
+    "type": "Strain",
+    "text": "Deep Freeze: On face-up deployment or voluntary reveal, choose an opposing strain. On combat reveal, target the attacker; that strain loses 600 ATK through its next turn.",
+    "families": [
+      "blue"
+    ],
+    "affinities": [
+      "berry"
+    ]
+  },
+  {
+    "id": "S06",
+    "name": "Blue Frequency",
+    "atk": 2400,
+    "def": 1800,
+    "lineage": "",
+    "effect": "pulse",
+    "type": "Strain",
+    "text": "Frequency Pulse: While attacking, gain 400 ATK if another Blue Frequency is active on your side.",
+    "families": [
+      "blue",
+      "frequency"
+    ],
+    "affinities": [
+      "herbal"
+    ]
+  },
+  {
+    "id": "S07",
+    "name": "Zestberry",
+    "atk": 2600,
+    "def": 1600,
+    "lineage": "Blue Mango F2 × Cali Orange",
+    "effect": "surge",
+    "type": "Strain",
+    "text": "Citrus Surge: Gain 400 ATK during your first attack after deployment.",
+    "families": [
+      "blue",
+      "mango",
+      "citrus"
+    ],
+    "affinities": [
+      "citrus"
+    ]
+  },
+  {
+    "id": "S08",
+    "name": "Green Poison",
+    "atk": 2200,
+    "def": 2000,
+    "lineage": "",
+    "effect": "poison",
+    "type": "Strain",
+    "text": "Poison Cloud: When this strain wins combat as attacker, deal 400 additional LP damage.",
+    "families": [
+      "poison"
+    ],
+    "affinities": [
+      "herbal"
+    ]
+  },
+  {
+    "id": "S09",
+    "name": "Mighty Mango",
+    "atk": 2800,
+    "def": 1600,
+    "lineage": "Blue Mango F2 × Somango XXL",
+    "effect": "smash",
+    "type": "Strain",
+    "text": "Titan Smash: When attacking a defending strain, reduce its DEF by 200 for this combat.",
+    "families": [
+      "blue",
+      "mango"
+    ],
+    "affinities": [
+      "tropical"
+    ]
+  },
+  {
+    "id": "S10",
+    "name": "Mango Bubbles",
+    "atk": 1900,
+    "def": 2300,
+    "lineage": "Blue Bubblegum F1 × Blue Mango F2",
+    "effect": "burst",
+    "type": "Strain",
+    "text": "Bubble Burst: When destroyed by combat, deal 400 LP damage to the opposing player.",
+    "families": [
+      "blue",
+      "mango",
+      "bubblegum"
+    ],
+    "affinities": [
+      "tropical",
+      "floral"
+    ]
+  },
+  {
+    "id": "E01",
+    "name": "Resin Armor",
+    "type": "Equipment",
+    "effect": "armor",
+    "text": "Attach: +400 DEF.",
+    "devastation": false
+  },
+  {
+    "id": "E02",
+    "name": "Crystal Blade",
+    "type": "Equipment",
+    "effect": "blade",
+    "text": "Attach: +400 ATK.",
+    "devastation": false
+  },
+  {
+    "id": "E03",
+    "name": "Root Revival",
+    "type": "Equipment",
+    "effect": "heal",
+    "text": "Restore 600 LP.",
+    "devastation": false
+  },
+  {
+    "id": "E04",
+    "name": "Cleanse",
+    "type": "Equipment",
+    "effect": "cleanse",
+    "text": "Remove one active Persistent Pressure.",
+    "devastation": false
+  },
+  {
+    "id": "N01",
+    "name": "Frozen Wasteland",
+    "type": "Environment",
+    "effect": "frost",
+    "text": "All strains lose 200 ATK.",
+    "devastation": false
+  },
+  {
+    "id": "N02",
+    "name": "Solar Field",
+    "type": "Environment",
+    "effect": "sun",
+    "text": "All strains gain 200 ATK.",
+    "devastation": false
+  },
+  {
+    "id": "P01",
+    "name": "Spider Mites",
+    "type": "Pressure",
+    "effect": "mites",
+    "text": "End of each turn: all active strains permanently lose 1000 ATK and DEF. No stacking.",
+    "devastation": false
+  },
+  {
+    "id": "P02",
+    "name": "Godfall",
+    "type": "Pressure",
+    "effect": "godfall",
+    "text": "When an opposing ascended strain attacks, banish all ascended strains.",
+    "devastation": true
+  },
+  {
+    "id": "P03",
+    "name": "Divine Barrier",
+    "type": "Pressure",
+    "effect": "barrier",
+    "text": "When attacked, cancel the attack.",
+    "devastation": false
+  },
+  {
+    "id": "P04",
+    "name": "Extinction Event",
+    "type": "Pressure",
+    "effect": "extinction",
+    "text": "When an opponent attacks, banish all active strains.",
+    "devastation": true
+  },
+  {
+    "id": "E05",
+    "name": "Ancestral Bond",
+    "type": "Equipment",
+    "effect": "bond",
+    "text": "Attach: +400 ATK while another revealed allied strain shares a family."
+  },
+  {
+    "id": "E06",
+    "name": "Genetic Restoration",
+    "type": "Equipment",
+    "effect": "restore",
+    "text": "Remove up to 2000 accumulated stat loss from one revealed allied strain."
+  },
+  {
+    "id": "E07",
+    "name": "Second Spring",
+    "type": "Equipment",
+    "effect": "revive",
+    "text": "Revive one discarded strain in face-up defense, without Ascension. It cannot attack this turn."
+  },
+  {
+    "id": "N03",
+    "name": "Tropical Paradise",
+    "type": "Environment",
+    "effect": "tropical",
+    "text": "All revealed Tropical strains on both sides gain 300 ATK."
+  },
+  {
+    "id": "P05",
+    "name": "Genetic Eradication",
+    "type": "Pressure",
+    "effect": "eradicate",
+    "devastation": true,
+    "text": "When an opposing ascended strain is deployed, banish it."
+  }
+]
