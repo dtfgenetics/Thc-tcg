@@ -5,6 +5,9 @@ on:
       - 'packages/catalog/**'
       - 'packages/engine/registered-effects*'
       - 'catalog/**'
+      - 'assets/artwork/**'
+      - 'scripts/verify-artwork-availability.mjs'
+      - 'scripts/refresh-artwork-queue.mjs'
       - 'scripts/build-artwork-preview.mjs'
       - 'scripts/build-effects-playtest.mjs'
       - 'vendor/genesis-1.6/**'
@@ -15,6 +18,9 @@ on:
       - 'packages/catalog/**'
       - 'packages/engine/registered-effects*'
       - 'catalog/**'
+      - 'assets/artwork/**'
+      - 'scripts/verify-artwork-availability.mjs'
+      - 'scripts/refresh-artwork-queue.mjs'
       - 'scripts/build-artwork-preview.mjs'
       - 'scripts/build-effects-playtest.mjs'
       - '.github/workflows/artwork-effects-integration.yml'
@@ -31,3 +37,11 @@ jobs:
       - run: node --test packages/catalog/*.test.mjs packages/engine/registered-effects.test.mjs packages/engine/runtime-import.test.mjs
       - run: node games/genetic-wars/content/verify-emblems.mjs vendor/genesis-1.6
       - run: node scripts/build-effects-playtest.mjs
+      - run: node scripts/verify-artwork-availability.mjs
+      - run: node scripts/refresh-artwork-queue.mjs
+      - name: Build full artwork game when imported
+        run: |
+          if [ -d assets/artwork ]; then
+            node scripts/verify-artwork-availability.mjs --require-complete
+            node scripts/build-artwork-preview.mjs .
+          fi
