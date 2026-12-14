@@ -45,7 +45,8 @@
     "verifiedRequires": "Acceptance evidence, exact SHA or asset hashes, test result and applicable owner signoff; prototype or proof is not release.",
     "workLoop": "Select one ready task per non-overlapping lane; check dependencies and current source; implement on scoped branch; test; verify remote readback; update registry with evidence; coordinate review and merge.",
     "parallelism": "One writer per lane/file set; coordinate shared catalog and engine; release coordinator alone merges or deploys.",
-    "noBackgroundClaim": true
+    "noBackgroundClaim": true,
+    "requirementState": "All requirements open until acceptance evidence is reviewed; evidence on unmerged branches is partial implementation, not completed work package."
   },
   "tasks": [
     {
@@ -372,6 +373,39 @@
       "acceptance": "Owner approval, exact deployed SHA/manifest, smoke tests and print package verified; rollback recorded",
       "next": "Release coordinator only; no seed purchases.",
       "evidence": []
+    }
+  ],
+  "requirementsFile": "docs/genetic-wars/game-requirements.json",
+  "integrationEvidence": [
+    {
+      "package": "C01",
+      "pr": 26,
+      "sha": "b424bfd795e37b1da64ac3edf54b3778888bd1a9",
+      "scope": "master roster built; 194 selectable, 414 appearances; no release approval"
+    },
+    {
+      "package": "E04",
+      "pr": 30,
+      "sha": "a98f91381ff91c94998f8ae64eaaa69e5897da65",
+      "scope": "7 starter decks; 392 simulated games; eight reported checks passed"
+    },
+    {
+      "package": "W03",
+      "pr": 31,
+      "sha": "e54c317a8e330f0ede4c08a91f4be4cd1a012874",
+      "scope": "starter selection; 49 ordered pair initializations; eight reported checks passed"
+    },
+    {
+      "package": "E04",
+      "pr": 32,
+      "sha": "199821d9f727dddbb37ba2f81e8f3dd682b3fe96",
+      "scope": "7 full practice duels, 1041 commands; seven reported checks passed"
+    },
+    {
+      "package": "W02",
+      "pr": 33,
+      "sha": "766b8755333f16b0cdcd6691ea6403cc73eb76b1",
+      "scope": "browser practice prototype and HTTP regression code; CI/device qualification pending"
     }
   ]
 }

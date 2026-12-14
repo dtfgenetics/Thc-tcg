@@ -57,3 +57,7 @@ Read this file, `execution-plan.json`, AGENTS.md and ADR 001. Run `node scripts/
 - R01: qualify and coordinate existing PRs.
 
 N01 follows E01; production release waits for R02–R04. Initial plan has no verified work-package completions; existing proofs and code are inputs rather than approval. Hosting, owner decisions and physical print tests remain external gates. No new runtime or artwork changes in this planning commit.
+
+## Detailed product requirements and implementation evidence
+
+See [GAME_REQUIREMENTS.md](GAME_REQUIREMENTS.md) and [game-requirements.json](game-requirements.json) for 30 acceptance requirements attached to existing tasks, scope priorities and explicit owner decisions. Partial implementation evidence is recorded in execution-plan.json; it does not promote work packages or approve cards.
