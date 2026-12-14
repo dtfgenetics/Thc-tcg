@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "scope": "Genetic Wars first playable release and later backlog",
+  "parentIssue": 28,
+  "policy": "Requirements refine existing 25 packages, not competing tasks. launch is required for qualified initial release; next/later are deferred; decision requires owner approval. No release or seed purchases.",
+  "requirements": [
+    {
+      "id": "G01",
+      "workPackage": "E01",
+      "phase": "launch",
+      "title": "Rules freeze and examples",
+      "acceptance": "Complete a versioned rulebook: setup, first turn, deployment, attack/defense/concealment, replacement, ties, deck exhaustion, surrender, public/private zones. Owner approves conflicts and before/after fixtures.",
+      "state": "open"
+    },
+    {
+      "id": "G02",
+      "workPackage": "E03",
+      "phase": "launch",
+      "title": "Effect contract and timing",
+      "acceptance": "Every launch ability declares trigger, targets, requirements, effect, duration, stacking, usage limits, disposal and response window. Test both successful and illegal cases, nested reactions and simultaneous effects.",
+      "state": "open"
+    },
+    {
+      "id": "G03",
+      "workPackage": "E02",
+      "phase": "launch",
+      "title": "Chimera and multi-type matching",
+      "acceptance": "One to four distinct existing types; test all 98 combinations, no duplicate bonuses or emblem substitution; approve maximum boost for triple/quad before activation.",
+      "state": "open"
+    },
+    {
+      "id": "G04",
+      "workPackage": "E04",
+      "phase": "launch",
+      "title": "Ascension and competitive balance",
+      "acceptance": "Define digital earned eligibility and fair non-purchase option, once per match, d6 server-owned, loss on leaving field; quantify counters, first-seat bias and match duration with repeated seeded and human tests.",
+      "state": "open"
+    },
+    {
+      "id": "G05",
+      "workPackage": "E04",
+      "phase": "launch",
+      "title": "Starter decks and practice",
+      "acceptance": "Seven legal 30-card decks, legal-action AI, three heuristic presets, deterministic regression, measured difficulty and real human practice sessions.",
+      "state": "open"
+    },
+    {
+      "id": "G06",
+      "workPackage": "W02",
+      "phase": "launch",
+      "title": "Tutorial and onboarding",
+      "acceptance": "Guided setup, draw/deploy, combat, environment, equipment, reaction and Ascension lessons using actual legal actions; restart and accessibility tests.",
+      "state": "open"
+    },
+    {
+      "id": "G07",
+      "workPackage": "W01",
+      "phase": "launch",
+      "title": "Visual design system",
+      "acceptance": "Approved 7 exact emblems, one card back, dice 1–6, board zones, LP, status icons, card frames, inspect dialog and accessible mobile layout. No redrawn emblems.",
+      "state": "open"
+    },
+    {
+      "id": "G08",
+      "workPackage": "W02",
+      "phase": "launch",
+      "title": "Playable battlefield",
+      "acceptance": "Mobile and desktop: own hand, three field slots per seat, draw/deck/discard/banishment, set and persistent Pressure, active Environment, priority, action target selection, match result; no hidden identity disclosure.",
+      "state": "open"
+    },
+    {
+      "id": "G09",
+      "workPackage": "W02",
+      "phase": "launch",
+      "title": "Graphical practice and hot-seat",
+      "acceptance": "Complete a full human-vs-bot duel and two-player local duel from selection to result, without developer console; inspect cards, actionable errors, no accidental reset.",
+      "state": "open"
+    },
+    {
+      "id": "G10",
+      "workPackage": "W03",
+      "phase": "launch",
+      "title": "Collection and deck management",
+      "acceptance": "Search/filter names, breeder, generation, type and category; inspect accurate edition; create, save, edit and validate 30-card decks, enforce combined copies and ownership server-side.",
+      "state": "open"
+    },
+    {
+      "id": "G11",
+      "workPackage": "D01",
+      "phase": "launch",
+      "title": "Account, collection and initial grants",
+      "acceptance": "Authentication, private profiles, versioned release catalog, owned editions, idempotent starter grants, transactional ownership ledger; no purchases or trading.",
+      "state": "open"
+    },
+    {
+      "id": "G12",
+      "workPackage": "N01",
+      "phase": "launch",
+      "title": "Private friend match",
+      "acceptance": "Invite create/join, authenticated distinct seats, one authoritative engine, legal action controls, hidden state protection; two independent browser clients complete game.",
+      "state": "open"
+    },
+    {
+      "id": "G13",
+      "workPackage": "N02",
+      "phase": "launch",
+      "title": "Resilient match sessions",
+      "acceptance": "Persist commands, events, RNG inputs and snapshots transactionally; restart/reconnect, duplicate and stale commands, deadline policy, concession and settlement once.",
+      "state": "open"
+    },
+    {
+      "id": "G14",
+      "workPackage": "R03",
+      "phase": "launch",
+      "title": "Operational safeguards",
+      "acceptance": "TLS staging, secrets outside source, rate limits, abuse controls, privacy-preserving logs, health and build identity, DB backup/restore, load tests, rollback.",
+      "state": "open"
+    },
+    {
+      "id": "G15",
+      "workPackage": "A01",
+      "phase": "launch",
+      "title": "Source artwork and edition register",
+      "acceptance": "Account for original source bytes, hashes and dimensions; preserve alternate editions and rejected proofs; no new art until existing inventory searched.",
+      "state": "open"
+    },
+    {
+      "id": "G16",
+      "workPackage": "C02",
+      "phase": "launch",
+      "title": "Genetics and attribution",
+      "acceptance": "Verified breeder, collaborators, lineage, generation, evidence and permission records; distinguish unknowns, supplier versus breeder, artwork edition versus gameplay identity.",
+      "state": "open"
+    },
+    {
+      "id": "G17",
+      "workPackage": "C04",
+      "phase": "launch",
+      "title": "Canonical card data and reconciliation",
+      "acceptance": "Resolve collector collisions, stats/text conflicts and effect mapping; approval state per card; held proposals unavailable. Existing 162 support concepts are not automatic playable cards.",
+      "state": "open"
+    },
+    {
+      "id": "G18",
+      "workPackage": "P01",
+      "phase": "launch",
+      "title": "Restoration pipeline",
+      "acceptance": "Exact emblems top-left on strains, centered on Environment, none on Magic/Trap; native resolution and original aspect; only approved masks changed; visual inspection and pixel-diff checks.",
+      "state": "open"
+    },
+    {
+      "id": "G19",
+      "workPackage": "P04",
+      "phase": "launch",
+      "title": "Physical card production",
+      "acceptance": "2.5×3.5 inch trim, 3×3 US Letter, 100% scale, lossless proof, separate bleed masters, back alignment, physical print inspection; digital/print stats identical.",
+      "state": "open"
+    },
+    {
+      "id": "G20",
+      "workPackage": "P04",
+      "phase": "launch",
+      "title": "Physical play kit",
+      "acceptance": "Print-ready starter lists, quick-reference rules, playmat zones, LP and stat counters, dice guide and universal back. Packaging and collector finishes optional after approval.",
+      "state": "open"
+    },
+    {
+      "id": "G21",
+      "workPackage": "W01",
+      "phase": "launch",
+      "title": "Asset delivery pipeline",
+      "acceptance": "Immutable PNG originals and hashes, verified digital thumbnails/WebP, predictable missing-art fallback, no broken paths, optimized loading; approved assets only.",
+      "state": "open"
+    },
+    {
+      "id": "G22",
+      "workPackage": "R02",
+      "phase": "launch",
+      "title": "Release manifest and qualification",
+      "acceptance": "One versioned immutable rules/catalog/edition manifest; all launch cards implemented, legal, balanced, art and credits approved; hold unresolved entries; exact-head checks and owner acceptance.",
+      "state": "open"
+    },
+    {
+      "id": "G23",
+      "workPackage": "C02",
+      "phase": "next",
+      "title": "Breeder administration",
+      "acceptance": "Submission, review, rights/evidence fields, edits with audit trail, approval workflow; do not publish unreviewed claims.",
+      "state": "open"
+    },
+    {
+      "id": "G24",
+      "workPackage": "P01",
+      "phase": "next",
+      "title": "Card creation and restoration studio",
+      "acceptance": "Batch import, identity mapping, editable localized overlays, approved emblem selection, compare original/proof, validate data and export; protect original pixels.",
+      "state": "open"
+    },
+    {
+      "id": "G25",
+      "workPackage": "W01",
+      "phase": "next",
+      "title": "Dynamic arenas and sound",
+      "acceptance": "Reuse verified landscapes; responsive neutral plus seven themes; optional reduced-motion, muted audio, licensed assets; no visual interruption of game state.",
+      "state": "open"
+    },
+    {
+      "id": "G26",
+      "workPackage": "D01",
+      "phase": "next",
+      "title": "Progression and player history",
+      "acceptance": "Non-purchase starter unlocks, achievements, cosmetics, match statistics and idempotent rewards; owner-approved economy before implementation.",
+      "state": "open"
+    },
+    {
+      "id": "G27",
+      "workPackage": "N02",
+      "phase": "next",
+      "title": "Casual matchmaking and replay viewer",
+      "acceptance": "Queue, fair matching, privacy-safe replays, reconnect and moderation; public replays redact private data.",
+      "state": "open"
+    },
+    {
+      "id": "G28",
+      "workPackage": "R04",
+      "phase": "later",
+      "title": "Ranked play, tournaments and expansions",
+      "acceptance": "Only after human balance and security qualification; seasons, rankings, breeder challenges and approval-controlled card sets.",
+      "state": "open"
+    },
+    {
+      "id": "G29",
+      "workPackage": "E03",
+      "phase": "decision",
+      "title": "Costs and fusion",
+      "acceptance": "Decide whether to introduce costs or a fusion mechanic; neither is an approved baseline rule. Document examples and balance impact before code changes.",
+      "state": "open"
+    },
+    {
+      "id": "G30",
+      "workPackage": "E03",
+      "phase": "decision",
+      "title": "Reaction and unresolved rules",
+      "acceptance": "Owner decision on Bubble Shield damage, replacement at full field, position changes, priority outside attack/deployment, pressure stacking and competitive Ascension eligibility. Keep existing provisional behavior until approved.",
+      "state": "open"
+    }
+  ],
+  "integrationEvidence": [
+    {
+      "package": "C01",
+      "pr": 26,
+      "sha": "b424bfd795e37b1da64ac3edf54b3778888bd1a9",
+      "scope": "master roster built; 194 selectable, 414 appearances; no release approval"
+    },
+    {
+      "package": "E04",
+      "pr": 30,
+      "sha": "a98f91381ff91c94998f8ae64eaaa69e5897da65",
+      "scope": "7 starter decks; 392 simulated games; eight reported checks passed"
+    },
+    {
+      "package": "W03",
+      "pr": 31,
+      "sha": "e54c317a8e330f0ede4c08a91f4be4cd1a012874",
+      "scope": "starter selection; 49 ordered pair initializations; eight reported checks passed"
+    },
+    {
+      "package": "E04",
+      "pr": 32,
+      "sha": "199821d9f727dddbb37ba2f81e8f3dd682b3fe96",
+      "scope": "7 full practice duels, 1041 commands; seven reported checks passed"
+    },
+    {
+      "package": "W02",
+      "pr": 33,
+      "sha": "766b8755333f16b0cdcd6691ea6403cc73eb76b1",
+      "scope": "browser practice prototype and HTTP regression code; CI/device qualification pending"
+    }
+  ]
+}
