@@ -1,0 +1,19 @@
+name: Browser practice prototype
+on:
+  pull_request:
+    paths: ['apps/web/practice/**','packages/server/practice-web*','packages/server/practice-resume.test.mjs','packages/engine/**','catalog/starter-decks.json','scripts/play-practice-web.mjs','.github/workflows/browser-practice.yml']
+  push:
+    branches: [main]
+    paths: ['apps/web/practice/**','packages/server/practice-web*','packages/server/practice-resume.test.mjs','packages/engine/**','catalog/starter-decks.json','scripts/play-practice-web.mjs','.github/workflows/browser-practice.yml']
+permissions:
+  contents: read
+jobs:
+  browser-practice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check apps/web/practice/arena.mjs
+      - run: node --test packages/server/practice-web.test.mjs packages/server/practice-resume.test.mjs
