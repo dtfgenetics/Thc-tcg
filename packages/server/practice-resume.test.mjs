@@ -120,3 +120,12 @@ test('reaction queue is LIFO, concealed identities remain concealed and pass is 
  await c.get('passPriority').events.click();
  assert.equal(c.requests.filter(([url])=>url==='/api/action').length,1);
 });
+
+test('chronicle and die face use only the server-projected result',async()=>{
+ const active={...ACTIVE,events:[{version:12,kind:'ascension',seat:0,handle:'u1',cardId:'S01',die:5},{version:13,kind:'lp',seat:1,delta:-300,lp:5000}]};
+ const c=await load({hash:'#'+'a'.repeat(64),active,cardCatalog:{S01:{name:'Visible strain',types:[]}}});
+ assert.equal(c.get('ascensionMoment').hidden,false);
+ assert.equal(c.get('dieFace').textContent,'⚄');
+ assert.match(c.get('dieDetail').textContent,/Server result: 5/);
+ assert.match(c.get('battleChronicle').children[0].textContent,/Opponent lost 300 LP/);
+});

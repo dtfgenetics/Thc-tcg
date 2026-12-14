@@ -16,4 +16,4 @@ jobs:
         with:
           node-version: '22'
       - run: node --check apps/web/practice/arena.mjs
-      - run: node --test packages/server/practice-web.test.mjs packages/server/practice-resume.test.mjs packages/server/practice-artwork.test.mjs
+      - run: node --test packages/server/practice-web.test.mjs packages/server/practice-resume.test.mjs packages/server/practice-artwork.test.mjs packages/engine/practice-events.test.mjs

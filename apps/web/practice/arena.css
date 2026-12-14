@@ -16,3 +16,10 @@ main{max-width:1240px}.brand{border-bottom:1px solid var(--line);padding:12px 0 
 .hand button.has-art{display:flex;flex-direction:column;gap:5px;align-items:center;text-align:center}.hand .review-art{width:100%;height:auto;max-height:130px;object-fit:contain;aspect-ratio:auto}
 #inspect .review-art{display:block;max-width:min(100%,300px);width:auto;height:auto;max-height:420px;object-fit:contain;margin:0 auto 12px}.review-label{color:#d8bd89;font-size:.7rem;line-height:1.2}.reaction button[aria-disabled=true]{opacity:.5}
 @media(max-width:650px){.unit.has-art{min-height:130px}.unit .review-art{max-height:112px}.unit .status-row{font-size:.65rem}.reaction ol{font-size:.85rem}}
+
+/* Ascension uses the server's actual die, never an independently randomized animation. */
+.ascension-moment{display:flex;align-items:center;gap:14px;border:1px solid #c5a45d;border-radius:8px;padding:12px;background:radial-gradient(ellipse at left,#554125,#1a2437 70%);margin:10px 0;color:#ffe5a6}
+.ascension-moment p{margin:4px 0 0;font-size:.86rem}.die{display:grid;place-items:center;font-size:54px;line-height:1;width:70px;min-width:70px;height:70px;border:1px solid #d3b36b;background:#17283e;border-radius:12px;color:#ffe2a3;text-shadow:0 0 12px #d1aa5166}
+.die[data-roll]{animation:die-arrival .32s ease-out both}@keyframes die-arrival{from{transform:scale(.78);opacity:.4}to{transform:scale(1);opacity:1}}
+.chronicle{max-height:240px;overflow:auto;padding:8px 8px 8px 26px;font-size:.86rem;color:#d9e1ee}.chronicle li{border-bottom:1px solid #66758a44;padding:6px 0}
+@media(prefers-reduced-motion:reduce){.die[data-roll]{animation:none}}

@@ -37,6 +37,36 @@ const card=id=>meta?.cards[id],label=id=>card(id)?.name??'Concealed card';
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const say=t=>$('message').textContent=t;
 async function api(path,body){const r=await fetch(path,{method:body===undefined?'GET':'POST',headers:{Authorization:'Bearer '+token,...(body===undefined?{}:{'Content-Type':'application/json'})},...(body===undefined?{}:{body:JSON.stringify(body)}),cache:'no-store'});const x=await r.json();if(!r.ok)throw Error(x.error??'Request failed');return x;}
+function eventText(e,v){
+ const who=e.seat===v.seat?'You':'Opponent',name=e.cardId?label(e.cardId):'Concealed strain';
+ switch(e.kind){
+  case 'lp':return who+(e.delta>0?' gained ':' lost ')+Math.abs(e.delta)+' LP';
+  case 'enter':return who+' deployed or revived '+name+' · '+e.position;
+  case 'leave':return who+' lost a field unit: '+name;
+  case 'position':return who+' changed '+name+' to '+e.position;
+  case 'ascension':return who+' · '+name+' ascended with die '+e.die;
+  case 'stats':return name+' now '+e.atk+' ATK / '+e.def+' DEF';
+  case 'equipment':return name+' · Equipment: '+(e.equipment.map(label).join(', ')||'None');
+  case 'pressure':return who+' · Pressure: '+(e.cardId?label(e.cardId):'Cleared');
+  case 'environment':return 'Environment: '+(e.cardId?label(e.cardId):'Cleared');
+  case 'reaction_open':return 'Response window opened · '+e.window;
+  case 'reaction_close':return 'Response window closed · '+e.window;
+  case 'stack':return e.count+' pending responses';
+  case 'phase':return 'Turn '+(e.turn+1)+' · '+e.phase;
+  case 'result':return e.result;
+  default:return null;
+ }
+}
+let shownDie=null,viewedMatch=null,latestDie=null;
+function renderChronicle(v){
+ if(viewedMatch!==v.matchId){viewedMatch=v.matchId;shownDie=null;latestDie=null;}
+ const events=Array.isArray(s.events)?s.events:[];
+ $('battleChronicle').replaceChildren(...events.slice(-30).reverse().map(e=>{const text=eventText(e,v);return text?el('li','Move '+e.version+' · '+text):null;}).filter(Boolean));
+ const roll=[...events].reverse().find(e=>e.kind==='ascension'&&Number.isInteger(e.die)&&e.die>=1&&e.die<=6);
+ if(roll)latestDie=roll;
+ const panel=$('ascensionMoment');panel.hidden=!latestDie;
+ if(latestDie){const e=latestDie, key=v.matchId+':'+e.version+':'+e.handle;const face=$('dieFace');face.textContent=['⚀','⚁','⚂','⚃','⚄','⚅'][e.die-1];face.setAttribute('aria-label','Die '+e.die);$('dieTitle').textContent=(e.seat===v.seat?'Your':'Opponent')+' Ascension · '+label(e.cardId);$('dieDetail').textContent='Server result: '+e.die+' · +'+e.die*1000+' base Ascension ATK and DEF';if(shownDie!==key){shownDie=key;face.setAttribute('data-roll',String(e.version));}}
+}
 function reviewImage(id){const c=card(id);if(!c?.artwork||!/^\/card-art\/[SENP][0-9]+\.webp$/.test(c.artwork))return null;const img=el('img',undefined,'review-art');img.src=c.artwork;img.alt=c.name+' review artwork';img.loading='lazy';return img;}
 function inspect(id){const c=card(id),p=$('inspect');p.replaceChildren();if(!c){p.textContent='Concealed card — identity unavailable.';return;}const art=reviewImage(id);if(art)p.append(art,el('p','Review artwork · gameplay values below are authoritative.','review-label'));p.append(el('strong',c.name+(c.generation?' · '+c.generation:'')),el('p',c.category+(c.types.length?' · '+c.types.join(' / '):'')),el('p',c.atk===null?'':c.atk+' ATK / '+c.def+' DEF'),el('p',c.effect));}
 function emblem(t){const i=el('img');i.src='/emblems/'+t+'.png';i.alt=t+' environment';return i;}
@@ -56,7 +86,7 @@ function render(){if(!s)return;const v=s.view,p=v.players[v.seat],o=v.players[1-
  $('phaseHint').textContent=v.result?'Duel complete. Start another match when ready.':v.pending?'Resolve the response window before continuing. Pass priority or use a listed reaction.':({start:'Draw to begin the turn.',equipment:'Activate available Equipment, Magic or Environment cards.',deploy:'Deploy a strain or change position using legal actions.',battle:'Select an attacker and a legal target, or end the turn.'}[v.phase]??'Choose a legal action.');
  const c=card(v.environment?.cardId);$('environment').textContent=c?.name??'None';$('envEffect').textContent=c?.effect??'';$('envIcons').replaceChildren(...(c?.types??[]).map(emblem));$('board').setAttribute('data-theme',c?.types[0]??'neutral');
  cards('hand',p.hand);cards('set',p.set);cards('discard',p.discard);
- $('combatSummary').replaceChildren(...(notes.length?notes:['No changes recorded in this view yet.']).map(x=>el('li',x)));
+ $('combatSummary').replaceChildren(...(notes.length?notes:['No changes recorded in this view yet.']).map(x=>el('li',x)));renderChronicle(v);
  $('priority').textContent=v.result?'Match completed':v.pending?'Response window · '+(v.pending.priority===v.seat?'your priority':'opponent priority'):'Choose an available action';
  const all=[...p.hand,...p.set,...p.discard,...p.field,...o.field],selected=all.find(x=>x.handle===selection);
  $('selectionLabel').textContent=selection?'Actions involving '+label(selected?.cardId):'All available actions';
@@ -92,7 +122,7 @@ async function play(action){if(busy)return;if(action.kind==='concede'&&!confirm(
  // repeated submissions even though native focus stays on the control.
  $('actions').setAttribute('aria-busy','true');
  for(const b of actionButtons.keys())b.setAttribute('aria-disabled','true');$('passPriority').disabled=true;
- try{const before=s.view;s=await api('/api/action',{matchId:s.view.matchId,expectedVersion:s.view.version,action});notes=battleSummary(before,s.view);if(!notes.length)notes=['Action resolved; no visible LP or field-count change.'];say('Opponent actions: '+s.botActions);}catch(e){say(e.message);try{s=await api('/api/state');}catch{}}finally{busy=false;render();}}
+ try{const before=s.view;s=await api('/api/action',{matchId:s.view.matchId,expectedVersion:s.view.version,action});const transitions=(s.events??[]).filter(e=>e.version>before.version);notes=transitions.length?transitions.map(e=>eventText(e,s.view)).filter(Boolean).slice(-12):battleSummary(before,s.view);if(!notes.length)notes=['Action resolved; no visible LP or field-count change.'];say('Opponent actions: '+s.botActions);}catch(e){say(e.message);try{s=await api('/api/state');}catch{}}finally{busy=false;render();}}
 async function init(){
  const start=$('setup').querySelector('button');
  const launchHint='Open the launch URL printed by the local server.';
