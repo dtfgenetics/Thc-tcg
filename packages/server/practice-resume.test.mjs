@@ -117,6 +117,6 @@ test('reaction queue is LIFO, concealed identities remain concealed and pass is 
  c.get('hand').children[0].events.click();
  assert.equal(c.get('actions').children.length,1);
  assert.equal(c.get('passPriority').disabled,false);
- c.get('passPriority').events.click();
+ await c.get('passPriority').events.click();
  assert.equal(c.requests.filter(([url])=>url==='/api/action').length,1);
 });

@@ -111,6 +111,6 @@ async function init(){
   }else say(e.message);
  }
 }
-$('passPriority').addEventListener('click',()=>{if(busy)return;const action=s?.actions.find(a=>a.kind==='pass');if(action)play(action);});
+$('passPriority').addEventListener('click',()=>{if(busy)return;const action=s?.actions.find(a=>a.kind==='pass');if(action)return play(action);});
 $('clearSelection').addEventListener('click',()=>{if(busy)return;selection=null;filterKind='all';render();});
 $('setup').addEventListener('submit',async ev=>{ev.preventDefault();if(busy)return;if(s&&!s.view.result&&!confirm('Replace the current match?'))return;busy=true;const b=$('setup').querySelector('button');b.disabled=true;render();try{s=await api('/api/start',{human:$('human').value,opponent:$('opponent').value,difficulty:$('difficulty').value,ascension:$('ascension').value==='on'});notes=[];selection=null;filterKind='all';$('inspect').textContent='Select a revealed card to inspect its rules.';say('Match ready.');}catch(e){say(e.message);}finally{busy=false;b.disabled=false;render();}});init();
