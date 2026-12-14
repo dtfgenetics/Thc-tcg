@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {recordTrainingProgress} from './practice-training.mjs';
+import {createPracticeSession} from './practice-session.mjs';
+import {choosePracticeAction} from './practice-policy.mjs';
+import {engine} from './integrated-runtime.mjs';
+const decks=JSON.parse(readFileSync(new URL('../../catalog/starter-decks.json',import.meta.url))).decks;
+const rng=seed=>(min,max)=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return min+Math.floor(seed/4294967296*(max-min));};
+test('accepted milestones are distinct, idempotent and concession does not finish training',()=>{const base=['draw'];const a=recordTrainingProgress(base,{kind:'deploy',ascend:true},{result:null});assert.deepEqual(a,['draw','deploy','ascension']);assert.deepEqual(base,['draw']);assert.deepEqual(recordTrainingProgress(a,{kind:'draw'},{result:null}),a);assert.deepEqual(recordTrainingProgress(a,{kind:'pass'},{result:null}),[...a,'pass']);assert.ok(!recordTrainingProgress(a,{kind:'concede'},{result:'Player 2 wins (concession)'}).includes('finish'));assert.ok(recordTrainingProgress(a,{kind:'match_end'},{result:'Player 1 wins'}).includes('finish'));});
+test('real practice game: human actions alone record milestones, invalid and stale commands do not progress',()=>{const p=createPracticeSession({matchId:'training',decks:decks.slice(0,2).map(d=>d.cardIds),humanSeat:1,rng:rng(44)});let s=p.snapshot();assert.ok(p.initialBotActions>0);assert.deepEqual(s.training.completed,[]);assert.equal(s.training.ascensionEnabled,false);assert.throws(()=>p.play({expectedVersion:-1,action:{kind:'draw'}}));assert.deepEqual(p.snapshot(),s);let count=0;const human=new Set();while(!s.view.result){assert.ok(++count<600);const action=choosePracticeAction(s.view,s.actions,engine.db,'standard');human.add(action.kind);s=p.play({expectedVersion:s.view.version,action});for(const k of s.training.completed)assert.ok(human.has(k)||k==='finish');}assert.ok(s.training.completed.includes('finish'));assert.ok(s.training.completed.includes('draw'));assert.ok(!s.training.completed.includes('ascension'));s.training.completed.length=0;assert.ok(p.snapshot().training.completed.length>0);});
