@@ -9,20 +9,23 @@ function node(){
  const n={textContent:'',hidden:true,disabled:true,value:'',children:[],events:{},append(...xs){this.children.push(...xs);},replaceChildren(...xs){this.children=xs;},addEventListener(k,f){this.events[k]=f;},querySelector(){return this.submit??=node();}};
  return n;
 }
-async function load({hash='',storage=new Map(),denyStorage=false,active=ACTIVE,rejected=false}={}){
+async function load({hash='',storage=new Map(),denyStorage=false,active=ACTIVE,rejected=false,onAction}={}){
  const nodes=new Map(), requests=[];
- const get=id=>{if(!nodes.has(id))nodes.set(id,node());return nodes.get(id);};
+ const get=id=>{if(!nodes.has(id))nodes.set(id,create());return nodes.get(id);};
+ let focus=null;
+ const create=()=>{const element=node();element.focus=()=>{focus=element;};element.setAttribute=(key,value)=>{element[key]=value;};return element;};
  const location={hash,pathname:'/'};
  const ctx={location,history:{replaceState(){location.hash='';}},get sessionStorage(){
    if(denyStorage)throw Error('disabled');
    return {getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
- },document:{getElementById:get,createElement:node},fetch:async(path,opts)=>{
+ },document:{get activeElement(){return focus;},getElementById:get,createElement:create},fetch:async(path,opts)=>{
    requests.push([path,opts.headers.Authorization,opts.method]);
+   if(path==='/api/action'&&onAction)return {ok:true,json:onAction};
    const noMatch=path==='/api/state'&&!active;
    return {ok:!rejected&&!noMatch,json:async()=>rejected?{error:'UNAUTHORIZED'}:noMatch?{error:'NO_MATCH'}:path==='/api/catalog'?{cards:{},decks:[{name:'Tropical',type:'tropical'}]}:active};
  }};
  await runInNewContext(client,ctx);
- return {get,location,requests};
+ return {get,location,requests,getFocus:()=>focus};
 }
 test('reload restores server snapshot with a tab-scoped capability and never starts a new duel',async()=>{
  const storage=new Map(), token='a'.repeat(64);
@@ -50,4 +53,30 @@ test('fresh setup, stale capability and disabled storage have distinct outcomes'
  const isolated=await load();
  assert.deepEqual(isolated.requests,[]);
  assert.equal(isolated.get('setup').querySelector().disabled,true);
+});
+
+test('a move keeps the action focused while pending and hands focus to a legal action or the result',async()=>{
+ let finish;
+ const queued=new Promise(resolve=>{finish=resolve;});
+ const initial={...ACTIVE,actions:[{kind:'draw'}]};
+ const c=await load({hash:'#'+'a'.repeat(64),active:initial,onAction:()=>queued});
+ const panel=c.get('actions'), draw=panel.children[0];
+ draw.focus();
+ const pending=draw.events.click();
+ draw.events.click();
+ assert.equal(panel.children[0],draw);
+ assert.equal(panel['aria-busy'],'true');
+ assert.equal(c.getFocus(),draw);
+ assert.equal(c.requests.filter(([url])=>url==='/api/action').length,1);
+ finish({...ACTIVE,actions:[{kind:'concede'},{kind:'advance'}],botActions:0});
+ await pending;
+ assert.equal(c.getFocus().textContent,'End turn');
+ assert.equal(panel['aria-busy'],'false');
+
+ const terminal=await load({hash:'#'+'c'.repeat(64),active:initial,onAction:async()=>({...ACTIVE,view:{...ACTIVE.view,result:'Victory'},actions:[],botActions:0})});
+ const action=terminal.get('actions').children[0];
+ action.focus();
+ await action.events.click();
+ assert.equal(terminal.getFocus(),terminal.get('result'));
+ assert.equal(terminal.get('result').textContent,'Victory');
 });

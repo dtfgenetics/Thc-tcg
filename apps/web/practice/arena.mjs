@@ -21,8 +21,34 @@ function unit(u){const b=el('button',undefined,'unit'+(!u.cardId?' concealed':''
 function player(prefix,p){$(prefix+'Info').textContent=p.lp+' LP · '+p.handCount+' hand · '+p.deckCount+' deck · '+p.discard.length+' discarded · '+p.setCount+' set · '+p.banished.length+' banished'+(p.pressure?' · '+label(p.pressure):'');const us=p.field.map(unit);while(us.length<3)us.push(el('div','Empty slot','empty'));$(prefix+'Field').replaceChildren(...us);}
 function cards(id,xs){$(id).replaceChildren(...xs.map(x=>{const b=el('button',label(x.cardId));b.type='button';b.addEventListener('click',()=>inspect(x.cardId));return b;}));}
 function actionLabel(a,v){const p=v.players[v.seat],o=v.players[1-v.seat],all=[...p.hand,...p.set,...p.discard,...p.field,...o.field];const name=h=>{const x=all.find(x=>x.handle===h);return x?label(x.cardId):p.pressureHandle===h?label(p.pressure):o.pressureHandle===h?label(o.pressure):'selected target';};const words={draw:'Draw card',advance:v.phase==='battle'?'End turn':'Next phase',pass:'Pass priority',deploy:'Deploy',equip:'Activate Magic / Equipment',environment:'Activate Environment',setPressure:'Set Pressure',pressure:'Activate Trap / Pressure',position:'Change position',attack:'Attack',concede:'Concede'};return [words[a.kind]??a.kind,a.cardId&&name(a.cardId),a.unitId&&name(a.unitId),a.targetId&&'target '+name(a.targetId),a.replaceId&&'replace '+name(a.replaceId),a.position,a.ascend&&'Ascension'].filter(Boolean).join(' · ');}
-function render(){if(!s)return;const v=s.view,p=v.players[v.seat],o=v.players[1-v.seat];$('arena').hidden=false;$('turn').textContent='Turn '+(v.turn+1)+' · '+v.phase;$('result').textContent=v.result??'';player('enemy',o);player('own',p);const c=card(v.environment?.cardId);$('environment').textContent=c?.name??'None';$('envEffect').textContent=c?.effect??'';$('envIcons').replaceChildren(...(c?.types??[]).map(emblem));cards('hand',p.hand);cards('set',p.set);cards('discard',p.discard);$('priority').textContent=v.result?'Match completed':v.pending?'Response window · '+(v.pending.priority===v.seat?'your priority':'opponent priority'):'Choose an available action';$('actions').replaceChildren(...s.actions.map(a=>{const b=el('button',actionLabel(a,v));b.type='button';b.disabled=busy;b.addEventListener('click',()=>play(a));return b;}));}
-async function play(action){if(busy)return;if(action.kind==='concede'&&!confirm('Concede this match?'))return;busy=true;render();try{s=await api('/api/action',{matchId:s.view.matchId,expectedVersion:s.view.version,action});say('Opponent actions: '+s.botActions);}catch(e){say(e.message);try{s=await api('/api/state');}catch{}}finally{busy=false;render();}}
+let actionButtons=new Map();
+function render(){if(!s)return;const v=s.view,p=v.players[v.seat],o=v.players[1-v.seat];$('arena').hidden=false;$('turn').textContent='Turn '+(v.turn+1)+' · '+v.phase;$('result').textContent=v.result??'';player('enemy',o);player('own',p);const c=card(v.environment?.cardId);$('environment').textContent=c?.name??'None';$('envEffect').textContent=c?.effect??'';$('envIcons').replaceChildren(...(c?.types??[]).map(emblem));cards('hand',p.hand);cards('set',p.set);cards('discard',p.discard);$('priority').textContent=v.result?'Match completed':v.pending?'Response window · '+(v.pending.priority===v.seat?'your priority':'opponent priority'):'Choose an available action';renderActions(v);}
+function renderActions(v){
+ const panel=$('actions');
+ // Use the current focus, not the button originally clicked; the player may
+ // have tabbed elsewhere while the server resolved the move.
+ const previous=actionButtons.get(document.activeElement);
+ actionButtons=new Map(s.actions.map(action=>{
+  const button=el('button',actionLabel(action,v));
+  button.type='button';button.disabled=busy;
+  button.addEventListener('click',()=>play(action));
+  return [button,{key:JSON.stringify(action),kind:action.kind}];
+ }));
+ panel.setAttribute('aria-busy',String(busy));
+ panel.replaceChildren(...actionButtons.keys());
+ if(previous){
+  const entries=[...actionButtons];
+  const replacement=entries.find(([,a])=>a.key===previous.key)??entries.find(([,a])=>a.kind!=='concede');
+  (replacement?.[0]??$(v.result?'result':'priority')).focus();
+ }
+}
+async function play(action){if(busy)return;if(action.kind==='concede'&&!confirm('Concede this match?'))return;
+ busy=true;
+ // Keep the focused button mounted while waiting. The busy guard prevents
+ // repeated submissions even though native focus stays on the control.
+ $('actions').setAttribute('aria-busy','true');
+ for(const b of actionButtons.keys())b.setAttribute('aria-disabled','true');
+ try{s=await api('/api/action',{matchId:s.view.matchId,expectedVersion:s.view.version,action});say('Opponent actions: '+s.botActions);}catch(e){say(e.message);try{s=await api('/api/state');}catch{}}finally{busy=false;render();}}
 async function init(){
  const start=$('setup').querySelector('button');
  const launchHint='Open the launch URL printed by the local server.';
