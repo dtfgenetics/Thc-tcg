@@ -1,0 +1,816 @@
+{
+  "method": "Deterministic heuristic bot, actual integrated rules, ordered pairings including mirror matches, identical seeds for reversed seat pair, no hidden deployment or set traps; not competitive balance proof.",
+  "samplesPerOrderedPair": 4,
+  "modes": [
+    {
+      "ascension": false,
+      "matches": 196,
+      "totalTurns": 1816,
+      "meanTurns": 9.27,
+      "firstSeatWins": 114,
+      "secondSeatWins": 82,
+      "draws": 0,
+      "byType": {
+        "tropical": {
+          "wins": 26,
+          "losses": 22,
+          "draws": 0,
+          "seat1Wins": 17,
+          "seat2Wins": 9
+        },
+        "berry": {
+          "wins": 27,
+          "losses": 21,
+          "draws": 0,
+          "seat1Wins": 12,
+          "seat2Wins": 15
+        },
+        "sweet": {
+          "wins": 19,
+          "losses": 29,
+          "draws": 0,
+          "seat1Wins": 12,
+          "seat2Wins": 7
+        },
+        "gas": {
+          "wins": 28,
+          "losses": 20,
+          "draws": 0,
+          "seat1Wins": 13,
+          "seat2Wins": 15
+        },
+        "frost": {
+          "wins": 21,
+          "losses": 27,
+          "draws": 0,
+          "seat1Wins": 15,
+          "seat2Wins": 6
+        },
+        "earth": {
+          "wins": 23,
+          "losses": 25,
+          "draws": 0,
+          "seat1Wins": 14,
+          "seat2Wins": 9
+        },
+        "forest": {
+          "wins": 24,
+          "losses": 24,
+          "draws": 0,
+          "seat1Wins": 13,
+          "seat2Wins": 11
+        }
+      },
+      "pairs": [
+        {
+          "seat1": "tropical",
+          "seat2": "tropical",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "tropical",
+          "seat2": "berry",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "tropical",
+          "seat2": "sweet",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "tropical",
+          "seat2": "gas",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "tropical",
+          "seat2": "frost",
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "seat1": "tropical",
+          "seat2": "earth",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "tropical",
+          "seat2": "forest",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "tropical",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "berry",
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "sweet",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "gas",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "frost",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "earth",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "forest",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "tropical",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "berry",
+          "wins": 0,
+          "losses": 4,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "sweet",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "gas",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "frost",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "earth",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "forest",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "tropical",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "berry",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "sweet",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "gas",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "frost",
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "earth",
+          "wins": 0,
+          "losses": 4,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "forest",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "tropical",
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "berry",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "sweet",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "gas",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "frost",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "earth",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "forest",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "tropical",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "berry",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "sweet",
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "gas",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "frost",
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "earth",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "forest",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "tropical",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "berry",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "sweet",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "gas",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "frost",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "earth",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "forest",
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        }
+      ]
+    },
+    {
+      "ascension": true,
+      "matches": 196,
+      "totalTurns": 1170,
+      "meanTurns": 5.97,
+      "firstSeatWins": 106,
+      "secondSeatWins": 90,
+      "draws": 0,
+      "byType": {
+        "tropical": {
+          "wins": 24,
+          "losses": 24,
+          "draws": 0,
+          "seat1Wins": 13,
+          "seat2Wins": 11
+        },
+        "berry": {
+          "wins": 24,
+          "losses": 24,
+          "draws": 0,
+          "seat1Wins": 13,
+          "seat2Wins": 11
+        },
+        "sweet": {
+          "wins": 25,
+          "losses": 23,
+          "draws": 0,
+          "seat1Wins": 17,
+          "seat2Wins": 8
+        },
+        "gas": {
+          "wins": 25,
+          "losses": 23,
+          "draws": 0,
+          "seat1Wins": 13,
+          "seat2Wins": 12
+        },
+        "frost": {
+          "wins": 23,
+          "losses": 25,
+          "draws": 0,
+          "seat1Wins": 10,
+          "seat2Wins": 13
+        },
+        "earth": {
+          "wins": 23,
+          "losses": 25,
+          "draws": 0,
+          "seat1Wins": 14,
+          "seat2Wins": 9
+        },
+        "forest": {
+          "wins": 24,
+          "losses": 24,
+          "draws": 0,
+          "seat1Wins": 14,
+          "seat2Wins": 10
+        }
+      },
+      "pairs": [
+        {
+          "seat1": "tropical",
+          "seat2": "tropical",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "tropical",
+          "seat2": "berry",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "tropical",
+          "seat2": "sweet",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "tropical",
+          "seat2": "gas",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "tropical",
+          "seat2": "frost",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "tropical",
+          "seat2": "earth",
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "seat1": "tropical",
+          "seat2": "forest",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "tropical",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "berry",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "sweet",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "gas",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "frost",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "earth",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "berry",
+          "seat2": "forest",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "tropical",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "berry",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "sweet",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "gas",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "frost",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "earth",
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "seat1": "sweet",
+          "seat2": "forest",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "tropical",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "berry",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "sweet",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "gas",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "frost",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "earth",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "gas",
+          "seat2": "forest",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "tropical",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "berry",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "sweet",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "gas",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "frost",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "earth",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "frost",
+          "seat2": "forest",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "tropical",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "berry",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "sweet",
+          "wins": 4,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "gas",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "frost",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "earth",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "earth",
+          "seat2": "forest",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "tropical",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "berry",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "sweet",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "gas",
+          "wins": 3,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "frost",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "earth",
+          "wins": 1,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "seat1": "forest",
+          "seat2": "forest",
+          "wins": 2,
+          "losses": 2,
+          "draws": 0
+        }
+      ]
+    }
+  ]
+}
