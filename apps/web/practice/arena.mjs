@@ -70,9 +70,37 @@ function renderChronicle(v){
 function reviewImage(id){const c=card(id);if(!c?.artwork||!/^\/card-art\/[SENP][0-9]+\.webp$/.test(c.artwork))return null;const img=el('img',undefined,'review-art');img.src=c.artwork;img.alt=c.name+' review artwork';img.loading='lazy';return img;}
 function inspect(id){const c=card(id),p=$('inspect');p.replaceChildren();if(!c){p.textContent='Concealed card — identity unavailable.';return;}const art=reviewImage(id);if(art)p.append(art,el('p','Review artwork · gameplay values below are authoritative.','review-label'));p.append(el('strong',c.name+(c.generation?' · '+c.generation:'')),el('p',c.category+(c.types.length?' · '+c.types.join(' / '):'')),el('p',c.atk===null?'':c.atk+' ATK / '+c.def+' DEF'),el('p',c.effect));}
 function emblem(t){const i=el('img');i.src='/emblems/'+t+'.png';i.alt=t+' environment';return i;}
-let cardButtons=new Map();
-function selectCard(x){inspect(x.cardId);if(busy)return;const focused=cardButtons.get(x.handle)===document.activeElement;selection=selection===x.handle?null:x.handle;filterKind='all';render();if(focused)cardButtons.get(x.handle)?.focus();}
-function unit(u){const b=el('button',undefined,'unit'+(!u.cardId?' concealed':''));b.type='button';b.setAttribute('aria-pressed',String(selection===u.handle));const art=reviewImage(u.cardId);if(art){b.className+=' has-art';b.append(art,el('small','Review artwork','review-label'));}const icons=el('span',undefined,'emblems');for(const t of card(u.cardId)?.types??[])icons.append(emblem(t));b.append(icons,el('strong',label(u.cardId)),el('span',u.position));if(u.atk!==undefined){const stats=el('span',undefined,'stats');stats.append(el('span',u.atk+' ATK','atk'),el('span',u.def+' DEF','def'));b.append(stats);}if(u.ascension)b.append(el('span','GOD · die '+u.ascension,'god'));if(u.equipment?.length)b.append(el('small','Equipment: '+u.equipment.map(label).join(', ')));if(u.cardId){const status=el('span',undefined,'status-row');if(u.attacked)status.append(el('span','Attacked','status-pill'));if(u.changed)status.append(el('span','Position changed','status-pill'));b.append(status);}cardButtons.set(u.handle,b);b.addEventListener('click',()=>selectCard(u));return b;}
+let cardButtons=new Map(),attackChoice=null,exchange=null;
+// An attack is staged only from an exact server-listed action, then confirmed.
+function availableAttacks(){return s&&!s.view.result&&!s.view.pending?s.actions.filter(a=>a.kind==='attack'&&a.unitId===selection):[];}
+function stageAttack(action){if(busy||!availableAttacks().includes(action))return;attackChoice=action;render();}
+function selectCard(x){inspect(x.cardId);if(busy)return;const focused=cardButtons.get(x.handle)===document.activeElement;const target=availableAttacks().find(a=>a.targetId===x.handle);if(target){stageAttack(target);}else{selection=selection===x.handle?null:x.handle;attackChoice=null;filterKind='all';render();}if(focused)cardButtons.get(x.handle)?.focus();}
+function unit(u){const b=el('button',undefined,'unit'+(!u.cardId?' concealed':''));b.type='button';b.setAttribute('aria-pressed',String(selection===u.handle));if(u.ascension>0&&u.cardId)b.setAttribute('data-god','true');const targeting=availableAttacks();if(targeting.some(a=>a.targetId===u.handle))b.setAttribute('data-legal-target','true');if(attackChoice?.targetId===u.handle)b.setAttribute('data-chosen-target','true');if(s.view.pending?.attacker===u.handle)b.setAttribute('data-pending-attack','true');if(s.view.pending?.target===u.handle)b.setAttribute('data-pending-target','true');const art=reviewImage(u.cardId);if(art){b.className+=' has-art';b.append(art,el('small','Review artwork','review-label'));}const icons=el('span',undefined,'emblems');for(const t of card(u.cardId)?.types??[])icons.append(emblem(t));b.append(icons,el('strong',label(u.cardId)),el('span',u.position));if(u.atk!==undefined){const stats=el('span',undefined,'stats');stats.append(el('span',u.atk+' ATK','atk'),el('span',u.def+' DEF','def'));b.append(stats);}if(u.ascension)b.append(el('span','GOD · die '+u.ascension,'god'));if(u.equipment?.length)b.append(el('small','Equipment: '+u.equipment.map(label).join(', ')));if(u.cardId){const status=el('span',undefined,'status-row');if(u.attacked)status.append(el('span','Attacked','status-pill'));if(u.changed)status.append(el('span','Position changed','status-pill'));b.append(status);}cardButtons.set(u.handle,b);b.addEventListener('click',()=>selectCard(u));return b;}
+function renderAttackPlanner(v){
+ const options=availableAttacks(),panel=$('attackPlanner'),confirmButton=$('confirmAttack');
+ panel.hidden=options.length===0;
+ if(!options.includes(attackChoice))attackChoice=null;
+ confirmButton.disabled=busy||!attackChoice;
+ if(panel.hidden){$('attackTargets').replaceChildren();$('attackComparison').replaceChildren();return;}
+ const own=v.players[v.seat],enemy=v.players[1-v.seat],attacker=own.field.find(u=>u.handle===selection);
+ $('attackSource').textContent='Attacker: '+label(attacker?.cardId);
+ $('attackTargetHint').textContent=attackChoice?'Target selected. Confirm to submit the attack.':'Select a highlighted opposing strain or choose a legal target below.';
+ $('attackTargets').replaceChildren(...options.map(a=>{const t=enemy.field.find(u=>u.handle===a.targetId);const b=el('button',a.targetId?(t?.cardId?label(t.cardId):'Concealed strain'):'Direct attack');b.type='button';b.disabled=busy;b.setAttribute('aria-pressed',String(a===attackChoice));b.addEventListener('click',()=>{const focused=document.activeElement===b;stageAttack(a);if(focused){const i=options.indexOf(a);$('attackTargets').children[i]?.focus();}});return b;}));
+ const target=enemy.field.find(u=>u.handle===attackChoice?.targetId);
+ const comparison=[];
+ if(attacker?.cardId&&Number.isFinite(attacker.atk))comparison.push(el('span','Attacker · '+attacker.atk+' ATK','atk'));
+ if(attackChoice){if(!attackChoice.targetId)comparison.push(el('span','Direct attack · opposing LP'));else if(!target?.cardId)comparison.push(el('span','Concealed target · stats unavailable'));else if(target.position==='attack'&&Number.isFinite(target.atk))comparison.push(el('span','Target · '+target.atk+' ATK','atk'));else if(Number.isFinite(target.def))comparison.push(el('span','Target · '+target.def+' DEF','def'));}
+ $('attackComparison').replaceChildren(...comparison);
+}
+function renderExchange(v){
+ for(const [prefix,seat] of [['own',v.seat],['enemy',1-v.seat]]){
+  const node=$ (prefix+'Delta');
+  const d=exchange?.matchId===v.matchId&&exchange.version===v.version?exchange.deltas[seat]:0;
+  node.hidden=!d;
+  if(d){const key=v.matchId+':'+v.version+':'+seat;if(node.exchangeKey!==key){node.exchangeKey=key;node.textContent=(d>0?'+':'−')+Math.abs(d)+' LP · last exchange';node.setAttribute('data-change',d>0?'gain':'loss');}}
+  else node.textContent='';
+ }
+}
 function player(prefix,p){$(prefix+'Info').textContent=p.lp+' LP · '+p.handCount+' hand · '+p.deckCount+' deck · '+p.discard.length+' discarded · '+p.setCount+' set · '+p.banished.length+' banished'+(p.pressure?' · '+label(p.pressure):'');const us=p.field.map(unit);while(us.length<3)us.push(el('div','Empty slot','empty'));$(prefix+'Field').replaceChildren(...us);}
 function cards(id,xs){$(id).replaceChildren(...xs.map(x=>{const b=el('button',undefined);b.type='button';const art=reviewImage(x.cardId);if(art){b.className='has-art';b.append(art,el('small','Review artwork','review-label'));}b.append(el('span',label(x.cardId)));b.setAttribute('aria-pressed',String(selection===x.handle));cardButtons.set(x.handle,b);b.addEventListener('click',()=>selectCard(x));return b;}));}
 function playerStatus(prefix,p){const status=[];status.push(el('span',p.eligible?(p.ascensionUsed?'Ascension spent':'Ascension available'):'Ascension disabled','status-pill'));if(p.pressure)status.push(el('span','Pressure: '+label(p.pressure),'status-pill'));$(prefix+'Status').replaceChildren(...status);}
@@ -118,9 +146,9 @@ function renderTraining(v){
 }
 
 let actionButtons=new Map(),filterButtons=new Map();
-function render(){if(!s)return;const v=s.view,p=v.players[v.seat],o=v.players[1-v.seat];const key=v.matchId+':'+v.version;if(selectionVersion!==key){selectionVersion=key;selection=null;filterKind='all';}
+function render(){if(!s)return;const v=s.view,p=v.players[v.seat],o=v.players[1-v.seat];const key=v.matchId+':'+v.version;if(selectionVersion!==key){selectionVersion=key;selection=null;attackChoice=null;filterKind='all';}
  cardButtons=new Map();$('arena').hidden=false;$('turn').textContent='Turn '+(v.turn+1)+' · '+v.phase;$('result').textContent=v.result??'';player('enemy',o);player('own',p);
- $('enemyLP').value=Math.max(0,o.lp);$('ownLP').value=Math.max(0,p.lp);playerStatus('enemy',o);playerStatus('own',p);showReaction(v);$('banished').textContent='You: '+(p.banished.map(label).join(', ')||'None')+' · Opponent: '+(o.banished.map(label).join(', ')||'None');
+ $('enemyLP').value=Math.max(0,o.lp);$('ownLP').value=Math.max(0,p.lp);renderAttackPlanner(v);renderExchange(v);playerStatus('enemy',o);playerStatus('own',p);showReaction(v);$('banished').textContent='You: '+(p.banished.map(label).join(', ')||'None')+' · Opponent: '+(o.banished.map(label).join(', ')||'None');
  const phaseNames={start:'Draw',equipment:'Magic',deploy:'Deploy',battle:'Battle'};$('phases').replaceChildren(...Object.entries(phaseNames).map(([k,name])=>{const e=el('span',name,'phase'+(v.phase===k?' current':''));if(v.phase===k)e.setAttribute('aria-current','step');return e;}));
  $('phaseHint').textContent=v.result?'Duel complete. Start another match when ready.':v.pending?'Resolve the response window before continuing. Pass priority or use a listed reaction.':({start:'Draw to begin the turn.',equipment:'Activate available Equipment, Magic or Environment cards.',deploy:'Deploy a strain or change position using legal actions.',battle:'Select an attacker and a legal target, or end the turn.'}[v.phase]??'Choose a legal action.');
  const c=card(v.environment?.cardId);$('environment').textContent=c?.name??'None';$('envEffect').textContent=c?.effect??'';$('envIcons').replaceChildren(...(c?.types??[]).map(emblem));$('board').setAttribute('data-theme',c?.types[0]??'neutral');
@@ -155,13 +183,13 @@ function renderActions(v){
   (replacement?.[0]??$(v.result?'result':'priority')).focus();
  }
 }
-async function play(action){if(busy)return;if(action.kind==='concede'&&!confirm('Concede this match?'))return;
+async function play(action){if(busy||!s?.actions.includes(action))return;if(action.kind==='concede'&&!confirm('Concede this match?'))return;
  busy=true;
  // Keep the focused button mounted while waiting. The busy guard prevents
  // repeated submissions even though native focus stays on the control.
  $('actions').setAttribute('aria-busy','true');
- for(const b of actionButtons.keys())b.setAttribute('aria-disabled','true');$('passPriority').disabled=true;$('trainingMove').disabled=true;
- try{const before=s.view;s=await api('/api/action',{matchId:s.view.matchId,expectedVersion:s.view.version,action});const transitions=(s.events??[]).filter(e=>e.version>before.version);notes=transitions.length?transitions.map(e=>eventText(e,s.view)).filter(Boolean).slice(-12):battleSummary(before,s.view);if(!notes.length)notes=['Action resolved; no visible LP or field-count change.'];say('Opponent actions: '+s.botActions);}catch(e){say(e.message);try{s=await api('/api/state');}catch{}}finally{busy=false;render();}}
+ for(const b of actionButtons.keys())b.setAttribute('aria-disabled','true');$('passPriority').disabled=true;$('trainingMove').disabled=true;$('confirmAttack').disabled=true;for(const b of $('attackTargets').children)b.disabled=true;
+ try{const before=s.view;s=await api('/api/action',{matchId:s.view.matchId,expectedVersion:s.view.version,action});exchange={matchId:s.view.matchId,version:s.view.version,deltas:s.view.players.map((p,i)=>p.lp-before.players[i].lp)};const transitions=(s.events??[]).filter(e=>e.version>before.version);notes=transitions.length?transitions.map(e=>eventText(e,s.view)).filter(Boolean).slice(-12):battleSummary(before,s.view);if(!notes.length)notes=['Action resolved; no visible LP or field-count change.'];say('Opponent actions: '+s.botActions);}catch(e){say(e.message);try{s=await api('/api/state');}catch{}}finally{busy=false;render();}}
 async function init(){
  const start=$('setup').querySelector('button');
  const launchHint='Open the launch URL printed by the local server.';
@@ -183,5 +211,7 @@ async function init(){
 $('guideToggle').addEventListener('click',()=>{if(!s)return;guideVisible=!guideVisible;renderTraining(s.view);});
 $('trainingMove').addEventListener('click',()=>{if(busy||!suggestedAction||!s)return;const exact=s.actions.find(a=>a===suggestedAction);if(exact)return play(exact);});
 $('passPriority').addEventListener('click',()=>{if(busy)return;const action=s?.actions.find(a=>a.kind==='pass');if(action)return play(action);});
-$('clearSelection').addEventListener('click',()=>{if(busy)return;selection=null;filterKind='all';render();});
-$('setup').addEventListener('submit',async ev=>{ev.preventDefault();if(busy)return;if(s&&!s.view.result&&!confirm('Replace the current match?'))return;busy=true;const b=$('setup').querySelector('button');b.disabled=true;render();try{s=await api('/api/start',{human:$('human').value,opponent:$('opponent').value,difficulty:$('difficulty').value,ascension:$('ascension').value==='on'});notes=[];selection=null;filterKind='all';$('inspect').textContent='Select a revealed card to inspect its rules.';say('Match ready.');}catch(e){say(e.message);}finally{busy=false;b.disabled=false;render();}});init();
+$('confirmAttack').addEventListener('click',()=>{if(!busy&&attackChoice&&availableAttacks().includes(attackChoice))return play(attackChoice);});
+$('cancelAttack').addEventListener('click',()=>{if(busy)return;const previous=selection;selection=null;attackChoice=null;filterKind='all';render();cardButtons.get(previous)?.focus();});
+$('clearSelection').addEventListener('click',()=>{if(busy)return;selection=null;attackChoice=null;filterKind='all';render();});
+$('setup').addEventListener('submit',async ev=>{ev.preventDefault();if(busy)return;if(s&&!s.view.result&&!confirm('Replace the current match?'))return;busy=true;const b=$('setup').querySelector('button');b.disabled=true;render();try{s=await api('/api/start',{human:$('human').value,opponent:$('opponent').value,difficulty:$('difficulty').value,ascension:$('ascension').value==='on'});notes=[];selection=null;attackChoice=null;exchange=null;filterKind='all';$('inspect').textContent='Select a revealed card to inspect its rules.';say('Match ready.');}catch(e){say(e.message);}finally{busy=false;b.disabled=false;render();}});init();

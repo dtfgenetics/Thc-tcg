@@ -10,7 +10,7 @@ function node(){
  return n;
 }
 async function load({hash='',storage=new Map(),denyStorage=false,active=ACTIVE,rejected=false,onAction,cardCatalog={}}={}){
- const nodes=new Map(), requests=[];
+ const nodes=new Map(), requests=[],payloads=[];
  const get=id=>{if(!nodes.has(id))nodes.set(id,create());return nodes.get(id);};
  let focus=null;
  const create=()=>{const element=node();element.focus=()=>{focus=element;};element.setAttribute=(key,value)=>{element[key]=value;};return element;};
@@ -19,13 +19,13 @@ async function load({hash='',storage=new Map(),denyStorage=false,active=ACTIVE,r
    if(denyStorage)throw Error('disabled');
    return {getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
  },document:{get activeElement(){return focus;},getElementById:get,createElement:create},fetch:async(path,opts)=>{
-   requests.push([path,opts.headers.Authorization,opts.method]);
+   requests.push([path,opts.headers.Authorization,opts.method]);if(opts.body)payloads.push(JSON.parse(opts.body));
    if(path==='/api/action'&&onAction)return {ok:true,json:onAction};
    const noMatch=path==='/api/state'&&!active;
    return {ok:!rejected&&!noMatch,json:async()=>rejected?{error:'UNAUTHORIZED'}:noMatch?{error:'NO_MATCH'}:path==='/api/catalog'?{cards:cardCatalog,decks:[{name:'Tropical',type:'tropical'}]}:active};
  }};
  await runInNewContext(client,ctx);
- return {get,location,requests,getFocus:()=>focus};
+ return {get,location,requests,payloads,getFocus:()=>focus};
 }
 test('reload restores server snapshot with a tab-scoped capability and never starts a new duel',async()=>{
  const storage=new Map(), token='a'.repeat(64);
@@ -148,4 +148,37 @@ test('coach never suggests conceding and does not invent a move',async()=>{
  assert.equal(c.get('trainingMove').hidden,true);
  assert.equal(c.get('trainingObjectives').children.length,11);
  assert.equal(c.requests.filter(([u])=>u==='/api/action').length,0);
+});
+
+test('attack planner highlights only legal targets, keeps hidden stats private, and confirms exact action once',async()=>{
+ const attack={kind:'attack',unitId:'u1',targetId:'u2'};
+ const active={...ACTIVE,view:{...ACTIVE.view,players:[{...ACTIVE.view.players[0],field:[{handle:'u1',position:'attack',cardId:'S01',atk:3400,def:2800,ascension:1,equipment:[]}]},{...ACTIVE.view.players[1],field:[{handle:'u2',position:'hidden'},{handle:'u3',position:'defense',cardId:'S02',atk:1800,def:2200}]}]},actions:[attack,{kind:'advance'}]};
+ const next={...ACTIVE,view:{...ACTIVE.view,version:14,players:[ACTIVE.view.players[0],{...ACTIVE.view.players[1],lp:3200}]},botActions:0};
+ const c=await load({hash:'#'+'a'.repeat(64),active,cardCatalog:{S01:{name:'Attacker',types:[],category:'Strain',atk:2400,def:1800},S02:{name:'Other strain',types:[],category:'Strain',atk:1800,def:2200}},onAction:async()=>next});
+ assert.equal(c.get('attackPlanner').hidden,true);
+ assert.equal(c.get('ownField').children[0]['data-god'],'true');
+ c.get('ownField').children[0].events.click();
+ assert.equal(c.get('attackPlanner').hidden,false);
+ assert.equal(c.get('enemyField').children[0]['data-legal-target'],'true');
+ assert.equal(c.get('enemyField').children[1]['data-legal-target'],undefined);
+ assert.equal(c.get('confirmAttack').disabled,true);
+ c.get('enemyField').children[0].events.click();
+ assert.equal(c.get('enemyField').children[0]['data-chosen-target'],'true');
+ assert.match(c.get('attackComparison').children[1].textContent,/stats unavailable/);
+ assert.equal(c.payloads.length,0);
+ await c.get('confirmAttack').events.click();
+ assert.deepEqual(c.payloads,[{matchId:'test-match',expectedVersion:13,action:attack}]);
+ assert.equal(c.get('attackPlanner').hidden,true);
+ assert.equal(c.get('enemyDelta').textContent,'−1800 LP · last exchange');
+ assert.equal(c.get('enemyDelta')['data-change'],'loss');
+ await c.get('confirmAttack').events.click();
+ assert.equal(c.payloads.length,1);
+});
+test('direct attack must be explicitly staged and cancel clears the plan',async()=>{
+ const active={...ACTIVE,view:{...ACTIVE.view,players:[{...ACTIVE.view.players[0],field:[{handle:'u1',position:'attack',cardId:'S01',atk:2400,def:1800}]},ACTIVE.view.players[1]]},actions:[{kind:'attack',unitId:'u1'},{kind:'advance'}]};
+ const c=await load({hash:'#'+'b'.repeat(64),active,cardCatalog:{S01:{name:'Attacker',types:[],category:'Strain'}}});
+ c.get('ownField').children[0].events.click();assert.equal(c.get('attackTargets').children[0].textContent,'Direct attack');
+ c.get('attackTargets').children[0].events.click();assert.equal(c.get('confirmAttack').disabled,false);
+ c.get('cancelAttack').events.click();assert.equal(c.get('attackPlanner').hidden,true);assert.equal(c.get('confirmAttack').disabled,true);
+ assert.equal(c.payloads.length,0);
 });
