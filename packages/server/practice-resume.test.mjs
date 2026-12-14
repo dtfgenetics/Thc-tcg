@@ -1,0 +1,53 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+
+const client = readFileSync(new URL('../../apps/web/practice/arena.mjs',import.meta.url),'utf8');
+const ACTIVE = {view:{seat:0,turn:4,phase:'battle',matchId:'test-match',version:13,result:null,players:[{lp:8450,handCount:0,deckCount:12,setCount:0,hand:[],field:[],set:[],discard:[],banished:[]},{lp:5000,handCount:1,deckCount:10,setCount:0,field:[],discard:[],banished:[]}]},actions:[{kind:'advance'}]};
+function node(){
+ const n={textContent:'',hidden:true,disabled:true,value:'',children:[],events:{},append(...xs){this.children.push(...xs);},replaceChildren(...xs){this.children=xs;},addEventListener(k,f){this.events[k]=f;},querySelector(){return this.submit??=node();}};
+ return n;
+}
+async function load({hash='',storage=new Map(),denyStorage=false,active=ACTIVE,rejected=false}={}){
+ const nodes=new Map(), requests=[];
+ const get=id=>{if(!nodes.has(id))nodes.set(id,node());return nodes.get(id);};
+ const location={hash,pathname:'/'};
+ const ctx={location,history:{replaceState(){location.hash='';}},get sessionStorage(){
+   if(denyStorage)throw Error('disabled');
+   return {getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
+ },document:{getElementById:get,createElement:node},fetch:async(path,opts)=>{
+   requests.push([path,opts.headers.Authorization,opts.method]);
+   const noMatch=path==='/api/state'&&!active;
+   return {ok:!rejected&&!noMatch,json:async()=>rejected?{error:'UNAUTHORIZED'}:noMatch?{error:'NO_MATCH'}:path==='/api/catalog'?{cards:{},decks:[{name:'Tropical',type:'tropical'}]}:active};
+ }};
+ await runInNewContext(client,ctx);
+ return {get,location,requests};
+}
+test('reload restores server snapshot with a tab-scoped capability and never starts a new duel',async()=>{
+ const storage=new Map(), token='a'.repeat(64);
+ const fresh=await load({hash:'#'+token,storage});
+ assert.equal(fresh.location.hash,'');
+ const reload=await load({storage});
+ assert.deepEqual(reload.requests,[['/api/catalog','Bearer '+token,'GET'],['/api/state','Bearer '+token,'GET']]);
+ assert.equal(reload.get('arena').hidden,false);
+ assert.equal(reload.get('turn').textContent,'Turn 5 · battle');
+ assert.match(reload.get('ownInfo').textContent,/8450 LP/);
+ assert.equal(reload.get('actions').children[0].textContent,'End turn');
+});
+test('fresh setup, stale capability and disabled storage have distinct outcomes',async()=>{
+ const storage=new Map(), token='b'.repeat(64);
+ const setup=await load({hash:'#'+token,storage,active:null});
+ assert.equal(setup.get('arena').hidden,true);
+ assert.equal(setup.get('setup').querySelector().disabled,false);
+ const expired=await load({storage,rejected:true});
+ assert.equal(expired.get('setup').querySelector().disabled,true);
+ assert.match(expired.get('message').textContent,/launch URL/);
+ assert.equal(storage.size,0);
+ const blocked=await load({hash:'#'+token,denyStorage:true});
+ assert.equal(blocked.get('arena').hidden,false);
+ assert.equal(blocked.location.hash,'');
+ const isolated=await load();
+ assert.deepEqual(isolated.requests,[]);
+ assert.equal(isolated.get('setup').querySelector().disabled,true);
+});

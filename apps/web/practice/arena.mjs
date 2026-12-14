@@ -1,5 +1,15 @@
 const $=id=>document.getElementById(id);
-const token=location.hash.slice(1);history.replaceState(null,'',location.pathname);
+// This loopback-only capability survives reload in the current tab, but no card
+// or match state is cached. The server remains the source of truth.
+const tokenKey='genetic-wars-practice-launch';
+const launchToken=location.hash.slice(1);
+const isToken=value=>typeof value==='string'&&/^[a-f0-9]{64}$/.test(value);
+let token=isToken(launchToken)?launchToken:null;
+try{
+ if(launchToken){if(token)sessionStorage.setItem(tokenKey,token);else sessionStorage.removeItem(tokenKey);}
+ else{const saved=sessionStorage.getItem(tokenKey);if(isToken(saved))token=saved;}
+}catch{/* Restricted browsers can still play from the launch link. */}
+if(launchToken)history.replaceState(null,'',location.pathname);
 let meta=null,s=null,busy=false;
 const card=id=>meta?.cards[id],label=id=>card(id)?.name??'Concealed card';
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
@@ -13,5 +23,22 @@ function cards(id,xs){$(id).replaceChildren(...xs.map(x=>{const b=el('button',la
 function actionLabel(a,v){const p=v.players[v.seat],o=v.players[1-v.seat],all=[...p.hand,...p.set,...p.discard,...p.field,...o.field];const name=h=>{const x=all.find(x=>x.handle===h);return x?label(x.cardId):p.pressureHandle===h?label(p.pressure):o.pressureHandle===h?label(o.pressure):'selected target';};const words={draw:'Draw card',advance:v.phase==='battle'?'End turn':'Next phase',pass:'Pass priority',deploy:'Deploy',equip:'Activate Magic / Equipment',environment:'Activate Environment',setPressure:'Set Pressure',pressure:'Activate Trap / Pressure',position:'Change position',attack:'Attack',concede:'Concede'};return [words[a.kind]??a.kind,a.cardId&&name(a.cardId),a.unitId&&name(a.unitId),a.targetId&&'target '+name(a.targetId),a.replaceId&&'replace '+name(a.replaceId),a.position,a.ascend&&'Ascension'].filter(Boolean).join(' · ');}
 function render(){if(!s)return;const v=s.view,p=v.players[v.seat],o=v.players[1-v.seat];$('arena').hidden=false;$('turn').textContent='Turn '+(v.turn+1)+' · '+v.phase;$('result').textContent=v.result??'';player('enemy',o);player('own',p);const c=card(v.environment?.cardId);$('environment').textContent=c?.name??'None';$('envEffect').textContent=c?.effect??'';$('envIcons').replaceChildren(...(c?.types??[]).map(emblem));cards('hand',p.hand);cards('set',p.set);cards('discard',p.discard);$('priority').textContent=v.result?'Match completed':v.pending?'Response window · '+(v.pending.priority===v.seat?'your priority':'opponent priority'):'Choose an available action';$('actions').replaceChildren(...s.actions.map(a=>{const b=el('button',actionLabel(a,v));b.type='button';b.disabled=busy;b.addEventListener('click',()=>play(a));return b;}));}
 async function play(action){if(busy)return;if(action.kind==='concede'&&!confirm('Concede this match?'))return;busy=true;render();try{s=await api('/api/action',{matchId:s.view.matchId,expectedVersion:s.view.version,action});say('Opponent actions: '+s.botActions);}catch(e){say(e.message);try{s=await api('/api/state');}catch{}}finally{busy=false;render();}}
-async function init(){try{if(!token)throw Error('Open the launch URL printed by the local server.');meta=await api('/api/catalog');for(const id of ['human','opponent'])$(id).replaceChildren(...meta.decks.map(d=>{const e=el('option',d.name+' — '+d.type);e.value=d.type;return e;}));$('opponent').selectedIndex=1;}catch(e){say(e.message);$('setup').querySelector('button').disabled=true;}}
+async function init(){
+ const start=$('setup').querySelector('button');
+ const launchHint='Open the launch URL printed by the local server.';
+ try{
+  if(!token)throw Error(launchHint);
+  meta=await api('/api/catalog');
+  for(const id of ['human','opponent'])$(id).replaceChildren(...meta.decks.map(d=>{const e=el('option',d.name+' — '+d.type);e.value=d.type;return e;}));
+  $('opponent').selectedIndex=1;
+  try{s=await api('/api/state');}catch(e){if(e.message!=='NO_MATCH')throw e;}
+  if(s){render();say(s.view.result?'Last practice match restored.':'Practice match resumed.');}
+  start.disabled=false;
+ }catch(e){
+  if(e.message==='UNAUTHORIZED'){
+   try{sessionStorage.removeItem(tokenKey);}catch{}
+   say(launchHint);
+  }else say(e.message);
+ }
+}
 $('setup').addEventListener('submit',async ev=>{ev.preventDefault();if(busy)return;if(s&&!s.view.result&&!confirm('Replace the current match?'))return;busy=true;const b=$('setup').querySelector('button');b.disabled=true;render();try{s=await api('/api/start',{human:$('human').value,opponent:$('opponent').value,difficulty:$('difficulty').value,ascension:$('ascension').value==='on'});$('inspect').textContent='Select a revealed card to inspect its rules.';say('Match ready.');}catch(e){say(e.message);}finally{busy=false;b.disabled=false;render();}});init();
