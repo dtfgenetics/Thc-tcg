@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "asOf": "2026-12-13",
+  "parentIssue": 28,
+  "baselineMain": "7b119a9cd2acb527d2536f7fd00e389ad51ac8e8",
+  "scope": "Genetic Wars physical and digital release; planning-only",
+  "counts": {
+    "recordedAppearances": {
+      "value": 414,
+      "scope": "prior submitted appearances; overlap and alternatives"
+    },
+    "printReviewAppearances": {
+      "value": 45,
+      "scope": "five previously produced nine-card sheets; not final approved"
+    },
+    "canonicalLocalPrototypes": {
+      "value": 194,
+      "scope": "main docs/LOCAL_DECK_EDITOR.md; includes 138 strains, 28 environments, 15 Equipment, 13 Pressure"
+    },
+    "missingMappings": {
+      "value": 172,
+      "scope": "main catalog/missing-artwork-queue.json; 116 strain, 28 Environment, 15 Equipment, 13 Pressure"
+    },
+    "plannedEnvironments": {
+      "value": 38,
+      "scope": "main catalog/environment-master-log.json; 28 prototypes and 10 drafts"
+    },
+    "collisionGroups": {
+      "value": 59,
+      "scope": "PR #26 review snapshot"
+    },
+    "statConflictAppearances": {
+      "value": 43,
+      "scope": "PR #26 review snapshot"
+    }
+  },
+  "policy": {
+    "statusValues": [
+      "ready",
+      "queued",
+      "in_progress",
+      "blocked",
+      "verified"
+    ],
+    "verifiedRequires": "Acceptance evidence, exact SHA or asset hashes, test result and applicable owner signoff; prototype or proof is not release.",
+    "workLoop": "Select one ready task per non-overlapping lane; check dependencies and current source; implement on scoped branch; test; verify remote readback; update registry with evidence; coordinate review and merge.",
+    "parallelism": "One writer per lane/file set; coordinate shared catalog and engine; release coordinator alone merges or deploys.",
+    "noBackgroundClaim": true
+  },
+  "tasks": [
+    {
+      "id": "A01",
+      "lane": "catalog/print",
+      "issue": 7,
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Recover and index remaining source images",
+      "acceptance": "Drive inventory with source ID, SHA-256, native dimensions, card/edition candidates; account for every file; never delete originals",
+      "next": "Compare new files with existing hashes and 414 recorded appearances; work in batches of nine.",
+      "evidence": []
+    },
+    {
+      "id": "A02",
+      "lane": "catalog/print",
+      "issue": 7,
+      "status": "queued",
+      "dependsOn": [
+        "A01"
+      ],
+      "title": "Reconcile artwork mappings",
+      "acceptance": "All 172 baseline unmapped runtime IDs have a verified source mapping or explicit missing/repair reason; duplicate editions kept separately",
+      "next": "Use catalog/missing-artwork-queue.json; reconcile PRs 22, 23, 25, 26.",
+      "evidence": []
+    },
+    {
+      "id": "A03",
+      "lane": "catalog/print",
+      "issue": 7,
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Qualify existing artwork migration",
+      "acceptance": "PR #25 and #23 exact-head checks, source hashes, ownership/approval and scope verified; no unapproved release",
+      "next": "Check branch conflicts and image bytes; coordinate with release owner.",
+      "evidence": []
+    },
+    {
+      "id": "C01",
+      "lane": "catalog/print",
+      "issue": 7,
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Resolve identities and collector numbers",
+      "acceptance": "Review all 59 collision groups and 33 multi-ID name groups; preserve printed IDs; approved unique stable mappings",
+      "next": "Use PR #26's proposal; no automatic merges.",
+      "evidence": []
+    },
+    {
+      "id": "C02",
+      "lane": "catalog/print",
+      "issue": 7,
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Verify breeder, generation and lineage",
+      "acceptance": "Every release candidate has verified attribution or held status; supplier, original breeder, generation producer, collaborators and parents separate",
+      "next": "Start DTF documented lines and third-party corrections; record evidence and owner decisions.",
+      "evidence": []
+    },
+    {
+      "id": "C03",
+      "lane": "catalog/print",
+      "issue": 7,
+      "status": "queued",
+      "dependsOn": [
+        "C01"
+      ],
+      "title": "Finalize environment assignments",
+      "acceptance": "Every strain has 1–4 distinct canonical types; common 1–2, exceptional 3–4; exact original emblems; six missing legacy assignments reviewed",
+      "next": "Review proposed secondaries with owner; no automatic types from pedigree.",
+      "evidence": []
+    },
+    {
+      "id": "C04",
+      "lane": "catalog/print",
+      "issue": 7,
+      "status": "queued",
+      "dependsOn": [
+        "C01"
+      ],
+      "title": "Reconcile stats and effect wording",
+      "acceptance": "43 conflict appearances resolved or held; support proposals mapped to existing effects or explicitly held; timing/duration specified",
+      "next": "Review 162 support concepts without activating them by default.",
+      "evidence": []
+    },
+    {
+      "id": "P01",
+      "lane": "catalog/print",
+      "issue": 7,
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Qualify lossless minimal-overlay production",
+      "acceptance": "Actual-size nine-card acceptance proof, no pixel changes outside edit masks, emblem hash validation, no stretching, lossless image streams, physical print inspection",
+      "next": "Use 45 existing review appearances as input; reject the old 72-card reconstruction; qualify PRs 9 and 24.",
+      "evidence": []
+    },
+    {
+      "id": "P02",
+      "lane": "catalog/print",
+      "issue": 7,
+      "status": "queued",
+      "dependsOn": [
+        "A02",
+        "C02",
+        "C03",
+        "C04",
+        "P01"
+      ],
+      "title": "Restore and approve strain art",
+      "acceptance": "All selected release strains have approved original-resolution master, corrected data, mask diff and print QA; held cards excluded",
+      "next": "Batch of nine; no full-width panels; do not enlarge low-res crops as if native.",
+      "evidence": []
+    },
+    {
+      "id": "P03",
+      "lane": "catalog/print",
+      "issue": 7,
+      "status": "queued",
+      "dependsOn": [
+        "A02",
+        "P01"
+      ],
+      "title": "Complete Environment art and support cards",
+      "acceptance": "28 prototype environments mapped or held; seven known missing standalone candidates searched; Magic/Trap exact wording and distinct visuals checked",
+      "next": "Continue ENV-010 onward; validate all existing 10 triple/quad drafts separately; no environment emblems on Magic/Trap.",
+      "evidence": []
+    },
+    {
+      "id": "P04",
+      "lane": "catalog/print",
+      "issue": 7,
+      "status": "queued",
+      "dependsOn": [
+        "P02",
+        "P03",
+        "C04"
+      ],
+      "title": "Publish candidate print masters",
+      "acceptance": "Approved masters, lossless 3×3 US Letter sheets at 100% size, 2.5×3.5-inch trim, shared cut lines; commercial bleed on separate larger stock; physical test signoff",
+      "next": "Prefer 400–600 native PPI, hold below 300 unless explicit exception; verify card backs and front/back registration.",
+      "evidence": []
+    },
+    {
+      "id": "E01",
+      "lane": "engine",
+      "issue": 5,
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Qualify authoritative engine boundary",
+      "acceptance": "Parity, illegal action atomicity, private views, server RNG, stable instance IDs and replay fixtures pass on exact head",
+      "next": "Use packages/engine and current tests; do not edit frozen vendor.",
+      "evidence": []
+    },
+    {
+      "id": "E02",
+      "lane": "engine",
+      "issue": 5,
+      "status": "queued",
+      "dependsOn": [
+        "E01",
+        "C03"
+      ],
+      "title": "Implement one-to-four-type Chimera rules",
+      "acceptance": "Test all 98 type sets, duplicates rejected, per-distinct-match bonuses and single active environment; no rules change without versioned owner approval",
+      "next": "Separate engine extraction from catalog; test 1–4 type compatibility and no double-count.",
+      "evidence": []
+    },
+    {
+      "id": "E03",
+      "lane": "engine",
+      "issue": 5,
+      "status": "queued",
+      "dependsOn": [
+        "E01",
+        "C04"
+      ],
+      "title": "Implement approved support effects",
+      "acceptance": "Each release effect has executable handler, legal trigger, target, duration and tests; unsupported concepts held",
+      "next": "Define Magic/Equipment and Trap/Pressure semantics; settle Bubble Shield, reaction windows and Ascension decisions.",
+      "evidence": []
+    },
+    {
+      "id": "E04",
+      "lane": "engine",
+      "issue": 5,
+      "status": "queued",
+      "dependsOn": [
+        "E02",
+        "E03"
+      ],
+      "title": "Balance and practice opponent",
+      "acceptance": "Seeded reproducible matches, starter archetypes compared, effect/Ascension simulations and human feedback; bot uses legal actions",
+      "next": "Report deck/seat bias and sample counts; balance thresholds subject to owner acceptance.",
+      "evidence": []
+    },
+    {
+      "id": "N01",
+      "lane": "protocol/server",
+      "issue": 6,
+      "status": "queued",
+      "dependsOn": [
+        "E01"
+      ],
+      "title": "Qualify private HTTP multiplayer",
+      "acceptance": "PR #21 exact-head tests; two separate clients, credentials, stale and duplicate actions, privacy and malformed input; no public exposure",
+      "next": "Review existing loopback transport rather than implement a second server.",
+      "evidence": []
+    },
+    {
+      "id": "D01",
+      "lane": "data/collection",
+      "issue": 6,
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Implement persistence and ownership",
+      "acceptance": "Versioned PostgreSQL migrations tested on isolated DB; owner-scoped decks/inventory; immutable catalog and match snapshots; idempotent ledger",
+      "next": "No purchases or peer trading; do not provision production credentials.",
+      "evidence": []
+    },
+    {
+      "id": "N02",
+      "lane": "protocol/server",
+      "issue": 6,
+      "status": "queued",
+      "dependsOn": [
+        "N01",
+        "D01"
+      ],
+      "title": "Durable multiplayer and reconnect",
+      "acceptance": "Atomic command and event persistence; restart/reconnect, deadlines, concurrent commands, one terminal settlement; private data never leaks",
+      "next": "Use authenticated seat, expected version and idempotency keys; secure RNG on server.",
+      "evidence": []
+    },
+    {
+      "id": "W01",
+      "lane": "web",
+      "issue": 28,
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Define responsive battlefield and shared asset kit",
+      "acceptance": "Approved card back, board, six dice faces, status icons, LP and phase controls; mobile and desktop design checks",
+      "next": "Reuse existing art; create only missing shared assets; use one game brand.",
+      "evidence": []
+    },
+    {
+      "id": "W02",
+      "lane": "web",
+      "issue": 28,
+      "status": "queued",
+      "dependsOn": [
+        "W01",
+        "E01"
+      ],
+      "title": "Build playable responsive interface",
+      "acceptance": "Mobile/desktop board, expanded inspector, hand/field, legal action controls, accessible keyboard/touch and practice UI",
+      "next": "Consume safe player views and legal actions; no client-side rules fork.",
+      "evidence": []
+    },
+    {
+      "id": "W03",
+      "lane": "web",
+      "issue": 28,
+      "status": "queued",
+      "dependsOn": [
+        "W02",
+        "D01",
+        "N02"
+      ],
+      "title": "Collections, deck builder and private lobby",
+      "acceptance": "Account/collection, search by breeder/type/generation, owned 30-card decks, invite/join, reconnect and results work",
+      "next": "Reuse local deck editor logic, release-only deck validation.",
+      "evidence": []
+    },
+    {
+      "id": "R01",
+      "lane": "release",
+      "issue": 28,
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Coordinate integration and existing PR gates",
+      "acceptance": "Eight current PRs triaged individually; exact-head required checks and review, no force merge or overlapping catalog writes",
+      "next": "PRs 9,10,21–26; document merge order and rollback; no assumption unrelated CI covers PR.",
+      "evidence": []
+    },
+    {
+      "id": "R02",
+      "lane": "release",
+      "issue": 28,
+      "status": "queued",
+      "dependsOn": [
+        "P04",
+        "E04",
+        "W03",
+        "R01"
+      ],
+      "title": "Approve synchronized digital/physical release",
+      "acceptance": "Immutable catalog+rules+edition manifest; identical printed and digital stats, approved art hashes, held cards unavailable; owner signoff",
+      "next": "No public link or launch until release gate.",
+      "evidence": []
+    },
+    {
+      "id": "R03",
+      "lane": "release",
+      "issue": 28,
+      "status": "queued",
+      "dependsOn": [
+        "R02",
+        "N02"
+      ],
+      "title": "Stage and qualify online game",
+      "acceptance": "Two independent browsers and phones complete matches; reconnect, privacy, load, backups/restore, TLS, monitoring and rollback verified",
+      "next": "Hosting/DNS authorization required; independent project, no changes to THC site.",
+      "evidence": []
+    },
+    {
+      "id": "R04",
+      "lane": "release",
+      "issue": 28,
+      "status": "queued",
+      "dependsOn": [
+        "R03"
+      ],
+      "title": "Publish and verify release",
+      "acceptance": "Owner approval, exact deployed SHA/manifest, smoke tests and print package verified; rollback recorded",
+      "next": "Release coordinator only; no seed purchases.",
+      "evidence": []
+    }
+  ]
+}
