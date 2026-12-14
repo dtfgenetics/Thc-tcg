@@ -6,3 +6,13 @@ main{max-width:1240px}.brand{border-bottom:1px solid var(--line);padding:12px 0 
 @media(min-width:820px){.board .field{max-width:540px;margin:10px auto}.play-controls{grid-template-columns:minmax(0,1fr) minmax(0,.8fr)}}
 @media(max-width:650px){main{padding:9px}.board{padding:5px}.board .panel{padding:9px}.field{gap:5px}.unit{padding:7px;min-height:118px;max-height:170px}.empty{min-height:118px;max-height:170px}.unit .stats{gap:3px}.hand{grid-template-columns:repeat(2,minmax(0,1fr))}.match-header{align-items:start;flex-direction:column;gap:3px}.actions{max-height:none}.filters{gap:4px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Visible status and reaction queue; exact local review artwork stays proportional. */
+.reaction{border-color:#ba92d9;background:linear-gradient(135deg,#34253f,#1a2337);box-shadow:0 0 0 1px #ba92d944}
+.reaction ol{padding-left:22px;margin:9px 0 13px}.reaction li{padding:5px 0;font-size:.9rem}.reaction button{background:#57436c;border-color:#be9add;font-weight:700}
+.status-row{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.status-pill{display:inline-block;font-size:.78rem;line-height:1.4;padding:4px 7px;border:1px solid #7d8aa1;background:#203046;color:#e8edf5;border-radius:5px}
+.status-pill.god{border-color:#d6af62;background:#46371f;color:#ffdfa1}.unit .status-row{justify-content:center;margin:0;gap:3px}.unit .status-pill{font-size:.68rem;padding:2px 4px}
+.unit.has-art{aspect-ratio:auto;max-height:none;min-height:148px;justify-content:flex-start;padding:8px}.unit .review-art{width:100%;height:auto;max-height:146px;object-fit:contain;aspect-ratio:auto;border-radius:3px}
+.hand button.has-art{display:flex;flex-direction:column;gap:5px;align-items:center;text-align:center}.hand .review-art{width:100%;height:auto;max-height:130px;object-fit:contain;aspect-ratio:auto}
+#inspect .review-art{display:block;max-width:min(100%,300px);width:auto;height:auto;max-height:420px;object-fit:contain;margin:0 auto 12px}.review-label{color:#d8bd89;font-size:.7rem;line-height:1.2}.reaction button[aria-disabled=true]{opacity:.5}
+@media(max-width:650px){.unit.has-art{min-height:130px}.unit .review-art{max-height:112px}.unit .status-row{font-size:.65rem}.reaction ol{font-size:.85rem}}

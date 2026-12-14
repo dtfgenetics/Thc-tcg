@@ -9,7 +9,7 @@ function node(){
  const n={textContent:'',hidden:true,disabled:true,value:'',children:[],events:{},append(...xs){this.children.push(...xs);},replaceChildren(...xs){this.children=xs;},addEventListener(k,f){this.events[k]=f;},querySelector(){return this.submit??=node();}};
  return n;
 }
-async function load({hash='',storage=new Map(),denyStorage=false,active=ACTIVE,rejected=false,onAction}={}){
+async function load({hash='',storage=new Map(),denyStorage=false,active=ACTIVE,rejected=false,onAction,cardCatalog={}}={}){
  const nodes=new Map(), requests=[];
  const get=id=>{if(!nodes.has(id))nodes.set(id,create());return nodes.get(id);};
  let focus=null;
@@ -22,7 +22,7 @@ async function load({hash='',storage=new Map(),denyStorage=false,active=ACTIVE,r
    requests.push([path,opts.headers.Authorization,opts.method]);
    if(path==='/api/action'&&onAction)return {ok:true,json:onAction};
    const noMatch=path==='/api/state'&&!active;
-   return {ok:!rejected&&!noMatch,json:async()=>rejected?{error:'UNAUTHORIZED'}:noMatch?{error:'NO_MATCH'}:path==='/api/catalog'?{cards:{},decks:[{name:'Tropical',type:'tropical'}]}:active};
+   return {ok:!rejected&&!noMatch,json:async()=>rejected?{error:'UNAUTHORIZED'}:noMatch?{error:'NO_MATCH'}:path==='/api/catalog'?{cards:cardCatalog,decks:[{name:'Tropical',type:'tropical'}]}:active};
  }};
  await runInNewContext(client,ctx);
  return {get,location,requests,getFocus:()=>focus};
@@ -103,4 +103,20 @@ test('public net changes reported and filtering cleared after command',async()=>
  assert.equal(c.get('selectionLabel').textContent,'All available actions');
  assert.equal(c.get('combatSummary').children[0].textContent,'Opponent lost 2400 LP');
  assert.equal(c.get('enemyLP').value,2600);
+});
+
+test('reaction queue is LIFO, concealed identities remain concealed and pass is independent of filters',async()=>{
+ const active={...ACTIVE,view:{...ACTIVE.view,pending:{kind:'attack',priority:0,passes:0,attacker:'u1',target:'u2',stack:[{kind:'trap',owner:0,cardId:'P01'},{kind:'environment',owner:1,cardId:'N03'}]},players:[{...ACTIVE.view.players[0],field:[{handle:'u2',position:'attack',cardId:'S01',atk:2400,def:1800,attacked:true}],hand:[{handle:'h1',cardId:'S01'}]}, {...ACTIVE.view.players[1],field:[{handle:'u1',position:'hidden'}]}]},actions:[{kind:'pass'},{kind:'environment',cardId:'h1'}]};
+ const cardCatalog={S01:{name:'Visible strain',types:['tropical'],category:'Strain',artwork:'/card-art/S01.webp'},P01:{name:'Spider Mites'},N03:{name:'Tropical Paradise'}};
+ const c=await load({hash:'#'+'a'.repeat(64),active,cardCatalog,onAction:async()=>({...ACTIVE,view:{...ACTIVE.view,version:14},botActions:0})});
+ assert.equal(c.get('reactionPanel').hidden,false);
+ assert.match(c.get('reactionStack').children[0].textContent,/Next to resolve.*Tropical Paradise/);
+ assert.match(c.get('reactionContext').textContent,/Concealed card/);
+ assert.ok(!c.get('enemyField').children[0].children.some(x=>x.src));
+ assert.equal(c.get('ownField').children[0].children[0].src,'/card-art/S01.webp');
+ c.get('hand').children[0].events.click();
+ assert.equal(c.get('actions').children.length,1);
+ assert.equal(c.get('passPriority').disabled,false);
+ c.get('passPriority').events.click();
+ assert.equal(c.requests.filter(([url])=>url==='/api/action').length,1);
 });

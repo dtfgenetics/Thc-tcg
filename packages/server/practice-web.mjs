@@ -1,14 +1,29 @@
 // Local practice transport only; never bind publicly or grant ownership.
 import {createServer} from 'node:http';
 import {randomBytes,randomInt,timingSafeEqual} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readFileSync,lstatSync,realpathSync} from 'node:fs';
+import {resolve,relative,sep} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {buildReviewArtwork} from './practice-artwork.mjs';
 import {engine} from '../engine/integrated-runtime.mjs';
 import {createPracticeSession} from '../engine/practice-session.mjs';
 const read=p=>readFileSync(new URL('../../'+p,import.meta.url));
 const decks=JSON.parse(read('catalog/starter-decks.json')).decks;
 const types=new Set(['tropical','berry','sweet','gas','frost','earth','forest']);
 const files=new Map([['/',['text/html; charset=utf-8',read('apps/web/practice/index.html')]],['/arena.css',['text/css; charset=utf-8',read('apps/web/practice/arena.css')]],['/arena.mjs',['text/javascript; charset=utf-8',read('apps/web/practice/arena.mjs')]],...[...types].map(t=>['/emblems/'+t+'.png',['image/png',read('vendor/genesis-1.6/assets/environment/'+t+'.png')]])]);
-const catalog={decks:decks.map(({type,name,playstyle})=>({type,name,playstyle})),cards:Object.fromEntries(engine.cards.map(c=>[c.id,{name:c.name,generation:c.generation??'',category:c.type,types:c.environmentTypes??[],atk:c.atk??null,def:c.def??null,effect:c.text??''}]))};
+const root=realpathSync(fileURLToPath(new URL('../../',import.meta.url)));
+const json=p=>JSON.parse(read(p));
+function localArt(path){
+ const file=resolve(root,path);
+ try{
+  const actual=realpathSync(file),rel=relative(root,actual),stat=lstatSync(file);
+  if(rel==='..'||rel.startsWith('..'+sep)||!stat.isFile()||stat.size>10*1024*1024)throw Error('REVIEW_ART_PATH');
+  return readFileSync(actual);
+ }catch(e){if(e.code==='ENOENT')return null;throw e;}
+}
+const reviewArt=buildReviewArtwork({manifest:json('catalog/artwork-editions.json'),baseCards:json('vendor/genesis-1.6/cards.json'),roster:json('docs/genetic-wars/genesis-140-proposal.json'),approval:json('catalog/approved-playtest-cards.json'),runtimeCards:engine.cards,readAsset:localArt});
+for(const a of reviewArt.values())files.set(a.url,['image/webp',a.bytes]);
+const catalog={artCoverage:{verifiedReview:reviewArt.size,scope:'local_review_only'},decks:decks.map(({type,name,playstyle})=>({type,name,playstyle})),cards:Object.fromEntries(engine.cards.map(c=>[c.id,{name:c.name,generation:c.generation??'',category:c.type,types:c.environmentTypes??[],atk:c.atk??null,def:c.def??null,effect:c.text??'',artwork:reviewArt.get(c.id)?.url??null}]))};
 const exact=(o,ks)=>o&&typeof o==='object'&&!Array.isArray(o)&&Object.keys(o).length===ks.length&&ks.every(k=>Object.hasOwn(o,k));
 const headers={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','Content-Security-Policy':"default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"};
 function send(res,status,x,mime='application/json; charset=utf-8'){res.writeHead(status,{...headers,'Content-Type':mime});res.end(mime.startsWith('application/json')?JSON.stringify(x):x);}
