@@ -80,3 +80,27 @@ test('a move keeps the action focused while pending and hands focus to a legal a
  assert.equal(terminal.getFocus(),terminal.get('result'));
  assert.equal(terminal.get('result').textContent,'Victory');
 });
+
+test('card-specific action filter is reversible, only authorized payloads shown',async()=>{
+ const active={...ACTIVE,view:{...ACTIVE.view,players:[{...ACTIVE.view.players[0],hand:[{handle:'h1',cardId:'S01'},{handle:'h2',cardId:'S02'}],handCount:2},ACTIVE.view.players[1]]},actions:[{kind:'deploy',cardId:'h1',position:'attack',ascend:false},{kind:'deploy',cardId:'h2',position:'defense',ascend:false},{kind:'advance'}]};
+ const c=await load({hash:'#'+'a'.repeat(64),active});
+ assert.equal(c.get('actions').children.length,3);
+ c.get('hand').children[0].events.click();
+ assert.equal(c.get('actions').children.length,1);
+ assert.match(c.get('actions').children[0].textContent,/Deploy/);
+ c.get('clearSelection').events.click();
+ assert.equal(c.get('actions').children.length,3);
+ c.get('actionFilters').children.find(x=>x.textContent==='Deploy').events.click();
+ assert.equal(c.get('actions').children.length,2);
+});
+test('public net changes reported and filtering cleared after command',async()=>{
+ const active={...ACTIVE,view:{...ACTIVE.view,players:[{...ACTIVE.view.players[0],field:[{handle:'u1',cardId:'S01',position:'attack',atk:2400,def:1800}],lp:8450},ACTIVE.view.players[1]]},actions:[{kind:'attack',unitId:'u1'},{kind:'advance'}]};
+ const next={...active,view:{...active.view,version:14,players:[active.view.players[0],{...active.view.players[1],lp:2600}]},actions:[{kind:'advance'}],botActions:0};
+ const c=await load({hash:'#'+'b'.repeat(64),active,onAction:async()=>next});
+ c.get('ownField').children[0].events.click();
+ assert.equal(c.get('actions').children.length,1);
+ await c.get('actions').children[0].events.click();
+ assert.equal(c.get('selectionLabel').textContent,'All available actions');
+ assert.equal(c.get('combatSummary').children[0].textContent,'Opponent lost 2400 LP');
+ assert.equal(c.get('enemyLP').value,2600);
+});
