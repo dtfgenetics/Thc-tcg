@@ -1,0 +1,8 @@
+// Review registry only. Prevent accidental promotion, duplicate runtime IDs or lost intake records.
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {test} from 'node:test';
+const d=JSON.parse(readFileSync(new URL('../../catalog/master-card-roster.json',import.meta.url),'utf8'));
+test('194 canonical local prototypes preserve category counts',()=>{const local=d.runtimeDefinitions.filter(c=>c.localSelectable);assert.equal(d.runtimeDefinitions.length,208);assert.equal(new Set(d.runtimeDefinitions.map(c=>c.gameplayId)).size,208);assert.equal(local.length,194);for(const [category,n] of Object.entries({Strain:138,Environment:28,Equipment:15,Pressure:13}))assert.equal(local.filter(c=>c.category===category).length,n);});
+test('all candidates are held and no new cards activated',()=>{assert.ok(d.runtimeDefinitions.every(c=>c.release==='held'));for(const c of [...d.registeredHolds,...d.environmentDrafts,...d.supportConcepts,...d.strainReviewAppearances]){assert.equal(c.localSelectable,false);assert.equal(c.release,'held');}assert.equal(d.supportConcepts.length,162);assert.equal(new Set(d.supportConcepts.map(c=>c.proposedCollectorId)).size,162);assert.equal(d.environmentDrafts.length,10);});
+test('all source appearances preserved and canonical strain types valid',()=>{assert.equal(d.submittedAppearances.length,414);assert.equal(new Set(d.submittedAppearances.map(c=>c.key)).size,414);for(const c of d.runtimeDefinitions.filter(c=>c.localSelectable&&c.category==='Strain')){assert.ok(c.types.length>=1&&c.types.length<=4);assert.equal(new Set(c.types).size,c.types.length);assert.ok(c.types.every(t=>d.canonicalTypes.some(e=>e.type===t)));}});
