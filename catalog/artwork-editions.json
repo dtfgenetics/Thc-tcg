@@ -273,5 +273,38 @@
       "status": "owner_accepted_artwork_proof_not_runtime_approved"
     }
   ],
-  "supportArtwork": []
+  "supportArtwork": [
+    {
+      "gameplayId": "N03",
+      "category": "Environment",
+      "collectorId": "ENV-001",
+      "path": "assets/artwork/support/N03.webp",
+      "sha256": "e1f7da645b32404b9effea62333d84c0a268af69f20d24f430b1006e3f651876",
+      "status": "review_only"
+    },
+    {
+      "gameplayId": "N10",
+      "category": "Environment",
+      "collectorId": "ENV-002",
+      "path": "assets/artwork/support/N10.webp",
+      "sha256": "793c8d60ce7ec9ff7b7526e9b6c7878f2f0a4209fd363bd6972e3bcc369ff49c",
+      "status": "review_only"
+    },
+    {
+      "gameplayId": "N11",
+      "category": "Environment",
+      "collectorId": "ENV-003",
+      "path": "assets/artwork/support/N11.webp",
+      "sha256": "a9e5319f9d723f080f80194eef8ac6d05583184799be1ef6e3eb1fc937fe2741",
+      "status": "review_only"
+    },
+    {
+      "gameplayId": "N12",
+      "category": "Environment",
+      "collectorId": "ENV-004",
+      "path": "assets/artwork/support/N12.webp",
+      "sha256": "959bc0cf8e7837bbe8cd59b738113101875e433e75cb4cdb99f0b826b0596251",
+      "status": "review_only"
+    }
+  ]
 }
