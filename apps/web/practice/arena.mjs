@@ -78,6 +78,45 @@ function cards(id,xs){$(id).replaceChildren(...xs.map(x=>{const b=el('button',un
 function playerStatus(prefix,p){const status=[];status.push(el('span',p.eligible?(p.ascensionUsed?'Ascension spent':'Ascension available'):'Ascension disabled','status-pill'));if(p.pressure)status.push(el('span','Pressure: '+label(p.pressure),'status-pill'));$(prefix+'Status').replaceChildren(...status);}
 function showReaction(v){const q=v.pending,panel=$('reactionPanel');panel.hidden=!q||!!v.result;if(panel.hidden){$('reactionStack').replaceChildren();$('passPriority').disabled=true;return;}const name=h=>{const u=v.players.flatMap(p=>p.field).find(x=>x.handle===h);return u?label(u.cardId):'No field target';};$('reactionPriority').textContent=q.priority===v.seat?'Your priority':'Opponent priority';$('reactionContext').textContent=q.kind==='attack'?'Attack: '+name(q.attacker)+' → '+(q.target?name(q.target):'Direct / unavailable target'):'Deployment response window';$('reactionStack').replaceChildren(...[...(q.stack??[])].reverse().map((r,i)=>el('li',(i===0?'Next to resolve · ':'')+(r.owner===v.seat?'You':'Opponent')+' · '+label(r.cardId))));$('passPriority').disabled=busy||!s.actions.some(a=>a.kind==='pass');}
 function actionLabel(a,v){const p=v.players[v.seat],o=v.players[1-v.seat],all=[...p.hand,...p.set,...p.discard,...p.field,...o.field];const name=h=>{const x=all.find(x=>x.handle===h);return x?label(x.cardId):p.pressureHandle===h?label(p.pressure):o.pressureHandle===h?label(o.pressure):'selected target';};const words={draw:'Draw card',advance:v.phase==='battle'?'End turn':'Next phase',pass:'Pass priority',deploy:'Deploy',equip:'Activate Magic / Equipment',environment:'Activate Environment',setPressure:'Set Pressure',pressure:'Activate Trap / Pressure',position:'Change position',attack:'Attack',concede:'Concede'};return [words[a.kind]??a.kind,a.cardId&&name(a.cardId),a.unitId&&name(a.unitId),a.targetId&&'target '+name(a.targetId),a.replaceId&&'replace '+name(a.replaceId),a.position,a.ascend&&'Ascension'].filter(Boolean).join(' · ');}
+
+const trainingObjectives=[['draw','Draw a card'],['deploy','Deploy a strain'],['equip','Activate Magic / Equipment'],['environment','Activate an Environment'],['position','Change position'],['setPressure','Set a Pressure card'],['pressure','Activate a Pressure response'],['pass','Pass response priority'],['attack','Declare an attack'],['finish','Complete a duel without concession']];
+function trainingSuggestion(v,actions,completed){
+ if(v.result)return {action:null,tip:'Duel finished. Review your objectives and start another duel to practice more.'};
+ const options=actions.filter(a=>a.kind!=='concede'),first=k=>options.find(a=>a.kind===k),newAction=k=>!completed.includes(k)&&first(k);
+ if(v.pending){
+  const action=newAction('pressure')??newAction('environment')??first('pass')??options[0]??null;
+  return {action,tip:action?.kind==='pressure'?'Try an available Pressure response. The server resolves the stack in last-in, first-out order.':action?.kind==='environment'?'An Environment may be activated in this response window. Its effects apply to matching revealed strains on both sides.':'Pass priority if you do not want to add another response. Two consecutive passes resolve the top response or the pending action.'};
+ }
+ if(v.phase==='start')return {action:first('draw')??null,tip:'Draw one card to begin your turn. The opening player also draws.'};
+ if(v.phase==='equipment'){
+  const action=newAction('equip')??newAction('environment')??newAction('setPressure')??first('advance')??options[0]??null;
+  return {action,tip:action?.kind==='equip'?'Activate an available Magic / Equipment card and review its effect and target.':action?.kind==='environment'?'Activate an Environment to modify matching revealed strains on both sides.':action?.kind==='setPressure'?'Set a Pressure card now so it can be used during an eligible opponent response window.':'The Magic phase is optional. Advance when you are done activating cards.'};
+ }
+ if(v.phase==='deploy'){
+  const deployments=options.filter(a=>a.kind==='deploy'),normal=deployments.find(a=>!a.ascend&&!a.replaceId&&a.position==='attack')??deployments.find(a=>!a.ascend&&!a.replaceId);
+  const ascend=!completed.includes('ascension')&&completed.includes('deploy')?deployments.find(a=>a.ascend&&!a.replaceId):null;
+  const action=ascend||normal||newAction('environment')||newAction('setPressure')||newAction('position')||first('advance')||options[0]||null;
+  return {action,tip:action?.ascend?'Try optional Ascension: the server rolls once and applies the result until that strain leaves the field.':action?.kind==='deploy'?'Deploy one strain per turn, with at most three active strains. Choose the position and any required target.':action?.kind==='position'?'Try a legal position change; concealed units may reveal when eligible.':'Advance when you are finished. A full field does not require replacing a strain.'};
+ }
+ if(v.phase==='battle'){
+  const action=newAction('position')??first('attack')??first('advance')??options[0]??null;
+  return {action,tip:action?.kind==='attack'?'Choose an attack and target. Attack and defense positions resolve differently; reactions can change the result.':action?.kind==='position'?'Practice a permitted position change before attacking.':'End the turn when finished. The first player cannot attack on the opening turn.'};
+ }
+ return {action:options[0]??null,tip:'Choose an available legal action.'};
+}
+let guideVisible=true,suggestedAction=null;
+function renderTraining(v){
+ const completed=s.training?.completed??[],objectives=[...trainingObjectives,...(s.training?.ascensionEnabled?[['ascension','Activate Ascension (optional)']]:[])];
+ const count=trainingObjectives.filter(([id])=>completed.includes(id)).length;
+ $('trainingCount').textContent=count+' / '+trainingObjectives.length+' core objectives completed in this duel';
+ $('trainingMeter').max=trainingObjectives.length;$('trainingMeter').value=count;
+ $('trainingObjectives').replaceChildren(...objectives.map(([id,title])=>{const done=completed.includes(id);const item=el('li',(done?'Completed · ':'Not yet · ')+title,done?'objective complete':'objective');return item;}));
+ const hint=trainingSuggestion(v,s.actions,completed);suggestedAction=hint.action;
+ $('trainingTip').textContent=hint.tip;
+ const button=$('trainingMove');button.hidden=!suggestedAction;button.disabled=busy||!suggestedAction;button.textContent=suggestedAction?'Practice move: '+actionLabel(suggestedAction,v):'No practice move available';
+ $('guideBody').hidden=!guideVisible;$('guideToggle').textContent=guideVisible?'Hide guide':'Show guide';$('guideToggle').setAttribute('aria-expanded',String(guideVisible));
+}
+
 let actionButtons=new Map(),filterButtons=new Map();
 function render(){if(!s)return;const v=s.view,p=v.players[v.seat],o=v.players[1-v.seat];const key=v.matchId+':'+v.version;if(selectionVersion!==key){selectionVersion=key;selection=null;filterKind='all';}
  cardButtons=new Map();$('arena').hidden=false;$('turn').textContent='Turn '+(v.turn+1)+' · '+v.phase;$('result').textContent=v.result??'';player('enemy',o);player('own',p);
@@ -86,7 +125,7 @@ function render(){if(!s)return;const v=s.view,p=v.players[v.seat],o=v.players[1-
  $('phaseHint').textContent=v.result?'Duel complete. Start another match when ready.':v.pending?'Resolve the response window before continuing. Pass priority or use a listed reaction.':({start:'Draw to begin the turn.',equipment:'Activate available Equipment, Magic or Environment cards.',deploy:'Deploy a strain or change position using legal actions.',battle:'Select an attacker and a legal target, or end the turn.'}[v.phase]??'Choose a legal action.');
  const c=card(v.environment?.cardId);$('environment').textContent=c?.name??'None';$('envEffect').textContent=c?.effect??'';$('envIcons').replaceChildren(...(c?.types??[]).map(emblem));$('board').setAttribute('data-theme',c?.types[0]??'neutral');
  cards('hand',p.hand);cards('set',p.set);cards('discard',p.discard);
- $('combatSummary').replaceChildren(...(notes.length?notes:['No changes recorded in this view yet.']).map(x=>el('li',x)));renderChronicle(v);
+ $('combatSummary').replaceChildren(...(notes.length?notes:['No changes recorded in this view yet.']).map(x=>el('li',x)));renderChronicle(v);renderTraining(v);
  $('priority').textContent=v.result?'Match completed':v.pending?'Response window · '+(v.pending.priority===v.seat?'your priority':'opponent priority'):'Choose an available action';
  const all=[...p.hand,...p.set,...p.discard,...p.field,...o.field],selected=all.find(x=>x.handle===selection);
  $('selectionLabel').textContent=selection?'Actions involving '+label(selected?.cardId):'All available actions';
@@ -121,7 +160,7 @@ async function play(action){if(busy)return;if(action.kind==='concede'&&!confirm(
  // Keep the focused button mounted while waiting. The busy guard prevents
  // repeated submissions even though native focus stays on the control.
  $('actions').setAttribute('aria-busy','true');
- for(const b of actionButtons.keys())b.setAttribute('aria-disabled','true');$('passPriority').disabled=true;
+ for(const b of actionButtons.keys())b.setAttribute('aria-disabled','true');$('passPriority').disabled=true;$('trainingMove').disabled=true;
  try{const before=s.view;s=await api('/api/action',{matchId:s.view.matchId,expectedVersion:s.view.version,action});const transitions=(s.events??[]).filter(e=>e.version>before.version);notes=transitions.length?transitions.map(e=>eventText(e,s.view)).filter(Boolean).slice(-12):battleSummary(before,s.view);if(!notes.length)notes=['Action resolved; no visible LP or field-count change.'];say('Opponent actions: '+s.botActions);}catch(e){say(e.message);try{s=await api('/api/state');}catch{}}finally{busy=false;render();}}
 async function init(){
  const start=$('setup').querySelector('button');
@@ -141,6 +180,8 @@ async function init(){
   }else say(e.message);
  }
 }
+$('guideToggle').addEventListener('click',()=>{if(!s)return;guideVisible=!guideVisible;renderTraining(s.view);});
+$('trainingMove').addEventListener('click',()=>{if(busy||!suggestedAction||!s)return;const exact=s.actions.find(a=>a===suggestedAction);if(exact)return play(exact);});
 $('passPriority').addEventListener('click',()=>{if(busy)return;const action=s?.actions.find(a=>a.kind==='pass');if(action)return play(action);});
 $('clearSelection').addEventListener('click',()=>{if(busy)return;selection=null;filterKind='all';render();});
 $('setup').addEventListener('submit',async ev=>{ev.preventDefault();if(busy)return;if(s&&!s.view.result&&!confirm('Replace the current match?'))return;busy=true;const b=$('setup').querySelector('button');b.disabled=true;render();try{s=await api('/api/start',{human:$('human').value,opponent:$('opponent').value,difficulty:$('difficulty').value,ascension:$('ascension').value==='on'});notes=[];selection=null;filterKind='all';$('inspect').textContent='Select a revealed card to inspect its rules.';say('Match ready.');}catch(e){say(e.message);}finally{busy=false;b.disabled=false;render();}});init();

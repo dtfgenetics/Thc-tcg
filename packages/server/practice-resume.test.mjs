@@ -129,3 +129,23 @@ test('chronicle and die face use only the server-projected result',async()=>{
  assert.match(c.get('dieDetail').textContent,/Server result: 5/);
  assert.match(c.get('battleChronicle').children[0].textContent,/Opponent lost 300 LP/);
 });
+
+test('optional coach uses a legal action, never auto-plays and retains server progress on reload',async()=>{
+ const active={...ACTIVE,view:{...ACTIVE.view,phase:'start'},actions:[{kind:'concede'},{kind:'draw'}],training:{completed:['deploy'],ascensionEnabled:false}};
+ const c=await load({hash:'#'+'d'.repeat(64),active,onAction:async()=>({...ACTIVE,view:{...ACTIVE.view,version:14},training:{completed:['deploy','draw'],ascensionEnabled:false},botActions:0})});
+ assert.match(c.get('trainingCount').textContent,/1 \/ 10/);
+ assert.match(c.get('trainingMove').textContent,/Draw card/);
+ assert.equal(c.requests.filter(([u])=>u==='/api/action').length,0);
+ c.get('guideToggle').events.click();assert.equal(c.get('guideBody').hidden,true);
+ c.get('guideToggle').events.click();assert.equal(c.get('guideBody').hidden,false);
+ await c.get('trainingMove').events.click();
+ assert.equal(c.requests.filter(([u])=>u==='/api/action').length,1);
+ assert.match(c.get('trainingCount').textContent,/2 \/ 10/);
+});
+test('coach never suggests conceding and does not invent a move',async()=>{
+ const active={...ACTIVE,actions:[{kind:'concede'}],training:{completed:[],ascensionEnabled:true}};
+ const c=await load({hash:'#'+'e'.repeat(64),active});
+ assert.equal(c.get('trainingMove').hidden,true);
+ assert.equal(c.get('trainingObjectives').children.length,11);
+ assert.equal(c.requests.filter(([u])=>u==='/api/action').length,0);
+});
