@@ -54,3 +54,33 @@ test('two clients complete a duel using HTTP legal actions without shared privat
  }
  assert.ok(snapshot.view.result);assert.equal((await request(0)).data.view.result,(await request(1)).data.view.result);
 });
+
+test('saved-deck transport awaits provisioning, serializes views and reconnects a committed pair',async t=>{
+ let release;
+ const pending=new Promise(resolve=>{release=resolve;});
+ const seats=[{userId:'a',deckId:'left',revision:1},{userId:'b',deckId:'right',revision:2}];
+ const input={matchId:'saved',releaseId:'playtest',seats};
+ let version=0;
+ const service={
+  async create(spec){assert.deepEqual(spec,input);await pending;return {matchId:'saved',version};},
+  async view(matchId,user){assert.equal(matchId,'saved');assert.ok(['a','b'].includes(user));return {view:{seat:user==='a'?0:1,version}};},
+  async dispatch(matchId,user,body){assert.equal(matchId,'saved');assert.equal(user,'a');assert.equal(body.expectedVersion,version);return {view:{seat:0,version:++version}};}
+ };
+ const transport=createPrivateTransport({service,savedDecks:true,maxCredentials:2});
+ const provision=transport.provision(input);
+ assert.equal(typeof provision.then,'function');
+ await assert.rejects(transport.provision(input),/CREDENTIAL_CAPACITY/);
+ release();
+ const {grants}=await provision;
+ const base=await transport.listen();t.after(()=>transport.close());
+ const request=async(origin,token,body)=>{const opts={headers:{Authorization:'Bearer '+token}};if(body){opts.method='POST';opts.headers['Content-Type']='application/json';opts.body=JSON.stringify(body);}const r=await fetch(origin+'/v1/matches/saved/'+(body?'commands':'view'),opts);return [r.status,await r.json()];};
+ assert.deepEqual(await request(base,grants[0].token),[200,{view:{seat:0,version:0}}]);
+ assert.deepEqual(await request(base,grants[0].token,cmd(0,{kind:'draw'},'first','saved')),[200,{view:{seat:0,version:1}}]);
+ const restarted=createPrivateTransport({service,savedDecks:true});
+ const origin=await restarted.listen();t.after(()=>restarted.close());
+ assert.equal((await request(origin,grants[0].token))[0],401);
+ await assert.rejects(restarted.reconnect({matchId:'saved',seats:['b','a']}),/INVALID_SEATS/);
+ const {grants:replacement}=await restarted.reconnect({matchId:'saved',seats:['a','b']});
+ assert.deepEqual(await request(origin,replacement[0].token),[200,{view:{seat:0,version:1}}]);
+ assert.deepEqual(await request(origin,replacement[1].token),[200,{view:{seat:1,version:1}}]);
+});

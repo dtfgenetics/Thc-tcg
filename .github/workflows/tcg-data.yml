@@ -1,10 +1,10 @@
 name: Genetic Wars PostgreSQL foundation
 on:
   pull_request:
-    paths: ['db/**','packages/server/database.mjs','packages/server/durable-match-service.mjs','tests/durable-match-postgres.test.mjs','docs/genetic-wars/DATA_FOUNDATION.md','.github/workflows/tcg-data.yml']
+    paths: ['db/**','packages/server/database.mjs','packages/server/durable-match-service.mjs','packages/server/private-http.mjs','tests/durable-match-postgres.test.mjs','tests/fixtures/durable-http-host.mjs','docs/genetic-wars/DATA_FOUNDATION.md','.github/workflows/tcg-data.yml']
   push:
     branches: [main]
-    paths: ['db/**','packages/server/database.mjs','packages/server/durable-match-service.mjs','tests/durable-match-postgres.test.mjs','docs/genetic-wars/DATA_FOUNDATION.md','.github/workflows/tcg-data.yml']
+    paths: ['db/**','packages/server/database.mjs','packages/server/durable-match-service.mjs','packages/server/private-http.mjs','tests/durable-match-postgres.test.mjs','tests/fixtures/durable-http-host.mjs','docs/genetic-wars/DATA_FOUNDATION.md','.github/workflows/tcg-data.yml']
 permissions:
   contents: read
 jobs:

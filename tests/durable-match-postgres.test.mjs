@@ -1,6 +1,8 @@
 // Actual PostgreSQL regression. Disposable isolated DB only.
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {fork} from 'node:child_process';
+import {once} from 'node:events';
 import {readFileSync} from 'node:fs';
 import pg from 'pg';
 import {engine} from '../packages/engine/integrated-runtime.mjs';
@@ -76,5 +78,63 @@ test('PostgreSQL durable duel: ownership, concurrent duplicate, restart, rollbac
   for(const e of events){const journal=replayRandomInputs(e.randomInputs);replay=applyPrototypeCommand(replay,e.seat,e.command,{rng:journal.rng});journal.finish();}
   assert.deepEqual(playerView(replay,s.view.seat),s.view);
   assert.equal((await service.dispatch(create.matchId,seats[0].userId,c)).replayed,true);
+  await verifyHttpRestart({releaseId:create.releaseId,seats});
  }finally{await pool.end();}
 });
+
+async function verifyHttpRestart({releaseId,seats}){
+ let host;
+ const fixture=new URL('./fixtures/durable-http-host.mjs',import.meta.url);
+ const launch=()=>fork(fixture,[],{execArgv:[],stdio:['ignore','ignore','inherit','ipc']});
+ const call=async(op,input)=>{
+  const result=once(host,'message',{signal:AbortSignal.timeout(10000)});
+  host.send({op,input});
+  const [r]=await result;
+  if(r.error)throw Error(r.error);
+  return r.result;
+ };
+ const stop=async()=>{
+  const closed=once(host,'exit',{signal:AbortSignal.timeout(10000)});
+  host.send({op:'stop'});
+  assert.deepEqual(await closed,[0,null]);
+  host=null;
+ };
+ const matchId='http_restart_fixture', principals=seats.map(x=>x.userId);
+ let origin, grants;
+ const request=async(seat,body,token=grants[seat].token)=>{
+  const res=await fetch(origin+'/v1/matches/'+matchId+'/'+(body?'commands':'view'),{
+   method:body?'POST':'GET',headers:{Authorization:'Bearer '+token,...(body?{'Content-Type':'application/json'}:{})},
+   body:body?JSON.stringify(body):undefined
+  });
+  return {status:res.status,data:await res.json()};
+ };
+ const move=(version,action)=>({protocol:1,matchId,commandId:'http-'+version,expectedVersion:version,action});
+ const view=async seat=>{const r=await request(seat);assert.equal(r.status,200);assert.equal(r.data.view.seat,seat);assert.equal(r.data.view.players[1-seat].hand,undefined);return r.data;};
+ try{
+  host=launch();origin=await call('start');
+  ({grants}=await call('provision',{matchId,releaseId,seats}));
+  const first=move(0,{kind:'draw'});
+  assert.equal((await request(0,first)).status,200);
+  const before=await Promise.all([view(0),view(1)]);
+  const oldToken=grants[0].token;
+  await stop();host=launch();origin=await call('start');
+  assert.equal((await request(0,undefined,oldToken)).status,401);
+  ({grants}=await call('reconnect',{matchId,seats:principals}));
+  assert.deepEqual(await Promise.all([view(0),view(1)]),before);
+  assert.equal((await request(0,first)).data.replayed,true);
+  let state=await view(0);
+  for(let n=0;!state.view.result;n++){
+   assert.ok(n<600);
+   const seat=state.view.pending?.priority??state.view.active;
+   state=await view(seat);
+   const action=choosePracticeAction(state.view,state.actions,engine.db,'standard');
+   assert.ok(action);
+   const r=await request(seat,move(state.view.version,action));
+   assert.equal(r.status,200);state=r.data;
+   assert.equal(state.view.players[1-seat].hand,undefined);
+  }
+  assert.equal((await view(0)).view.result,state.view.result);
+  assert.equal((await view(1)).view.result,state.view.result);
+  await stop();
+ }finally{if(host)host.kill();}
+}
