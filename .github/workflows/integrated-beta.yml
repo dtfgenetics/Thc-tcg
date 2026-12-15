@@ -1,0 +1,20 @@
+name: Integrated local beta
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integrated-beta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test games/genetic-wars/test/*.test.mjs packages/protocol/*.test.mjs packages/engine/*.test.mjs packages/catalog/*.test.mjs packages/server/*.test.mjs
+      - run: node --test tests/integrated-beta.test.mjs
+      - run: node scripts/build-artwork-preview.mjs .
+      - run: test -s dist/artwork-preview/index.html
+      - run: grep -q 'Choose Genesis starter decks' dist/artwork-preview/index.html && grep -q 'Original card sheets' dist/artwork-preview/index.html
