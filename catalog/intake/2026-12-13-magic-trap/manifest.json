@@ -1,0 +1,924 @@
+{
+  "schemaVersion": 1,
+  "collection": "Genetic Wars TCG — additional Magic and Trap cards",
+  "status": "intake_not_playable",
+  "counts": {
+    "magic": 30,
+    "trap": 15,
+    "total": 45
+  },
+  "originalSheets": [
+    {
+      "path": "original-sheets/1000024534.jpg",
+      "sha256": "b0d9193e495c6799043c7622dd697acbfeedf413ad52313f5acf7f68dda1c60c"
+    },
+    {
+      "path": "original-sheets/1000024535.jpg",
+      "sha256": "24913337ef86c595f21e3dea58efbde7924aba9342a82ec715e04e88b2bb2e91"
+    },
+    {
+      "path": "original-sheets/1000024536.jpg",
+      "sha256": "890190996e7ce10feb7d71c1b5004fce286ae3daff4d2b315517d67759bd9233"
+    },
+    {
+      "path": "original-sheets/1000024537.jpg",
+      "sha256": "8d5efac5d6aca3671afa33611d927840c0efb05f6cdafffe3c3421ebed227d81"
+    },
+    {
+      "path": "original-sheets/1000024538.jpg",
+      "sha256": "27b410b7f70fbbfd6eae8db74074a0e3897d2c28e114c4ae372ac78a0eb60f38"
+    }
+  ],
+  "cards": [
+    {
+      "candidateId": "MAG-031",
+      "printedId": "MAG-051 (appears so; ambiguous)",
+      "name": "Hybrid Graft",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Target 2 different strains you control; combine their ATK until end of turn, then draw 1 card.",
+      "artwork": "cards/MAG-031.png",
+      "artworkSha256": "b6e048657f155b4b248a1ec3768e68d7605372107e9eb50aedb46f5361c232d1",
+      "sourceSheet": "original-sheets/1000024534.jpg",
+      "cropBox": [
+        68,
+        74,
+        399,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Printed ID resembles MAG-051; intended MAG-031 inferred from sequence.",
+        "Define whose ATK becomes the combined total and whether original values persist."
+      ]
+    },
+    {
+      "candidateId": "MAG-032",
+      "printedId": "MAG-032",
+      "name": "Nitrogen Surge",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "All Forest and Earth strains you control gain +300 ATK and cannot be destroyed by opponent’s card effects until end of turn.",
+      "artwork": "cards/MAG-032.png",
+      "artworkSha256": "854c02d27e83e3f8eee53ed1ddf42fc8c4217467498b4f7e29d05a96f6cfe4ab",
+      "sourceSheet": "original-sheets/1000024534.jpg",
+      "cropBox": [
+        411,
+        74,
+        742,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-033",
+      "printedId": "MAG-033",
+      "name": "Photosynthetic Booster",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Add 1 Solar or Tropical strain from your deck to your hand. If you control a Sun strain, you can Special Summon it instead.",
+      "artwork": "cards/MAG-033.png",
+      "artworkSha256": "5821f830e5ba6114d45a0203924b2a03530d49a98d6725d493096d1cd452858d",
+      "sourceSheet": "original-sheets/1000024534.jpg",
+      "cropBox": [
+        753,
+        74,
+        1084,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Solar and Sun are not current environment types; clarify mapping and summon eligibility."
+      ]
+    },
+    {
+      "candidateId": "MAG-034",
+      "printedId": "MAG-034",
+      "name": "Enzyme Catalyst",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Target 1 strain you control; activate its on-summon effect again. Draw 1 card.",
+      "artwork": "cards/MAG-034.png",
+      "artworkSha256": "c9aec93da89d950413df48907d0fb2ba857de2dc6b4cb23b9bbc609992f60f82",
+      "sourceSheet": "original-sheets/1000024534.jpg",
+      "cropBox": [
+        68,
+        556,
+        399,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Define replay limits and prevent recursive effect loops."
+      ]
+    },
+    {
+      "candidateId": "MAG-035",
+      "printedId": "MAG-035",
+      "name": "Spore Dispersal",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Target 1 Forest or Fungal strain you control; opponent’s strains lose 300 ATK and DEF for each strain you control.",
+      "artwork": "cards/MAG-035.png",
+      "artworkSha256": "b13d792662335bff183bb4658594d721b573ed7b20c56293b3e9a46dc194b55b",
+      "sourceSheet": "original-sheets/1000024534.jpg",
+      "cropBox": [
+        411,
+        556,
+        742,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Fungal is not a current environment type; effect duration unspecified."
+      ]
+    },
+    {
+      "candidateId": "MAG-036",
+      "printedId": "MAG-036",
+      "name": "Genetic Resequence",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Shuffle 3 strains from your discard pile into your deck; Special Summon 1 Level 4 or lower strain from your deck.",
+      "artwork": "cards/MAG-036.png",
+      "artworkSha256": "8f832c33e9f2745340d313f9ead3e5b8698b3b13a460d4a77524e449390a10c9",
+      "sourceSheet": "original-sheets/1000024534.jpg",
+      "cropBox": [
+        753,
+        556,
+        1084,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Define level system and special summon position."
+      ]
+    },
+    {
+      "candidateId": "TRP-025",
+      "printedId": "TRP-025",
+      "name": "Bramble Barrier",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When an opponent declares an attack: Negate the attack, and if you control a Forest strain, inflict 400 damage to your opponent.",
+      "artwork": "cards/TRP-025.png",
+      "artworkSha256": "1dac8248ba43985edeb22c592ff070dccb6216d5fc1b49b23889722ae60300e3",
+      "sourceSheet": "original-sheets/1000024534.jpg",
+      "cropBox": [
+        68,
+        1035,
+        399,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "TRP-026",
+      "printedId": "TRP-026",
+      "name": "Venomous Miasma",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "Activate when your opponent Special Summons a strain: Reduce its ATK to 0 and negate its effects this turn.",
+      "artwork": "cards/TRP-026.png",
+      "artworkSha256": "d81200805ee04aab1e55013f0d5e0cceb77be159f00498f7bca2319988d92fd7",
+      "sourceSheet": "original-sheets/1000024534.jpg",
+      "cropBox": [
+        411,
+        1035,
+        742,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "TRP-027",
+      "printedId": "TRP-027",
+      "name": "Deep Root Trap",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When an opponent activates a Magic card: Negate the activation, then target 1 strain your opponent controls and switch it to Defense mode.",
+      "artwork": "cards/TRP-027.png",
+      "artworkSha256": "1749e0173be59095024cd5f63b2b2eff70fb7d477bb7f900d8ec0312c841993d",
+      "sourceSheet": "original-sheets/1000024534.jpg",
+      "cropBox": [
+        753,
+        1035,
+        1084,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-037",
+      "printedId": "MAG-037",
+      "name": "Sapphire Resin",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Target 1 strain you control; it gains +300 DEF and cannot be targeted by opponent’s Magic cards this turn.",
+      "artwork": "cards/MAG-037.png",
+      "artworkSha256": "ba061dd47fd9fefdd8a28215ba696410f7ebb1aa0139fd4fddecf7e8a8f2eb51",
+      "sourceSheet": "original-sheets/1000024535.jpg",
+      "cropBox": [
+        68,
+        74,
+        399,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-038",
+      "printedId": "MAG-038",
+      "name": "Wildfire Bloom",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Destroy 1 Forest strain you control; inflict 500 damage to your opponent and draw 1 card.",
+      "artwork": "cards/MAG-038.png",
+      "artworkSha256": "fcc46bda1bafd32b3a9f812ac75a96ca1b3586188a75051798ca7d3202014e28",
+      "sourceSheet": "original-sheets/1000024535.jpg",
+      "cropBox": [
+        411,
+        74,
+        742,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-039",
+      "printedId": "MAG-039",
+      "name": "Solar Prism",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "All Solar and Tropical strains you control gain +250 ATK until end of turn.",
+      "artwork": "cards/MAG-039.png",
+      "artworkSha256": "68bc77e2a79c4a3c5162ee60fe9741f0f7261ab7ed6e7dbaae50d9bf3be72d78",
+      "sourceSheet": "original-sheets/1000024535.jpg",
+      "cropBox": [
+        753,
+        74,
+        1084,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Solar is not a current environment type."
+      ]
+    },
+    {
+      "candidateId": "MAG-040",
+      "printedId": "MAG-040",
+      "name": "Fungal Symbiosis",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Special Summon 1 Level 3 or lower Fungal strain from your discard pile in Defense mode.",
+      "artwork": "cards/MAG-040.png",
+      "artworkSha256": "8c61d9698810785d68152f50e32b167b9a7de47ebbdac1d4e63c0291807d07d4",
+      "sourceSheet": "original-sheets/1000024535.jpg",
+      "cropBox": [
+        68,
+        556,
+        399,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Fungal is not a current environment type; define level system."
+      ]
+    },
+    {
+      "candidateId": "MAG-041",
+      "printedId": "MAG-041",
+      "name": "Thermal Distiller",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Discard 1 Magic card; add 1 Gas or Berry strain from your deck to your hand.",
+      "artwork": "cards/MAG-041.png",
+      "artworkSha256": "1f601489d583cd93c0ef54bedba2ed7d98d8855374a4c4870a4be1c56d8510ef",
+      "sourceSheet": "original-sheets/1000024535.jpg",
+      "cropBox": [
+        411,
+        556,
+        742,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-042",
+      "printedId": "MAG-042",
+      "name": "Ember Spore",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Target 1 opponent strain; reduce its ATK by 400 until the end of this turn.",
+      "artwork": "cards/MAG-042.png",
+      "artworkSha256": "5e823c54e6ce39f4e22924096f5ee488added10230378888b276bc05d6ac0cac",
+      "sourceSheet": "original-sheets/1000024535.jpg",
+      "cropBox": [
+        753,
+        556,
+        1084,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "TRP-028",
+      "printedId": "TRP-028",
+      "name": "Briar Snare",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When an opponent declares an attack: Negate the attack and switch the attacking strain to Defense mode.",
+      "artwork": "cards/TRP-028.png",
+      "artworkSha256": "da3e9a5b2bb8c40c13173571c4b3037083347b522a4e5a0812bd6e9492aaebb4",
+      "sourceSheet": "original-sheets/1000024535.jpg",
+      "cropBox": [
+        68,
+        1035,
+        399,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "TRP-029",
+      "printedId": "TRP-029",
+      "name": "Cryo Shatter",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When an opponent Special Summons a strain: Destroy it if its DEF is 1200 or less.",
+      "artwork": "cards/TRP-029.png",
+      "artworkSha256": "7df377705fa14181703709d4b4504e23b3cf02bdeba5502ad651366f9e27bb69",
+      "sourceSheet": "original-sheets/1000024535.jpg",
+      "cropBox": [
+        411,
+        1035,
+        742,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "TRP-030",
+      "printedId": "TRP-030",
+      "name": "Toxic Spore Trap",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When an opponent activates a Trap card: Negate the activation and inflict 300 damage to your opponent.",
+      "artwork": "cards/TRP-030.png",
+      "artworkSha256": "7b780ec81825e7619bcfbb2fd5c5aaf986ebf3df08b427e132c18f1452f4b0ea",
+      "sourceSheet": "original-sheets/1000024535.jpg",
+      "cropBox": [
+        753,
+        1035,
+        1084,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Counter-trap timing may conflict with traps being played only during opponent turns."
+      ]
+    },
+    {
+      "candidateId": "MAG-043",
+      "printedId": "MAG-043",
+      "name": "Nectar Overload",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "All Sweet strains you control gain +300 ATK and +200 DEF until the end of this turn.",
+      "artwork": "cards/MAG-043.png",
+      "artworkSha256": "c48156f6d456a4c5f2922c867f5976e952cd4a6502e97992d4ba49bc4e9d0c72",
+      "sourceSheet": "original-sheets/1000024536.jpg",
+      "cropBox": [
+        68,
+        74,
+        399,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-044",
+      "printedId": "MAG-044",
+      "name": "Subterranean Mycelium",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Search your deck for 1 Earth strain and add it to your hand, then draw 1 card.",
+      "artwork": "cards/MAG-044.png",
+      "artworkSha256": "cddc26aa8990302e6f1b71898734ed2f3fd7d400955dca499c282a222ae53d3c",
+      "sourceSheet": "original-sheets/1000024536.jpg",
+      "cropBox": [
+        411,
+        74,
+        742,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-045",
+      "printedId": "MAG-045",
+      "name": "Glacial Pulse",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Target 1 Frost strain you control; it cannot be destroyed by battle this turn.",
+      "artwork": "cards/MAG-045.png",
+      "artworkSha256": "38617be13e04aae9aa7ae3837eb93920b7df0d0aaa6b4b9d5a86b4e82b988a29",
+      "sourceSheet": "original-sheets/1000024536.jpg",
+      "cropBox": [
+        753,
+        74,
+        1084,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-046",
+      "printedId": "MAG-046",
+      "name": "Chlorophyll Surge",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Target 1 Forest strain you control; it gains +400 ATK until end of turn.",
+      "artwork": "cards/MAG-046.png",
+      "artworkSha256": "6e0320081e413e7613f65392507d406813a2cc0b9d301d790baa85c24b76941e",
+      "sourceSheet": "original-sheets/1000024536.jpg",
+      "cropBox": [
+        68,
+        556,
+        399,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-047",
+      "printedId": "MAG-047",
+      "name": "Vapor Condensate",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Return 1 card from your discard pile to your deck and draw 1 card.",
+      "artwork": "cards/MAG-047.png",
+      "artworkSha256": "0596f0668ad19aa3b388c9250f19578ce642643a6bb8ec163725acae0d2430fb",
+      "sourceSheet": "original-sheets/1000024536.jpg",
+      "cropBox": [
+        411,
+        556,
+        742,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-048",
+      "printedId": "MAG-048",
+      "name": "Solar Flare Pulse",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Destroy 1 opponent backrow card if you control a Solar strain.",
+      "artwork": "cards/MAG-048.png",
+      "artworkSha256": "088cbf427324fb3c1129d7ffa46408b08a055d3504218bfa8220bb947d8f3224",
+      "sourceSheet": "original-sheets/1000024536.jpg",
+      "cropBox": [
+        753,
+        556,
+        1084,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Solar is not a current environment type; define backrow."
+      ]
+    },
+    {
+      "candidateId": "TRP-031",
+      "printedId": "TRP-031",
+      "name": "Thorn Wall",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When an opponent declares a direct attack: Negate the attack and gain 400 LP.",
+      "artwork": "cards/TRP-031.png",
+      "artworkSha256": "e43a0a62c05bb5a1797b1d08023d886fc0b8652702def30adb6c26aa7f1f08fd",
+      "sourceSheet": "original-sheets/1000024536.jpg",
+      "cropBox": [
+        68,
+        1035,
+        399,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "TRP-032",
+      "printedId": "TRP-032",
+      "name": "Frost Prison",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "Target 1 opponent strain; it cannot attack or change battle position this turn.",
+      "artwork": "cards/TRP-032.png",
+      "artworkSha256": "67653df9f7f102b8dfc81fb4e96d8caa65649d37f649a20c0e1564555a8a3af5",
+      "sourceSheet": "original-sheets/1000024536.jpg",
+      "cropBox": [
+        411,
+        1035,
+        742,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Trigger event unspecified."
+      ]
+    },
+    {
+      "candidateId": "TRP-033",
+      "printedId": "TRP-033",
+      "name": "Acid Corrosion",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When a strain you control is destroyed: Destroy 1 face-up card your opponent controls.",
+      "artwork": "cards/TRP-033.png",
+      "artworkSha256": "f9ca2a8da0e0c990463283ee0300ce23b35a64336c842b7ffbe0877a29e1a3b4",
+      "sourceSheet": "original-sheets/1000024536.jpg",
+      "cropBox": [
+        753,
+        1035,
+        1084,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-049",
+      "printedId": "MAG-049",
+      "name": "Berry Extract",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Target 1 Berry strain you control; gain 400 LP and draw 1 card.",
+      "artwork": "cards/MAG-049.png",
+      "artworkSha256": "cac0efaf9195adea05f2503adb084cd74be27f387262c1a65307a1f9e1b3b321",
+      "sourceSheet": "original-sheets/1000024537.jpg",
+      "cropBox": [
+        68,
+        74,
+        399,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-050",
+      "printedId": "MAG-050",
+      "name": "Magma Core",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "All Gas and Earth strains you control gain +250 ATK until end of turn.",
+      "artwork": "cards/MAG-050.png",
+      "artworkSha256": "88fa1a957fd3ba445eded6c58d804527fff40c721ec4d572740a2244b31e7c2a",
+      "sourceSheet": "original-sheets/1000024537.jpg",
+      "cropBox": [
+        411,
+        74,
+        742,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-051",
+      "printedId": "MAG-051",
+      "name": "Canopy Shield",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "All Forest strains you control cannot be targeted by opponent’s Trap effects this turn.",
+      "artwork": "cards/MAG-051.png",
+      "artworkSha256": "3fed0f9818cddde52af5ff73e32b1442023407503df991662d0ec74da0b74821",
+      "sourceSheet": "original-sheets/1000024537.jpg",
+      "cropBox": [
+        753,
+        74,
+        1084,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-052",
+      "printedId": "MAG-052",
+      "name": "Spore Bloom",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Special Summon 1 Level 4 or lower strain from your hand in Attack mode.",
+      "artwork": "cards/MAG-052.png",
+      "artworkSha256": "686ea3d529c2a78958885384735ef285d7f99649155d2d4255f4d0eaea9833bf",
+      "sourceSheet": "original-sheets/1000024537.jpg",
+      "cropBox": [
+        68,
+        556,
+        399,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Define level system and special summon limits."
+      ]
+    },
+    {
+      "candidateId": "MAG-053",
+      "printedId": "MAG-053",
+      "name": "Refinery Catalyst",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Target 1 Magic card in your discard pile; add it to your hand.",
+      "artwork": "cards/MAG-053.png",
+      "artworkSha256": "0ee854e339ac5f5d984a7157d2628f8e8a362f0b46bd74efe205e2b4d13e0640",
+      "sourceSheet": "original-sheets/1000024537.jpg",
+      "cropBox": [
+        411,
+        556,
+        742,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-054",
+      "printedId": "MAG-054",
+      "name": "Tropical Surge",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Return up to 2 opponent strains with 1000 or less ATK to their hand.",
+      "artwork": "cards/MAG-054.png",
+      "artworkSha256": "7a06e378ba7ab0d644656be474896bc1a7230a534c7b4658d4a01f4f53c3d9bf",
+      "sourceSheet": "original-sheets/1000024537.jpg",
+      "cropBox": [
+        753,
+        556,
+        1084,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "TRP-034",
+      "printedId": "TRP-034",
+      "name": "Root Lock",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When your opponent summons a strain: Negate its effects until the end of this turn.",
+      "artwork": "cards/TRP-034.png",
+      "artworkSha256": "96bf4e1c47c57102a753614872a21ad55490a7d81ab318338931486ee21e29fd",
+      "sourceSheet": "original-sheets/1000024537.jpg",
+      "cropBox": [
+        68,
+        1035,
+        399,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "TRP-035",
+      "printedId": "TRP-035",
+      "name": "Blizzard Gust",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When an opponent declares an attack: Reduce the attacking strain’s ATK by 500 this turn.",
+      "artwork": "cards/TRP-035.png",
+      "artworkSha256": "30266642398d60f54deaa86d62adb3bc40124086b8f621b3975c8fe2c98bc377",
+      "sourceSheet": "original-sheets/1000024537.jpg",
+      "cropBox": [
+        411,
+        1035,
+        742,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "TRP-036",
+      "printedId": "TRP-036",
+      "name": "Venom Barrier",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When an opponent activates a Magic card: Inflict 400 damage to your opponent.",
+      "artwork": "cards/TRP-036.png",
+      "artworkSha256": "127279af61155705440c6e699e21a546ba99fd78ea0fc3e8b4c96102b70d93f4",
+      "sourceSheet": "original-sheets/1000024537.jpg",
+      "cropBox": [
+        753,
+        1035,
+        1084,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-055",
+      "printedId": "MAG-055",
+      "name": "Helix Fusion",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Fuse 2 strains you control to Special Summon 1 Hybrid strain from your hand or deck.",
+      "artwork": "cards/MAG-055.png",
+      "artworkSha256": "2192d6666eeed29725785d84ba735b9dea91c440cc4a76b3ac3c9aa9518f9cb7",
+      "sourceSheet": "original-sheets/1000024538.jpg",
+      "cropBox": [
+        68,
+        74,
+        399,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Define Hybrid versus Chimera, fusion materials and destination."
+      ]
+    },
+    {
+      "candidateId": "MAG-056",
+      "printedId": "MAG-056",
+      "name": "Resin Armor",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Target 1 strain you control; it gains +500 DEF until the end of this turn.",
+      "artwork": "cards/MAG-056.png",
+      "artworkSha256": "4373439de9e4ef50607016514b5a67079f9bfffded8f2c011f10287dd668d6dc",
+      "sourceSheet": "original-sheets/1000024538.jpg",
+      "cropBox": [
+        411,
+        74,
+        742,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-057",
+      "printedId": "MAG-057",
+      "name": "Sundrenched Grove",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Draw 1 card for each Solar strain you control, up to 2 cards.",
+      "artwork": "cards/MAG-057.png",
+      "artworkSha256": "2e57497dddb84e92dc08ac32b6548b1dcd5bda8b6af37d5658940172e52791b5",
+      "sourceSheet": "original-sheets/1000024538.jpg",
+      "cropBox": [
+        753,
+        74,
+        1084,
+        530
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "Solar is not a current environment type."
+      ]
+    },
+    {
+      "candidateId": "MAG-058",
+      "printedId": "MAG-058",
+      "name": "Mycelial Pulse",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Target 1 opponent strain; switch its battle position and reduce its DEF by 300.",
+      "artwork": "cards/MAG-058.png",
+      "artworkSha256": "570b61871c464d6711b2b9ae25023a83b3dddc68279e7176ddec0ad5f5653b67",
+      "sourceSheet": "original-sheets/1000024538.jpg",
+      "cropBox": [
+        68,
+        556,
+        399,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": [
+        "DEF reduction duration unspecified."
+      ]
+    },
+    {
+      "candidateId": "MAG-059",
+      "printedId": "MAG-059",
+      "name": "Alchemical Still",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Add 1 Berry or Sweet strain from your deck to your hand.",
+      "artwork": "cards/MAG-059.png",
+      "artworkSha256": "771ce152591f487b9fc489ad3500a516b99dcd8c47a1d45a2370e47edafde53a",
+      "sourceSheet": "original-sheets/1000024538.jpg",
+      "cropBox": [
+        411,
+        556,
+        742,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "MAG-060",
+      "printedId": "MAG-060",
+      "name": "Thermal Vent",
+      "category": "magic",
+      "effectKind": "instant",
+      "printedEffect": "Destroy 1 Gas strain you control; destroy 1 Magic or Trap card your opponent controls.",
+      "artwork": "cards/MAG-060.png",
+      "artworkSha256": "3be9d269096da2a2ce6993fcbedf04593ac94ed61375f7f5eb684db44c9d0dea",
+      "sourceSheet": "original-sheets/1000024538.jpg",
+      "cropBox": [
+        753,
+        556,
+        1084,
+        1011
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "TRP-037",
+      "printedId": "TRP-037",
+      "name": "Bramble Ambush",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When an opponent declares an attack: Destroy the attacking strain if its DEF is 1400 or less.",
+      "artwork": "cards/TRP-037.png",
+      "artworkSha256": "2e5dcab559ee5ca05093d5841ebd84e182879a4c7b28c533d07401928b36af08",
+      "sourceSheet": "original-sheets/1000024538.jpg",
+      "cropBox": [
+        68,
+        1035,
+        399,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "TRP-038",
+      "printedId": "TRP-038",
+      "name": "Permafrost Trap",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When your opponent Special Summons a strain: It cannot attack this turn.",
+      "artwork": "cards/TRP-038.png",
+      "artworkSha256": "30ec9f467efd345648853a2f34ed5731a48f4720a743a794477a344ce412a5af",
+      "sourceSheet": "original-sheets/1000024538.jpg",
+      "cropBox": [
+        411,
+        1035,
+        742,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    },
+    {
+      "candidateId": "TRP-039",
+      "printedId": "TRP-039",
+      "name": "Spore Contagion",
+      "category": "trap",
+      "effectKind": "trigger",
+      "printedEffect": "When a strain you control is destroyed: All opponent strains lose 200 ATK until end of turn.",
+      "artwork": "cards/TRP-039.png",
+      "artworkSha256": "f1a785411a022e061a416068c11d7143133eec6e3c3fbcefcd50dd02c1779565",
+      "sourceSheet": "original-sheets/1000024538.jpg",
+      "cropBox": [
+        753,
+        1035,
+        1084,
+        1490
+      ],
+      "status": "intake_not_playable",
+      "reviewNotes": []
+    }
+  ],
+  "globalReviewNotes": [
+    "Keep exact original images; no environment emblems added to Magic or Trap cards.",
+    "Confirm instant Magic versus persistent Equipment rules.",
+    "Confirm LP and HP terminology, special summon exceptions to one strain per turn and three active strains, targeting, timing and resolution rules.",
+    "Candidate IDs must be checked against existing repository registry before import."
+  ]
+}

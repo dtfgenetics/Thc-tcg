@@ -1,0 +1,2527 @@
+{
+  "schemaVersion": 1,
+  "scope": "Owner-submitted review editions, not playable or released",
+  "source": "Ten user-submitted sheets, 2026-12-13",
+  "counts": {
+    "strain": 54,
+    "magic": 24,
+    "trap": 12,
+    "total": 90
+  },
+  "originalSheets": [
+    {
+      "sourceSheet": "1000024539.jpg",
+      "sha256": "14ce0b9fdc2fdfa54f07df4d1ba104092d6617df4a31be3f094011e8c844671e",
+      "width": 1152,
+      "height": 1536,
+      "category": "support"
+    },
+    {
+      "sourceSheet": "1000024540.jpg",
+      "sha256": "b103f8cfc15ebae7685ceffee6f4d963c1581db536e57eed01cbef9a5425fae5",
+      "width": 1152,
+      "height": 1536,
+      "category": "support"
+    },
+    {
+      "sourceSheet": "1000024541.jpg",
+      "sha256": "35109e503b488c3c5ba84013b0612bce26c50c0fac64dcca65c68cab9a8c13dd",
+      "width": 1152,
+      "height": 1536,
+      "category": "support"
+    },
+    {
+      "sourceSheet": "1000024542.jpg",
+      "sha256": "28ce5bc6a4e4104062a86b84ae48a12b599d88b83179a2b540797ddbb035d873",
+      "width": 1152,
+      "height": 1536,
+      "category": "support"
+    },
+    {
+      "sourceSheet": "1000024543.jpg",
+      "sha256": "0d6474ef2e40740d491eaaef168cdc82c006d58607650038f68438a2472e450e",
+      "width": 1152,
+      "height": 1536,
+      "category": "strain"
+    },
+    {
+      "sourceSheet": "1000024544.jpg",
+      "sha256": "f32c58fe6d3d5a25c2676cd529eec124642e6cb6994ac8f6febbd80c1ae1e154",
+      "width": 1152,
+      "height": 1536,
+      "category": "strain"
+    },
+    {
+      "sourceSheet": "1000024545.jpg",
+      "sha256": "ffac9ffdd45f8e4ffb5f90c5d0644054900581934100a8fbf2c617350c004f57",
+      "width": 1152,
+      "height": 1536,
+      "category": "strain"
+    },
+    {
+      "sourceSheet": "1000024546.jpg",
+      "sha256": "fcdd893f27bf0d941195b64f5a6d39cdaf54adfb3c21931abd5a33d18f0500f6",
+      "width": 1152,
+      "height": 1536,
+      "category": "strain"
+    },
+    {
+      "sourceSheet": "1000024547.jpg",
+      "sha256": "0d5c2f4f7fcc9ed348aa49c8f6ad26a9da18a49a93888e89f8038ee8923f1624",
+      "width": 1152,
+      "height": 1536,
+      "category": "strain"
+    },
+    {
+      "sourceSheet": "1000024548.jpg",
+      "sha256": "9d7ede9377e742a4dc6196d4cdc8f4999844555575a3b87c6b21210040333930",
+      "width": 1152,
+      "height": 1536,
+      "category": "strain"
+    }
+  ],
+  "cards": [
+    {
+      "appearanceId": "1000024543-1",
+      "sourceSheet": "1000024543.jpg",
+      "slot": 1,
+      "row": 1,
+      "column": 1,
+      "artwork": "cards/1000024543-1.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "144",
+      "printedId": "144",
+      "name": "Sour Diesel",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Diesel-Phoenix-Wyvern",
+      "printedLineage": "Original Diesel x DNL",
+      "printedBreeder": "Sour Crew Genetics",
+      "atk": 2600,
+      "def": 2100,
+      "ability": "Diesel Fumes",
+      "trigger": "Strike",
+      "effect": "Reduce target defending strain's DEF by 400.",
+      "legacyNameMatches": [
+        {
+          "id": "S111",
+          "name": "Sour Diesel",
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024543-2",
+      "sourceSheet": "1000024543.jpg",
+      "slot": 2,
+      "row": 1,
+      "column": 2,
+      "artwork": "cards/1000024543-2.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "145",
+      "printedId": "145",
+      "name": "Girl Scout Cookies",
+      "types": [
+        "sweet",
+        "berry"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Cookie-Durban-Sphinx",
+      "printedLineage": "OG Kush x Durban Poison",
+      "printedBreeder": "Cookie Fam",
+      "atk": 2500,
+      "def": 2200,
+      "ability": "Cookie Crumble",
+      "trigger": "Awaken",
+      "effect": "All Sweet and Berry strains you control gain +300 ATK.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024543-3",
+      "sourceSheet": "1000024543.jpg",
+      "slot": 3,
+      "row": 1,
+      "column": 3,
+      "artwork": "cards/1000024543-3.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "146",
+      "printedId": "146",
+      "name": "Gorilla Glue #4",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Glue-Titan-Behemoth",
+      "printedLineage": "Sour Dubb x Chem's Sister x Chocolate Diesel",
+      "printedBreeder": "GG Sticky Genetics",
+      "atk": 2700,
+      "def": 2000,
+      "ability": "Sticky Resin",
+      "trigger": "Guard",
+      "effect": "Prevent an opposing card from attacking next turn.",
+      "legacyNameMatches": [
+        {
+          "id": "S109",
+          "name": "Gorilla Glue #4",
+          "atk": 1900,
+          "def": 2300
+        }
+      ],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024543-4",
+      "sourceSheet": "1000024543.jpg",
+      "slot": 4,
+      "row": 2,
+      "column": 1,
+      "artwork": "cards/1000024543-4.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "147",
+      "printedId": "147",
+      "name": "Wedding Cake",
+      "types": [
+        "sweet",
+        "frost"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Cake-Angel-Seraph",
+      "printedLineage": "Triangle Kush x Animal Mints",
+      "printedBreeder": "Seed Junky Genetics",
+      "atk": 2500,
+      "def": 2300,
+      "ability": "Frosted Bliss",
+      "trigger": "Awaken",
+      "effect": "Restore 400 LP and draw 1 card.",
+      "legacyNameMatches": [
+        {
+          "id": "S107",
+          "name": "Wedding Cake",
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024543-5",
+      "sourceSheet": "1000024543.jpg",
+      "slot": 5,
+      "row": 2,
+      "column": 2,
+      "artwork": "cards/1000024543-5.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "148",
+      "printedId": "148",
+      "name": "MAC 1",
+      "types": [
+        "gas",
+        "frost"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Miracle Alien Chimera",
+      "printedLineage": "Alien Cookies F2 x Miracle 15",
+      "printedBreeder": "Capulator",
+      "atk": 2600,
+      "def": 2200,
+      "ability": "Alien Force",
+      "trigger": "Strike",
+      "effect": "Target defending strain loses 400 ATK.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [
+        {
+          "source": "4528",
+          "id": "125",
+          "name": "MAC 1"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024543-6",
+      "sourceSheet": "1000024543.jpg",
+      "slot": 6,
+      "row": 2,
+      "column": 3,
+      "artwork": "cards/1000024543-6.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "149",
+      "printedId": "149",
+      "name": "Slurricane",
+      "types": [
+        "berry",
+        "sweet"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Purple Punch Leviathan",
+      "printedLineage": "Do-Si-Dos x Purple Punch",
+      "printedBreeder": "In House Genetics",
+      "atk": 2500,
+      "def": 2400,
+      "ability": "Purple Tempest",
+      "trigger": "Strike",
+      "effect": "Inflict 400 piercing LP damage.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [
+        {
+          "source": "4522",
+          "id": "044",
+          "name": "Slurricane"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024543-7",
+      "sourceSheet": "1000024543.jpg",
+      "slot": 7,
+      "row": 3,
+      "column": 1,
+      "artwork": "cards/1000024543-7.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "150",
+      "printedId": "150",
+      "name": "Jack Herer",
+      "types": [
+        "forest",
+        "earth"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Sensi-Haze-Stag",
+      "printedLineage": "Haze x Northern Lights #5 x Shiva Skunk",
+      "printedBreeder": "Sensi Seeds",
+      "atk": 2400,
+      "def": 2300,
+      "ability": "Heralds Roar",
+      "trigger": "Awaken",
+      "effect": "Search your deck for 1 Forest or Sativa strain.",
+      "legacyNameMatches": [
+        {
+          "id": "S35",
+          "name": "Jack Herer",
+          "atk": 2100,
+          "def": 1900
+        }
+      ],
+      "priorAppearanceMatches": [
+        {
+          "source": "4522",
+          "id": "050",
+          "name": "Jack Herer"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024543-8",
+      "sourceSheet": "1000024543.jpg",
+      "slot": 8,
+      "row": 3,
+      "column": 2,
+      "artwork": "cards/1000024543-8.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "151",
+      "printedId": "151",
+      "name": "White Widow",
+      "types": [
+        "earth",
+        "frost"
+      ],
+      "printedGeneration": "IBL Landrace",
+      "printedCharacter": "Frost-Spider-Spectre",
+      "printedLineage": "Brazilian Sativa x South Indian Indica",
+      "printedBreeder": "Green House Seeds",
+      "atk": 2400,
+      "def": 2500,
+      "ability": "Silk Trap",
+      "trigger": "Guard",
+      "effect": "Target opposing strain cannot attack this turn.",
+      "legacyNameMatches": [
+        {
+          "id": "S28",
+          "name": "White Widow",
+          "atk": 2000,
+          "def": 2100
+        }
+      ],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024543-9",
+      "sourceSheet": "1000024543.jpg",
+      "slot": 9,
+      "row": 3,
+      "column": 3,
+      "artwork": "cards/1000024543-9.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "152",
+      "printedId": "152",
+      "name": "Forbidden Fruit",
+      "types": [
+        "tropical",
+        "berry"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Forbidden Tangie Wyvern",
+      "printedLineage": "Cherry Pie x Tangie",
+      "printedBreeder": "Chameleon Genetics",
+      "atk": 2500,
+      "def": 2100,
+      "ability": "Temptation Burst",
+      "trigger": "Strike",
+      "effect": "Gain 300 ATK for each Tropical strain you control.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [
+        {
+          "source": "4528",
+          "id": "132",
+          "name": "Forbidden Fruit"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024544-1",
+      "sourceSheet": "1000024544.jpg",
+      "slot": 1,
+      "row": 1,
+      "column": 1,
+      "artwork": "cards/1000024544-1.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "153",
+      "printedId": "153",
+      "name": "Permanent Marker",
+      "types": [
+        "gas",
+        "sweet"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Ink Shadow Djinn",
+      "printedLineage": "Biscotti x Jealousy x Sherb Bx",
+      "printedBreeder": "Seed Junky / Doja",
+      "atk": 2600,
+      "def": 2100,
+      "ability": "Ink Veil",
+      "trigger": "Strike",
+      "effect": "Target defending strain loses 400 DEF.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [
+        {
+          "source": "4523",
+          "id": "067",
+          "name": "Permanent Marker"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024544-2",
+      "sourceSheet": "1000024544.jpg",
+      "slot": 2,
+      "row": 1,
+      "column": 2,
+      "artwork": "cards/1000024544-2.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "154",
+      "printedId": "154",
+      "name": "Super Boof",
+      "types": [
+        "tropical",
+        "berry"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Scarlet Citrus-Griffin",
+      "printedLineage": "Black Cherry Punch x Tropicana Cookies",
+      "printedBreeder": "Blockhead Buds",
+      "atk": 2500,
+      "def": 2200,
+      "ability": "Citrus Rush",
+      "trigger": "Awaken",
+      "effect": "Reveal 1 Tropical or Berry card and draw 1 card.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024544-3",
+      "sourceSheet": "1000024544.jpg",
+      "slot": 3,
+      "row": 1,
+      "column": 3,
+      "artwork": "cards/1000024544-3.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "155",
+      "printedId": "155",
+      "name": "Jealousy",
+      "types": [
+        "sweet",
+        "earth"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Emerald Envy-Hydra",
+      "printedLineage": "Sherbert Bx1 x Gelato #41",
+      "printedBreeder": "Seed Junky Genetics",
+      "atk": 2600,
+      "def": 2200,
+      "ability": "Envy Venom",
+      "trigger": "Strike",
+      "effect": "Gain 300 ATK when attacking a higher-DEF strain.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024544-4",
+      "sourceSheet": "1000024544.jpg",
+      "slot": 4,
+      "row": 2,
+      "column": 1,
+      "artwork": "cards/1000024544-4.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "156",
+      "printedId": "156",
+      "name": "Runtz",
+      "types": [
+        "sweet",
+        "tropical"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Sugar-Prism Sprite",
+      "printedLineage": "Zkittlez x Gelato",
+      "printedBreeder": "Cookies / Yung LB",
+      "atk": 2400,
+      "def": 2100,
+      "ability": "Candy Aura",
+      "trigger": "Awaken",
+      "effect": "All Sweet strains you control gain +250 ATK.",
+      "legacyNameMatches": [
+        {
+          "id": "S133",
+          "name": "Runtz",
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024544-5",
+      "sourceSheet": "1000024544.jpg",
+      "slot": 5,
+      "row": 2,
+      "column": 2,
+      "artwork": "cards/1000024544-5.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "157",
+      "printedId": "187",
+      "name": "Gelato #41",
+      "types": [
+        "sweet",
+        "frost"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Glacial Gelato-Valkyrie",
+      "printedLineage": "Sunset Sherbet x Thin Mint GSC",
+      "printedBreeder": "Cookie Fam",
+      "atk": 2500,
+      "def": 2200,
+      "ability": "Frost Dessert",
+      "trigger": "Guard",
+      "effect": "Reduce incoming combat damage by 400.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": [
+        "Printed 187 duplicates Tangie; 157 is proposed, not assigned."
+      ]
+    },
+    {
+      "appearanceId": "1000024544-6",
+      "sourceSheet": "1000024544.jpg",
+      "slot": 6,
+      "row": 2,
+      "column": 3,
+      "artwork": "cards/1000024544-6.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "158",
+      "printedId": "158",
+      "name": "Apples & Bananas",
+      "types": [
+        "tropical",
+        "gas"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Orchard Chimera",
+      "printedLineage": "Platinum Cookies x GDP x Glue Power x Gelatti",
+      "printedBreeder": "Compound Genetics",
+      "atk": 2500,
+      "def": 2100,
+      "ability": "Terpene Fusion",
+      "trigger": "Awaken",
+      "effect": "Search your deck for 1 Tropical or Gas strain.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [
+        {
+          "source": "4523",
+          "id": "063",
+          "name": "Apples & Bananas"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024544-7",
+      "sourceSheet": "1000024544.jpg",
+      "slot": 7,
+      "row": 3,
+      "column": 1,
+      "artwork": "cards/1000024544-7.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "159",
+      "printedId": "159",
+      "name": "Pavé",
+      "types": [
+        "gas",
+        "frost"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Diamond-Crusted Gargoyle",
+      "printedLineage": "Paris OG x The Menthol",
+      "printedBreeder": "Compound Genetics",
+      "atk": 2600,
+      "def": 2300,
+      "ability": "Menthol Armor",
+      "trigger": "Guard",
+      "effect": "Cannot be targeted by opponent's Trap effects.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024544-8",
+      "sourceSheet": "1000024544.jpg",
+      "slot": 8,
+      "row": 3,
+      "column": 2,
+      "artwork": "cards/1000024544-8.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "160",
+      "printedId": "160",
+      "name": "Gastro Pop",
+      "types": [
+        "berry",
+        "gas"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Nebula Grape-Leviathan",
+      "printedLineage": "Apples & Bananas x Grape Gasoline",
+      "printedBreeder": "Compound Genetics",
+      "atk": 2500,
+      "def": 2000,
+      "ability": "Fizz Blast",
+      "trigger": "Strike",
+      "effect": "Inflict 400 piercing LP damage.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024544-9",
+      "sourceSheet": "1000024544.jpg",
+      "slot": 9,
+      "row": 3,
+      "column": 3,
+      "artwork": "cards/1000024544-9.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "161",
+      "printedId": "161",
+      "name": "Rainbow Belts",
+      "types": [
+        "sweet",
+        "tropical"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Astral Ribbon-Serpent",
+      "printedLineage": "Zkittlez x Moonbow #75",
+      "printedBreeder": "Archive Seed Bank",
+      "atk": 2400,
+      "def": 2200,
+      "ability": "Prism Trail",
+      "trigger": "Awaken",
+      "effect": "Restore 400 LP and draw 1 card.",
+      "legacyNameMatches": [
+        {
+          "id": "S106",
+          "name": "Rainbow Belts F1",
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024545-1",
+      "sourceSheet": "1000024545.jpg",
+      "slot": 1,
+      "row": 1,
+      "column": 1,
+      "artwork": "cards/1000024545-1.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "162",
+      "printedId": "162",
+      "name": "Blue Lobster",
+      "types": [
+        "berry",
+        "frost"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Sapphire Crustacean-Titan",
+      "printedLineage": "Apples & Bananas x Eye Candy",
+      "printedBreeder": "Maine Trees / Compound",
+      "atk": 2600,
+      "def": 2300,
+      "ability": "Deep Claw",
+      "trigger": "Strike",
+      "effect": "Defending strain loses 400 ATK and DEF.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024545-2",
+      "sourceSheet": "1000024545.jpg",
+      "slot": 2,
+      "row": 1,
+      "column": 2,
+      "artwork": "cards/1000024545-2.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "163",
+      "printedId": "163",
+      "name": "Black Maple",
+      "types": [
+        "sweet",
+        "gas"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Obsidian Syrup-Treant",
+      "printedLineage": "Dulce de Uva x Sherbanger",
+      "printedBreeder": "Bloom Seed Co.",
+      "atk": 2500,
+      "def": 2200,
+      "ability": "Amber Sap",
+      "trigger": "Guard",
+      "effect": "Prevent 1 opposing strain from attacking next turn.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024545-3",
+      "sourceSheet": "1000024545.jpg",
+      "slot": 3,
+      "row": 1,
+      "column": 3,
+      "artwork": "cards/1000024545-3.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "164",
+      "printedId": "164",
+      "name": "Dante's Inferno",
+      "types": [
+        "gas",
+        "frost"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Hellfrost Cerberus",
+      "printedLineage": "Oreoz x Devil Driver",
+      "printedBreeder": "Clearwater / Tiki Madman",
+      "atk": 2700,
+      "def": 1900,
+      "ability": "Infernal Chill",
+      "trigger": "Strike",
+      "effect": "Gain 400 ATK during Battle Phase.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024545-4",
+      "sourceSheet": "1000024545.jpg",
+      "slot": 4,
+      "row": 2,
+      "column": 1,
+      "artwork": "cards/1000024545-4.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "165",
+      "printedId": "165",
+      "name": "Toad Venom",
+      "types": [
+        "gas",
+        "forest"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Venomous Marsh-Toad",
+      "printedLineage": "Animal Face x SinMints",
+      "printedBreeder": "Ronin Seeds",
+      "atk": 2600,
+      "def": 2100,
+      "ability": "Toxic Spit",
+      "trigger": "Strike",
+      "effect": "Inflict 300 LP damage after battle.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024545-5",
+      "sourceSheet": "1000024545.jpg",
+      "slot": 5,
+      "row": 2,
+      "column": 2,
+      "artwork": "cards/1000024545-5.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "166",
+      "printedId": "166",
+      "name": "Glitter Bomb",
+      "types": [
+        "berry",
+        "frost"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Starlight Geode-Golem",
+      "printedLineage": "Grape Gas #10 x OGKB Blueberry Headband",
+      "printedBreeder": "Compound Genetics",
+      "atk": 2500,
+      "def": 2200,
+      "ability": "Crystal Shard",
+      "trigger": "Awaken",
+      "effect": "Target 1 opponent strain; it loses 400 DEF.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024545-6",
+      "sourceSheet": "1000024545.jpg",
+      "slot": 6,
+      "row": 2,
+      "column": 3,
+      "artwork": "cards/1000024545-6.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "167",
+      "printedId": "167",
+      "name": "Lantz",
+      "types": [
+        "sweet",
+        "gas"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Emerald Sun-Stag",
+      "printedLineage": "Green Lantern x Ridgeline Runtz",
+      "printedBreeder": "Ridgeline Farms",
+      "atk": 2500,
+      "def": 2100,
+      "ability": "Ridgeline Glow",
+      "trigger": "Awaken",
+      "effect": "All Sweet and Gas strains gain +250 ATK.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024545-7",
+      "sourceSheet": "1000024545.jpg",
+      "slot": 7,
+      "row": 3,
+      "column": 1,
+      "artwork": "cards/1000024545-7.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "168",
+      "printedId": "168",
+      "name": "Sub Zero",
+      "types": [
+        "frost",
+        "tropical"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Blizzard Falcon",
+      "printedLineage": "Oreoz x Super Boof",
+      "printedBreeder": "Grow More Stress Less",
+      "atk": 2400,
+      "def": 2400,
+      "ability": "Arctic Wing",
+      "trigger": "Guard",
+      "effect": "Negate 1 attack targeting a Frost strain.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024545-8",
+      "sourceSheet": "1000024545.jpg",
+      "slot": 8,
+      "row": 3,
+      "column": 2,
+      "artwork": "cards/1000024545-8.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "169",
+      "printedId": "169",
+      "name": "Moroccan Peaches",
+      "types": [
+        "tropical",
+        "sweet"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Atlas Oasis-Djinn",
+      "printedLineage": "Spanish Moon x Lemon Tree",
+      "printedBreeder": "Purple City Genetics",
+      "atk": 2300,
+      "def": 2100,
+      "ability": "Nectar Mirage",
+      "trigger": "Awaken",
+      "effect": "Restore 500 LP when summoned.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024545-9",
+      "sourceSheet": "1000024545.jpg",
+      "slot": 9,
+      "row": 3,
+      "column": 3,
+      "artwork": "cards/1000024545-9.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "170",
+      "printedId": "170",
+      "name": "Chimera #3",
+      "types": [
+        "sweet",
+        "frost"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Frost-Winged Chimera",
+      "printedLineage": "White Truffle x The Creature",
+      "printedBreeder": "Beleaf Cannabis",
+      "atk": 2600,
+      "def": 2200,
+      "ability": "Triple Roar",
+      "trigger": "Strike",
+      "effect": "Attack twice if opponent controls 2+ strains.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024546-1",
+      "sourceSheet": "1000024546.jpg",
+      "slot": 1,
+      "row": 1,
+      "column": 1,
+      "artwork": "cards/1000024546-1.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "171",
+      "printedId": "171",
+      "name": "Hash Burger",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Heavy Resin Ogre",
+      "printedLineage": "Han Solo Hash Plant x Double Burger",
+      "printedBreeder": "Skunk House Genetics",
+      "atk": 2700,
+      "def": 2200,
+      "ability": "Trichome Slam",
+      "trigger": "Strike",
+      "effect": "Reduce target defending strain's DEF by 500.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024546-2",
+      "sourceSheet": "1000024546.jpg",
+      "slot": 2,
+      "row": 1,
+      "column": 2,
+      "artwork": "cards/1000024546-2.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "172",
+      "printedId": "172",
+      "name": "GMO Cookies",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Garlic-Fume Behemoth",
+      "printedLineage": "Chemdog x Girl Scout Cookies",
+      "printedBreeder": "Mamiko Seeds",
+      "atk": 2700,
+      "def": 2100,
+      "ability": "Pungent Shock",
+      "trigger": "Strike",
+      "effect": "Inflict 400 piercing LP damage.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024546-3",
+      "sourceSheet": "1000024546.jpg",
+      "slot": 3,
+      "row": 1,
+      "column": 3,
+      "artwork": "cards/1000024546-3.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "173",
+      "printedId": "173",
+      "name": "OG Kush",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Coastal Pine-Colossus",
+      "printedLineage": "Chemdog x Lemon Thai x Hindu Kush",
+      "printedBreeder": "Matt Berger / Josh D",
+      "atk": 2600,
+      "def": 2200,
+      "ability": "Kush Legacy",
+      "trigger": "Awaken",
+      "effect": "Search your deck for 1 Gas or Earth strain.",
+      "legacyNameMatches": [
+        {
+          "id": "S137",
+          "name": "OG Kush",
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024546-4",
+      "sourceSheet": "1000024546.jpg",
+      "slot": 4,
+      "row": 2,
+      "column": 1,
+      "artwork": "cards/1000024546-4.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "174",
+      "printedId": "174",
+      "name": "Chemdog #4",
+      "types": [
+        "gas",
+        "earth"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Chemical-Reactor Wyvern",
+      "printedLineage": "Nepalese x Thai",
+      "printedBreeder": "Chemdog",
+      "atk": 2600,
+      "def": 2000,
+      "ability": "Acid Breath",
+      "trigger": "Strike",
+      "effect": "Target opponent strain loses 400 ATK.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024546-5",
+      "sourceSheet": "1000024546.jpg",
+      "slot": 5,
+      "row": 2,
+      "column": 2,
+      "artwork": "cards/1000024546-5.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "175",
+      "printedId": "175",
+      "name": "Blue Dream",
+      "types": [
+        "berry",
+        "forest"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Azure Cloud-Pegasus",
+      "printedLineage": "Blueberry x Super Silver Haze",
+      "printedBreeder": "DJ Short / Santa Cruz",
+      "atk": 2400,
+      "def": 2200,
+      "ability": "Dream Flight",
+      "trigger": "Awaken",
+      "effect": "Draw 1 card if you control a Berry strain.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024546-6",
+      "sourceSheet": "1000024546.jpg",
+      "slot": 6,
+      "row": 2,
+      "column": 3,
+      "artwork": "cards/1000024546-6.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "176",
+      "printedId": "176",
+      "name": "Granddaddy Purple",
+      "types": [
+        "berry",
+        "earth"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Royal Amethyst-Monarch",
+      "printedLineage": "Mendo Purps x Skunk x Afghani",
+      "printedBreeder": "Ken Estes",
+      "atk": 2300,
+      "def": 2500,
+      "ability": "Royal Decree",
+      "trigger": "Guard",
+      "effect": "All Berry strains gain +300 DEF.",
+      "legacyNameMatches": [
+        {
+          "id": "S130",
+          "name": "Granddaddy Purple",
+          "atk": 1800,
+          "def": 2300
+        }
+      ],
+      "priorAppearanceMatches": [
+        {
+          "source": "4522",
+          "id": "049",
+          "name": "Granddaddy Purple"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024546-7",
+      "sourceSheet": "1000024546.jpg",
+      "slot": 7,
+      "row": 3,
+      "column": 1,
+      "artwork": "cards/1000024546-7.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "177",
+      "printedId": "177",
+      "name": "Bubba Kush",
+      "types": [
+        "earth",
+        "frost"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Obsidian Mountain-Bear",
+      "printedLineage": "OG Kush x Northern Lights",
+      "printedBreeder": "Matt Berger",
+      "atk": 2100,
+      "def": 2600,
+      "ability": "Stone Hide",
+      "trigger": "Guard",
+      "effect": "Reduce incoming battle damage to 0 once per turn.",
+      "legacyNameMatches": [
+        {
+          "id": "S119",
+          "name": "Bubba Kush",
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "priorAppearanceMatches": [
+        {
+          "source": "4522",
+          "id": "047",
+          "name": "Bubba Kush"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024546-8",
+      "sourceSheet": "1000024546.jpg",
+      "slot": 8,
+      "row": 3,
+      "column": 2,
+      "artwork": "cards/1000024546-8.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "178",
+      "printedId": "178",
+      "name": "Trainwreck",
+      "types": [
+        "forest",
+        "gas"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Iron-Locomotive Drake",
+      "printedLineage": "Mexican x Thai x Afghani",
+      "printedBreeder": "Arcata Cut",
+      "atk": 2500,
+      "def": 1900,
+      "ability": "Full Throttle",
+      "trigger": "Strike",
+      "effect": "Gain 400 ATK when attacking directly.",
+      "legacyNameMatches": [
+        {
+          "id": "S37",
+          "name": "Trainwreck",
+          "atk": 2200,
+          "def": 1800
+        }
+      ],
+      "priorAppearanceMatches": [
+        {
+          "source": "4522",
+          "id": "052",
+          "name": "Trainwreck"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024546-9",
+      "sourceSheet": "1000024546.jpg",
+      "slot": 9,
+      "row": 3,
+      "column": 3,
+      "artwork": "cards/1000024546-9.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "179",
+      "printedId": "179",
+      "name": "AK-47",
+      "types": [
+        "forest",
+        "earth"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Crimson Sabre-Wolf",
+      "printedLineage": "Colombian x Mexican x Thai x Afghani",
+      "printedBreeder": "Serious Seeds",
+      "atk": 2400,
+      "def": 2100,
+      "ability": "Pack Hunt",
+      "trigger": "Strike",
+      "effect": "Gain 300 ATK if another Forest strain is allied.",
+      "legacyNameMatches": [
+        {
+          "id": "S183",
+          "name": "AK-47",
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024547-1",
+      "sourceSheet": "1000024547.jpg",
+      "slot": 1,
+      "row": 1,
+      "column": 1,
+      "artwork": "cards/1000024547-1.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "180",
+      "printedId": "180",
+      "name": "Super Silver Haze",
+      "types": [
+        "forest",
+        "frost"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Mercury-Winged Valkyrie",
+      "printedLineage": "Skunk #1 x Northern Lights #5 x Haze",
+      "printedBreeder": "Green House Seeds",
+      "atk": 2500,
+      "def": 2100,
+      "ability": "Silver Flash",
+      "trigger": "Strike",
+      "effect": "Negate defending strain's Guard effect.",
+      "legacyNameMatches": [
+        {
+          "id": "S123",
+          "name": "Super Silver Haze",
+          "atk": 1900,
+          "def": 2300
+        }
+      ],
+      "priorAppearanceMatches": [
+        {
+          "source": "4527",
+          "id": "105",
+          "name": "Super Silver Haze"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024547-2",
+      "sourceSheet": "1000024547.jpg",
+      "slot": 2,
+      "row": 1,
+      "column": 2,
+      "artwork": "cards/1000024547-2.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "181",
+      "printedId": "181",
+      "name": "White Rhino",
+      "types": [
+        "earth",
+        "frost"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Glacial Horn-Behemoth",
+      "printedLineage": "White Widow x North American Indica",
+      "printedBreeder": "Green House Seeds",
+      "atk": 2300,
+      "def": 2600,
+      "ability": "Frost Bastion",
+      "trigger": "Guard",
+      "effect": "All Earth and Frost strains gain +300 DEF.",
+      "legacyNameMatches": [
+        {
+          "id": "S29",
+          "name": "White Rhino",
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024547-3",
+      "sourceSheet": "1000024547.jpg",
+      "slot": 3,
+      "row": 1,
+      "column": 3,
+      "artwork": "cards/1000024547-3.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "182",
+      "printedId": "182",
+      "name": "Amnesia Haze",
+      "types": [
+        "tropical",
+        "forest"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Astral Mist-Oracle",
+      "printedLineage": "South Asian x Jamaican Landrace",
+      "printedBreeder": "Soma Seeds",
+      "atk": 2400,
+      "def": 2000,
+      "ability": "Mind Fog",
+      "trigger": "Awaken",
+      "effect": "Target 1 opponent strain; it cannot attack next turn.",
+      "legacyNameMatches": [
+        {
+          "id": "S152",
+          "name": "Amnesia Haze",
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "priorAppearanceMatches": [
+        {
+          "source": "4523",
+          "id": "065",
+          "name": "Amnesia Haze"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024547-4",
+      "sourceSheet": "1000024547.jpg",
+      "slot": 4,
+      "row": 2,
+      "column": 1,
+      "artwork": "cards/1000024547-4.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "183",
+      "printedId": "183",
+      "name": "Blueberry",
+      "types": [
+        "berry",
+        "earth"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Indigo Forest-Spirit",
+      "printedLineage": "Purple Thai x Thai",
+      "printedBreeder": "DJ Short",
+      "atk": 2200,
+      "def": 2300,
+      "ability": "Berry Harvest",
+      "trigger": "Awaken",
+      "effect": "Add 1 Berry strain from your deck to hand.",
+      "legacyNameMatches": [
+        {
+          "id": "S103",
+          "name": "Blueberry",
+          "atk": 1800,
+          "def": 2200
+        }
+      ],
+      "priorAppearanceMatches": [
+        {
+          "source": "4520,4521",
+          "id": "030",
+          "name": "Blueberry"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024547-5",
+      "sourceSheet": "1000024547.jpg",
+      "slot": 5,
+      "row": 2,
+      "column": 2,
+      "artwork": "cards/1000024547-5.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "184",
+      "printedId": "184",
+      "name": "Cheese (Exodus)",
+      "types": [
+        "earth",
+        "gas"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Pungent Abbey-Gargoyle",
+      "printedLineage": "Skunk #1 Phenotype",
+      "printedBreeder": "Exodus Collective",
+      "atk": 2300,
+      "def": 2400,
+      "ability": "Skunk Roar",
+      "trigger": "Guard",
+      "effect": "Opposing attacking strains lose 300 ATK.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024547-6",
+      "sourceSheet": "1000024547.jpg",
+      "slot": 6,
+      "row": 2,
+      "column": 3,
+      "artwork": "cards/1000024547-6.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "185",
+      "printedId": "185",
+      "name": "NYC Diesel",
+      "types": [
+        "gas",
+        "tropical"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Metropolis Fuel-Golem",
+      "printedLineage": "Sour Diesel x Afghani / Hawaiian",
+      "printedBreeder": "Soma Seeds",
+      "atk": 2500,
+      "def": 2000,
+      "ability": "Turbo Surge",
+      "trigger": "Strike",
+      "effect": "Inflict 300 piercing LP damage.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024547-7",
+      "sourceSheet": "1000024547.jpg",
+      "slot": 7,
+      "row": 3,
+      "column": 1,
+      "artwork": "cards/1000024547-7.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "186",
+      "printedId": "186",
+      "name": "LA Confidential",
+      "types": [
+        "earth",
+        "forest"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Shadow-Canyon Panther",
+      "printedLineage": "OG LA Affie x Afghani",
+      "printedBreeder": "DNA Genetics",
+      "atk": 2200,
+      "def": 2500,
+      "ability": "Stealth Prowl",
+      "trigger": "Guard",
+      "effect": "Cannot be targeted by opponent's Magic cards.",
+      "legacyNameMatches": [
+        {
+          "id": "S118",
+          "name": "LA Confidential",
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024547-8",
+      "sourceSheet": "1000024547.jpg",
+      "slot": 8,
+      "row": 3,
+      "column": 2,
+      "artwork": "cards/1000024547-8.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "187",
+      "printedId": "187",
+      "name": "Tangie",
+      "types": [
+        "tropical",
+        "sweet"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Sunburst Citrus-Phoenix",
+      "printedLineage": "California Orange x Skunk #1",
+      "printedBreeder": "DNA Genetics",
+      "atk": 2400,
+      "def": 2000,
+      "ability": "Solar Flare",
+      "trigger": "Strike",
+      "effect": "Gain 300 ATK for each Tropical strain you control.",
+      "legacyNameMatches": [
+        {
+          "id": "S128",
+          "name": "Tangie",
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "priorAppearanceMatches": [
+        {
+          "source": "4520,4521",
+          "id": "026",
+          "name": "Tangie"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024547-9",
+      "sourceSheet": "1000024547.jpg",
+      "slot": 9,
+      "row": 3,
+      "column": 3,
+      "artwork": "cards/1000024547-9.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "188",
+      "printedId": "188",
+      "name": "Chocolope",
+      "types": [
+        "sweet",
+        "tropical"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Cacao Jungle-Jaguar",
+      "printedLineage": "OG Chocolate Thai x Cannalope Haze",
+      "printedBreeder": "DNA Genetics",
+      "atk": 2400,
+      "def": 2100,
+      "ability": "Jungle Sprint",
+      "trigger": "Awaken",
+      "effect": "Draw 1 card and restore 300 LP.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024548-1",
+      "sourceSheet": "1000024548.jpg",
+      "slot": 1,
+      "row": 1,
+      "column": 1,
+      "artwork": "cards/1000024548-1.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "189",
+      "printedId": "189",
+      "name": "Cherry Pie",
+      "types": [
+        "berry",
+        "sweet"
+      ],
+      "printedGeneration": "F1 Reg",
+      "printedCharacter": "Ruby Orchard-Griffin",
+      "printedLineage": "Granddaddy Purple x Durban Poison",
+      "printedBreeder": "Cookie Fam / Pieguy",
+      "atk": 2300,
+      "def": 2200,
+      "ability": "Cherry Burst",
+      "trigger": "Strike",
+      "effect": "Gain 300 ATK when attacking an opponent strain with lower DEF.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [
+        {
+          "source": "4528",
+          "id": "129",
+          "name": "Cherry Pie"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024548-2",
+      "sourceSheet": "1000024548.jpg",
+      "slot": 2,
+      "row": 1,
+      "column": 2,
+      "artwork": "cards/1000024548-2.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "190",
+      "printedId": "190",
+      "name": "Do-Si-Dos",
+      "types": [
+        "sweet",
+        "earth"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Moonlit Cookie-Sphinx",
+      "printedLineage": "OGKB x Face Off OG",
+      "printedBreeder": "Archive Seed Bank",
+      "atk": 2500,
+      "def": 2300,
+      "ability": "Moonlit Guard",
+      "trigger": "Guard",
+      "effect": "Prevent an opposing strain from attacking during its next turn.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [
+        {
+          "source": "4523",
+          "id": "062",
+          "name": "Dosidos"
+        },
+        {
+          "source": "4528",
+          "id": "130",
+          "name": "Do-Si-Dos"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024548-3",
+      "sourceSheet": "1000024548.jpg",
+      "slot": 3,
+      "row": 1,
+      "column": 3,
+      "artwork": "cards/1000024548-3.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "191",
+      "printedId": "191",
+      "name": "Skywalker OG",
+      "types": [
+        "gas",
+        "frost"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Starlight-Saber Knight",
+      "printedLineage": "Skywalker x OG Kush",
+      "printedBreeder": "Reserva Privada",
+      "atk": 2500,
+      "def": 2200,
+      "ability": "Starlight Slash",
+      "trigger": "Strike",
+      "effect": "Negate target defending strain's Guard abilities.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [
+        {
+          "source": "4527",
+          "id": "098",
+          "name": "Skywalker OG"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024548-4",
+      "sourceSheet": "1000024548.jpg",
+      "slot": 4,
+      "row": 2,
+      "column": 1,
+      "artwork": "cards/1000024548-4.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "192",
+      "printedId": "192",
+      "name": "Bruce Banner #3",
+      "types": [
+        "gas",
+        "forest"
+      ],
+      "printedGeneration": "Clone",
+      "printedCharacter": "Gamma-Hulk Titan",
+      "printedLineage": "OG Kush x Strawberry Diesel",
+      "printedBreeder": "Dark Horse Genetics",
+      "atk": 2800,
+      "def": 2000,
+      "ability": "Gamma Smash",
+      "trigger": "Strike",
+      "effect": "Inflict 500 piercing LP damage to your opponent.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024548-5",
+      "sourceSheet": "1000024548.jpg",
+      "slot": 5,
+      "row": 2,
+      "column": 2,
+      "artwork": "cards/1000024548-5.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "193",
+      "printedId": "193",
+      "name": "Hindu Kush",
+      "types": [
+        "earth",
+        "frost"
+      ],
+      "printedGeneration": "IBL Landrace",
+      "printedCharacter": "Himalayan Stone-Giant",
+      "printedLineage": "Pure Mountain Landrace - Afghanistan / Pakistan",
+      "printedBreeder": "Hindu Kush IBL",
+      "atk": 2100,
+      "def": 2700,
+      "ability": "Mountain Fortress",
+      "trigger": "Guard",
+      "effect": "All Earth strains you control gain +400 DEF.",
+      "legacyNameMatches": [
+        {
+          "id": "S31",
+          "name": "Hindu Kush",
+          "atk": 1900,
+          "def": 2100
+        }
+      ],
+      "priorAppearanceMatches": [
+        {
+          "source": "4522",
+          "id": "046",
+          "name": "Hindu Kush"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024548-6",
+      "sourceSheet": "1000024548.jpg",
+      "slot": 6,
+      "row": 2,
+      "column": 3,
+      "artwork": "cards/1000024548-6.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "194",
+      "printedId": "194",
+      "name": "Durban Poison",
+      "types": [
+        "forest",
+        "sweet"
+      ],
+      "printedGeneration": "IBL Landrace",
+      "printedCharacter": "Savannah Sun-Cheetah",
+      "printedLineage": "Pure South African Landrace - Durban",
+      "printedBreeder": "South African IBL",
+      "atk": 2500,
+      "def": 1900,
+      "ability": "Savannah Dash",
+      "trigger": "Strike",
+      "effect": "Gain 300 ATK when attacking directly.",
+      "legacyNameMatches": [
+        {
+          "id": "S122",
+          "name": "Durban Poison",
+          "atk": 2300,
+          "def": 1700
+        }
+      ],
+      "priorAppearanceMatches": [
+        {
+          "source": "4522",
+          "id": "051",
+          "name": "Durban Poison"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024548-7",
+      "sourceSheet": "1000024548.jpg",
+      "slot": 7,
+      "row": 3,
+      "column": 1,
+      "artwork": "cards/1000024548-7.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "195",
+      "printedId": "195",
+      "name": "Afghani #1",
+      "types": [
+        "earth",
+        "gas"
+      ],
+      "printedGeneration": "IBL Landrace",
+      "printedCharacter": "Iron-Citadel Guardian",
+      "printedLineage": "Pure Afghan Landrace - Sensi Seedbank",
+      "printedBreeder": "Afghan IBL",
+      "atk": 2000,
+      "def": 2700,
+      "ability": "Iron Bastion",
+      "trigger": "Guard",
+      "effect": "Reduce incoming combat LP damage to 0 once per turn.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [
+        {
+          "source": "4522",
+          "id": "048",
+          "name": "Afghani #1"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024548-8",
+      "sourceSheet": "1000024548.jpg",
+      "slot": 8,
+      "row": 3,
+      "column": 2,
+      "artwork": "cards/1000024548-8.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "196",
+      "printedId": "196",
+      "name": "Lamb's Bread",
+      "types": [
+        "tropical",
+        "forest"
+      ],
+      "printedGeneration": "IBL Landrace",
+      "printedCharacter": "Emerald Lion-Sovereign",
+      "printedLineage": "Pure Jamaican Landrace",
+      "printedBreeder": "Jamaican IBL",
+      "atk": 2400,
+      "def": 2100,
+      "ability": "Sovereign Roar",
+      "trigger": "Awaken",
+      "effect": "Search your deck for 1 Tropical or Forest Environment card.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024548-9",
+      "sourceSheet": "1000024548.jpg",
+      "slot": 9,
+      "row": 3,
+      "column": 3,
+      "artwork": "cards/1000024548-9.png",
+      "status": "intake_not_playable",
+      "category": "strain",
+      "candidateId": "197",
+      "printedId": "197",
+      "name": "Malawi Gold",
+      "types": [
+        "tropical",
+        "earth"
+      ],
+      "printedGeneration": "IBL Landrace",
+      "printedCharacter": "Golden Rift-Wyvern",
+      "printedLineage": "Pure Malawian Landrace - East Africa",
+      "printedBreeder": "Malawi IBL",
+      "atk": 2500,
+      "def": 2000,
+      "ability": "Golden Flare",
+      "trigger": "Strike",
+      "effect": "Gain 400 ATK if a Tropical Environment is active.",
+      "legacyNameMatches": [],
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024539-1",
+      "sourceSheet": "1000024539.jpg",
+      "slot": 1,
+      "row": 1,
+      "column": 1,
+      "artwork": "cards/1000024539-1.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-061",
+      "printedId": "MAG-061",
+      "name": "Spore Harvest",
+      "effect": "Draw 1 card if you control a Fungal or Berry strain.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": [
+        "Noncanonical filter or level system requires review."
+      ]
+    },
+    {
+      "appearanceId": "1000024539-2",
+      "sourceSheet": "1000024539.jpg",
+      "slot": 2,
+      "row": 1,
+      "column": 2,
+      "artwork": "cards/1000024539-2.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-062",
+      "printedId": "MAG-062",
+      "name": "Solar Catalyst",
+      "effect": "Target 1 Solar strain you control; it gains +400 ATK until end of turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": [
+        "Noncanonical filter or level system requires review."
+      ]
+    },
+    {
+      "appearanceId": "1000024539-3",
+      "sourceSheet": "1000024539.jpg",
+      "slot": 3,
+      "row": 1,
+      "column": 3,
+      "artwork": "cards/1000024539-3.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-063",
+      "printedId": "MAG-063",
+      "name": "Hydroponic Surge",
+      "effect": "All Tropical and Forest strains you control gain +200 DEF until end of turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024539-4",
+      "sourceSheet": "1000024539.jpg",
+      "slot": 4,
+      "row": 2,
+      "column": 1,
+      "artwork": "cards/1000024539-4.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-064",
+      "printedId": "MAG-064",
+      "name": "Distillation Pulse",
+      "effect": "Target 1 card in your opponent's discard pile; banish it.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": [
+        "Banish zone and ownership semantics require review."
+      ]
+    },
+    {
+      "appearanceId": "1000024539-5",
+      "sourceSheet": "1000024539.jpg",
+      "slot": 5,
+      "row": 2,
+      "column": 2,
+      "artwork": "cards/1000024539-5.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-065",
+      "printedId": "MAG-065",
+      "name": "Ember Bloom",
+      "effect": "Destroy 1 Gas strain you control; inflict 400 damage to your opponent.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024539-6",
+      "sourceSheet": "1000024539.jpg",
+      "slot": 6,
+      "row": 2,
+      "column": 3,
+      "artwork": "cards/1000024539-6.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-066",
+      "printedId": "MAG-066",
+      "name": "Deep Mycelium",
+      "effect": "Search your deck for 1 Earth or Fungal strain and add it to your hand.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": [
+        "Noncanonical filter or level system requires review."
+      ]
+    },
+    {
+      "appearanceId": "1000024539-7",
+      "sourceSheet": "1000024539.jpg",
+      "slot": 7,
+      "row": 3,
+      "column": 1,
+      "artwork": "cards/1000024539-7.png",
+      "status": "intake_not_playable",
+      "category": "trap",
+      "candidateId": "TRP-040",
+      "printedId": "TRP-040",
+      "name": "Briar Barrier",
+      "effect": "When an opponent declares an attack: Negate the attack and gain 300 LP.",
+      "priorAppearanceMatches": [
+        {
+          "source": "4519",
+          "id": "TRP-040",
+          "name": "Sugar Rush Rebound"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024539-8",
+      "sourceSheet": "1000024539.jpg",
+      "slot": 8,
+      "row": 3,
+      "column": 2,
+      "artwork": "cards/1000024539-8.png",
+      "status": "intake_not_playable",
+      "category": "trap",
+      "candidateId": "TRP-041",
+      "printedId": "TRP-041",
+      "name": "Frost Snare",
+      "effect": "When an opponent Special Summons a strain: Switch it to Defense mode.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024539-9",
+      "sourceSheet": "1000024539.jpg",
+      "slot": 9,
+      "row": 3,
+      "column": 3,
+      "artwork": "cards/1000024539-9.png",
+      "status": "intake_not_playable",
+      "category": "trap",
+      "candidateId": "TRP-042",
+      "printedId": "TRP-042",
+      "name": "Toxic Vapor",
+      "effect": "When an opponent activates a Magic card: Negate the activation.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024540-1",
+      "sourceSheet": "1000024540.jpg",
+      "slot": 1,
+      "row": 1,
+      "column": 1,
+      "artwork": "cards/1000024540-1.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-067",
+      "printedId": "MAG-067",
+      "name": "Nectar Infusion",
+      "effect": "Target 1 Sweet strain you control; gain 500 LP.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024540-2",
+      "sourceSheet": "1000024540.jpg",
+      "slot": 2,
+      "row": 1,
+      "column": 2,
+      "artwork": "cards/1000024540-2.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-068",
+      "printedId": "MAG-068",
+      "name": "Basalt Shield",
+      "effect": "All Earth strains you control gain +300 DEF until end of turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024540-3",
+      "sourceSheet": "1000024540.jpg",
+      "slot": 3,
+      "row": 1,
+      "column": 3,
+      "artwork": "cards/1000024540-3.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-069",
+      "printedId": "MAG-069",
+      "name": "Monsoon Bloom",
+      "effect": "Special Summon 1 Level 3 or lower Tropical strain from your hand.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": [
+        "Noncanonical filter or level system requires review."
+      ]
+    },
+    {
+      "appearanceId": "1000024540-4",
+      "sourceSheet": "1000024540.jpg",
+      "slot": 4,
+      "row": 2,
+      "column": 1,
+      "artwork": "cards/1000024540-4.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-070",
+      "printedId": "MAG-070",
+      "name": "Spore Resonance",
+      "effect": "All Fungal strains you control gain +250 ATK until end of turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": [
+        "Noncanonical filter or level system requires review."
+      ]
+    },
+    {
+      "appearanceId": "1000024540-5",
+      "sourceSheet": "1000024540.jpg",
+      "slot": 5,
+      "row": 2,
+      "column": 2,
+      "artwork": "cards/1000024540-5.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-071",
+      "printedId": "MAG-071",
+      "name": "Solar Flare Burst",
+      "effect": "Destroy 1 opponent strain with 1200 or less ATK.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024540-6",
+      "sourceSheet": "1000024540.jpg",
+      "slot": 6,
+      "row": 2,
+      "column": 3,
+      "artwork": "cards/1000024540-6.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-072",
+      "printedId": "MAG-072",
+      "name": "Genetic Splice",
+      "effect": "Target 1 strain you control; it gains +300 ATK and +300 DEF this turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024540-7",
+      "sourceSheet": "1000024540.jpg",
+      "slot": 7,
+      "row": 3,
+      "column": 1,
+      "artwork": "cards/1000024540-7.png",
+      "status": "intake_not_playable",
+      "category": "trap",
+      "candidateId": "TRP-043",
+      "printedId": "TRP-043",
+      "name": "Thorn Trap",
+      "effect": "When an opponent declares an attack: Inflict 300 damage to your opponent.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024540-8",
+      "sourceSheet": "1000024540.jpg",
+      "slot": 8,
+      "row": 3,
+      "column": 2,
+      "artwork": "cards/1000024540-8.png",
+      "status": "intake_not_playable",
+      "category": "trap",
+      "candidateId": "TRP-044",
+      "printedId": "TRP-044",
+      "name": "Glacial Lock",
+      "effect": "When your opponent summons a strain: It cannot change position this turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024540-9",
+      "sourceSheet": "1000024540.jpg",
+      "slot": 9,
+      "row": 3,
+      "column": 3,
+      "artwork": "cards/1000024540-9.png",
+      "status": "intake_not_playable",
+      "category": "trap",
+      "candidateId": "TRP-045",
+      "printedId": "TRP-045",
+      "name": "Acid Mist Trap",
+      "effect": "When an opponent activates a Trap card: Destroy 1 Magic or Trap card they control.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024541-1",
+      "sourceSheet": "1000024541.jpg",
+      "slot": 1,
+      "row": 1,
+      "column": 1,
+      "artwork": "cards/1000024541-1.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-073",
+      "printedId": "MAG-073",
+      "name": "Berry Surge",
+      "effect": "All Berry strains you control gain +250 ATK until end of turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024541-2",
+      "sourceSheet": "1000024541.jpg",
+      "slot": 2,
+      "row": 1,
+      "column": 2,
+      "artwork": "cards/1000024541-2.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-074",
+      "printedId": "MAG-074",
+      "name": "Thermal Surge",
+      "effect": "Target 1 Gas strain you control; it gains +400 ATK until end of turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024541-3",
+      "sourceSheet": "1000024541.jpg",
+      "slot": 3,
+      "row": 1,
+      "column": 3,
+      "artwork": "cards/1000024541-3.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-075",
+      "printedId": "MAG-075",
+      "name": "Root Sanctuary",
+      "effect": "Target 1 Forest strain you control; it cannot be destroyed by card effects this turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024541-4",
+      "sourceSheet": "1000024541.jpg",
+      "slot": 4,
+      "row": 2,
+      "column": 1,
+      "artwork": "cards/1000024541-4.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-076",
+      "printedId": "MAG-076",
+      "name": "Prism Refraction",
+      "effect": "Draw 1 card, then discard 1 card.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024541-5",
+      "sourceSheet": "1000024541.jpg",
+      "slot": 5,
+      "row": 2,
+      "column": 2,
+      "artwork": "cards/1000024541-5.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-077",
+      "printedId": "MAG-077",
+      "name": "Spore Overgrowth",
+      "effect": "Special Summon 1 Level 4 or lower Earth or Fungal strain from your hand.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": [
+        "Noncanonical filter or level system requires review."
+      ]
+    },
+    {
+      "appearanceId": "1000024541-6",
+      "sourceSheet": "1000024541.jpg",
+      "slot": 6,
+      "row": 2,
+      "column": 3,
+      "artwork": "cards/1000024541-6.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-078",
+      "printedId": "MAG-078",
+      "name": "Nectar Concentrate",
+      "effect": "Target 1 Sweet or Berry strain you control; it gains +300 ATK this turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024541-7",
+      "sourceSheet": "1000024541.jpg",
+      "slot": 7,
+      "row": 3,
+      "column": 1,
+      "artwork": "cards/1000024541-7.png",
+      "status": "intake_not_playable",
+      "category": "trap",
+      "candidateId": "TRP-046",
+      "printedId": "TRP-046",
+      "name": "Bramble Snare",
+      "effect": "When an opponent declares a direct attack: Negate the attack.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024541-8",
+      "sourceSheet": "1000024541.jpg",
+      "slot": 8,
+      "row": 3,
+      "column": 2,
+      "artwork": "cards/1000024541-8.png",
+      "status": "intake_not_playable",
+      "category": "trap",
+      "candidateId": "TRP-047",
+      "printedId": "TRP-047",
+      "name": "Cryo Prison",
+      "effect": "Target 1 opponent strain; reduce its ATK by 500 until end of turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": [
+        "Activation window undefined."
+      ]
+    },
+    {
+      "appearanceId": "1000024541-9",
+      "sourceSheet": "1000024541.jpg",
+      "slot": 9,
+      "row": 3,
+      "column": 3,
+      "artwork": "cards/1000024541-9.png",
+      "status": "intake_not_playable",
+      "category": "trap",
+      "candidateId": "TRP-048",
+      "printedId": "TRP-048",
+      "name": "Venom Spore Trap",
+      "effect": "When a strain you control is destroyed: Inflict 300 damage to your opponent.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024542-1",
+      "sourceSheet": "1000024542.jpg",
+      "slot": 1,
+      "row": 1,
+      "column": 1,
+      "artwork": "cards/1000024542-1.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-079",
+      "printedId": "MAG-079",
+      "name": "Solar Harvest",
+      "effect": "Search your deck for 1 Solar strain and add it to your hand.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": [
+        "Noncanonical filter or level system requires review."
+      ]
+    },
+    {
+      "appearanceId": "1000024542-2",
+      "sourceSheet": "1000024542.jpg",
+      "slot": 2,
+      "row": 1,
+      "column": 2,
+      "artwork": "cards/1000024542-2.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-080",
+      "printedId": "MAG-080",
+      "name": "Vapor Infusion",
+      "effect": "Target 1 Gas strain you control; it cannot be destroyed by battle this turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024542-3",
+      "sourceSheet": "1000024542.jpg",
+      "slot": 3,
+      "row": 1,
+      "column": 3,
+      "artwork": "cards/1000024542-3.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-081",
+      "printedId": "MAG-081",
+      "name": "Tropical Canopy",
+      "effect": "All Tropical strains you control gain +250 ATK until end of turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024542-4",
+      "sourceSheet": "1000024542.jpg",
+      "slot": 4,
+      "row": 2,
+      "column": 1,
+      "artwork": "cards/1000024542-4.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-082",
+      "printedId": "MAG-082",
+      "name": "Mycelial Bloom",
+      "effect": "Target 1 Fungal strain you control; gain 400 LP.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": [
+        "Noncanonical filter or level system requires review."
+      ]
+    },
+    {
+      "appearanceId": "1000024542-5",
+      "sourceSheet": "1000024542.jpg",
+      "slot": 5,
+      "row": 2,
+      "column": 2,
+      "artwork": "cards/1000024542-5.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-083",
+      "printedId": "MAG-083",
+      "name": "Earth Crest",
+      "effect": "Target 1 Earth strain you control; it gains +400 DEF until end of turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024542-6",
+      "sourceSheet": "1000024542.jpg",
+      "slot": 6,
+      "row": 2,
+      "column": 3,
+      "artwork": "cards/1000024542-6.png",
+      "status": "intake_not_playable",
+      "category": "magic",
+      "candidateId": "MAG-084",
+      "printedId": "MAG-084",
+      "name": "Essence Extraction",
+      "effect": "Target 1 card in your discard pile; shuffle it into your deck and draw 1 card.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024542-7",
+      "sourceSheet": "1000024542.jpg",
+      "slot": 7,
+      "row": 3,
+      "column": 1,
+      "artwork": "cards/1000024542-7.png",
+      "status": "intake_not_playable",
+      "category": "trap",
+      "candidateId": "TRP-049",
+      "printedId": "TRP-049",
+      "name": "Thorn Ambush",
+      "effect": "When an opponent declares an attack: Destroy the attacking strain if its ATK is 1200 or less.",
+      "priorAppearanceMatches": [
+        {
+          "source": "4511",
+          "id": "TRP-021",
+          "name": "Thorn Ambush"
+        }
+      ],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024542-8",
+      "sourceSheet": "1000024542.jpg",
+      "slot": 8,
+      "row": 3,
+      "column": 2,
+      "artwork": "cards/1000024542-8.png",
+      "status": "intake_not_playable",
+      "category": "trap",
+      "candidateId": "TRP-050",
+      "printedId": "TRP-050",
+      "name": "Frost Blast",
+      "effect": "When your opponent Special Summons a strain: Reduce its ATK by 400 this turn.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    },
+    {
+      "appearanceId": "1000024542-9",
+      "sourceSheet": "1000024542.jpg",
+      "slot": 9,
+      "row": 3,
+      "column": 3,
+      "artwork": "cards/1000024542-9.png",
+      "status": "intake_not_playable",
+      "category": "trap",
+      "candidateId": "TRP-051",
+      "printedId": "TRP-051",
+      "name": "Toxic Barrier",
+      "effect": "When an opponent activates a Magic or Trap card: Inflict 300 damage to your opponent.",
+      "priorAppearanceMatches": [],
+      "reviewNotes": []
+    }
+  ],
+  "reviewNotes": [
+    "Manual transcription with obvious rendering typos normalized; original artwork remains authoritative. Breeder, generation and lineage are printed claims, not independently verified facts.",
+    "Strain badges do not use the seven exact approved emblems; require canonical layout reconciliation.",
+    "Sativa, Solar, Fungal, levels, timing and piercing effects require formal rules review.",
+    "No gameplay IDs allocated; candidate collector IDs are not canonical. Earlier PR #23 and PR #22 include alternate appearances and conflicting printed IDs.",
+    "Image binaries pending; no release until assets and rules pass verification."
+  ]
+}
