@@ -1,0 +1,350 @@
+{
+  "source": "PR #22",
+  "ref": "10d50d0fe937fc56bf08f4c58af803f1ff2979be",
+  "path": "catalog/intake/2026-12-13-magic-trap/manifest.json",
+  "externalCount": 45,
+  "exactPrintedIdCollisions": [
+    {
+      "printedId": "MAG-032",
+      "externalName": "Nitrogen Surge",
+      "sourceConcepts": [
+        {
+          "slot": "4516-02",
+          "name": "Berry Harvest"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-033",
+      "externalName": "Photosynthetic Booster",
+      "sourceConcepts": [
+        {
+          "slot": "4516-03",
+          "name": "Caramelize"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-034",
+      "externalName": "Enzyme Catalyst",
+      "sourceConcepts": [
+        {
+          "slot": "4516-04",
+          "name": "Octane Boost"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-035",
+      "externalName": "Spore Dispersal",
+      "sourceConcepts": [
+        {
+          "slot": "4516-05",
+          "name": "Glacial Infusion"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-036",
+      "externalName": "Genetic Resequence",
+      "sourceConcepts": [
+        {
+          "slot": "4517-01",
+          "name": "Terpene Distillate"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-025",
+      "externalName": "Bramble Barrier",
+      "sourceConcepts": [
+        {
+          "slot": "4516-06",
+          "name": "Quicksand Pit"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-026",
+      "externalName": "Venomous Miasma",
+      "sourceConcepts": [
+        {
+          "slot": "4516-07",
+          "name": "Canopy Snare"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-027",
+      "externalName": "Deep Root Trap",
+      "sourceConcepts": [
+        {
+          "slot": "4516-08",
+          "name": "Sugar Crash"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-037",
+      "externalName": "Sapphire Resin",
+      "sourceConcepts": [
+        {
+          "slot": "4517-02",
+          "name": "Canopy Overgrowth"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-038",
+      "externalName": "Wildfire Bloom",
+      "sourceConcepts": [
+        {
+          "slot": "4517-03",
+          "name": "Tectonic Shift"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-039",
+      "externalName": "Solar Prism",
+      "sourceConcepts": [
+        {
+          "slot": "4517-04",
+          "name": "Monsoon Surge"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-040",
+      "externalName": "Fungal Symbiosis",
+      "sourceConcepts": [
+        {
+          "slot": "4517-05",
+          "name": "Crystal Synergy"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-041",
+      "externalName": "Thermal Distiller",
+      "sourceConcepts": [
+        {
+          "slot": "4518-01",
+          "name": "Mycorrhizal Web"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-042",
+      "externalName": "Ember Spore",
+      "sourceConcepts": [
+        {
+          "slot": "4518-02",
+          "name": "Liquid Nitrogen"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-028",
+      "externalName": "Briar Snare",
+      "sourceConcepts": [
+        {
+          "slot": "4516-09",
+          "name": "Backfire Blast"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-029",
+      "externalName": "Cryo Shatter",
+      "sourceConcepts": [
+        {
+          "slot": "4517-06",
+          "name": "Frost Shatter"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-030",
+      "externalName": "Toxic Spore Trap",
+      "sourceConcepts": [
+        {
+          "slot": "4517-07",
+          "name": "Fumes Ignition"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-043",
+      "externalName": "Nectar Overload",
+      "sourceConcepts": [
+        {
+          "slot": "4518-03",
+          "name": "Sour Catalyst"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-044",
+      "externalName": "Subterranean Mycelium",
+      "sourceConcepts": [
+        {
+          "slot": "4518-04",
+          "name": "High Octane Refinery"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-045",
+      "externalName": "Glacial Pulse",
+      "sourceConcepts": [
+        {
+          "slot": "4518-05",
+          "name": "Sunset Pollination"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-046",
+      "externalName": "Chlorophyll Surge",
+      "sourceConcepts": [
+        {
+          "slot": "4519-01",
+          "name": "Bio-Dome Overgrowth"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-047",
+      "externalName": "Vapor Condensate",
+      "sourceConcepts": [
+        {
+          "slot": "4519-02",
+          "name": "Crystal Solvent"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-048",
+      "externalName": "Solar Flare Pulse",
+      "sourceConcepts": [
+        {
+          "slot": "4519-03",
+          "name": "Solar Flare Infusion"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-031",
+      "externalName": "Thorn Wall",
+      "sourceConcepts": [
+        {
+          "slot": "4517-08",
+          "name": "Venomous Thorns"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-032",
+      "externalName": "Frost Prison",
+      "sourceConcepts": [
+        {
+          "slot": "4517-09",
+          "name": "Static Backlash"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-033",
+      "externalName": "Acid Corrosion",
+      "sourceConcepts": [
+        {
+          "slot": "4518-06",
+          "name": "Resin Overload"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-049",
+      "externalName": "Berry Extract",
+      "sourceConcepts": [
+        {
+          "slot": "4519-04",
+          "name": "Sweet Nectar Rejuvenation"
+        }
+      ]
+    },
+    {
+      "printedId": "MAG-050",
+      "externalName": "Magma Core",
+      "sourceConcepts": [
+        {
+          "slot": "4519-05",
+          "name": "Apex Hybridization"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-034",
+      "externalName": "Root Lock",
+      "sourceConcepts": [
+        {
+          "slot": "4518-07",
+          "name": "Blackout Spores"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-035",
+      "externalName": "Blizzard Gust",
+      "sourceConcepts": [
+        {
+          "slot": "4518-08",
+          "name": "Subzero Snare"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-036",
+      "externalName": "Venom Barrier",
+      "sourceConcepts": [
+        {
+          "slot": "4518-09",
+          "name": "Combustion Trap"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-037",
+      "externalName": "Bramble Ambush",
+      "sourceConcepts": [
+        {
+          "slot": "4519-06",
+          "name": "Glacial Lockdown"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-038",
+      "externalName": "Permafrost Trap",
+      "sourceConcepts": [
+        {
+          "slot": "4519-07",
+          "name": "Toxic Spore Burst"
+        }
+      ]
+    },
+    {
+      "printedId": "TRP-039",
+      "externalName": "Spore Contagion",
+      "sourceConcepts": [
+        {
+          "slot": "4519-08",
+          "name": "Ignition Overload"
+        }
+      ]
+    }
+  ],
+  "status": "review_only",
+  "note": "Exact printed ID comparison only; ambiguous printed labels not normalized. Never allocate or merge gameplay IDs from this report."
+}
