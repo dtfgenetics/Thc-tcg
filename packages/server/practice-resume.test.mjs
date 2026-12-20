@@ -118,8 +118,10 @@ test('reaction queue is LIFO, concealed identities remain concealed and pass is 
  c.get('hand').children[0].events.click();
  assert.equal(c.get('actions').children.length,1);
  assert.equal(c.get('passPriority').disabled,false);
+ c.get('passPriority').focus();
  await c.get('passPriority').events.click();
  assert.equal(c.requests.filter(([url])=>url==='/api/action').length,1);
+ assert.equal(c.getFocus().textContent,'End turn');
 });
 
 test('chronicle and die face use only the server-projected result',async()=>{
@@ -139,8 +141,10 @@ test('optional coach uses a legal action, never auto-plays and retains server pr
  assert.equal(c.requests.filter(([u])=>u==='/api/action').length,0);
  c.get('guideToggle').events.click();assert.equal(c.get('guideBody').hidden,true);
  c.get('guideToggle').events.click();assert.equal(c.get('guideBody').hidden,false);
+ c.get('trainingMove').focus();
  await c.get('trainingMove').events.click();
  assert.equal(c.requests.filter(([u])=>u==='/api/action').length,1);
+ assert.equal(c.getFocus(),c.get('trainingMove'));
  assert.match(c.get('trainingCount').textContent,/2 \/ 10/);
 });
 test('coach never suggests conceding and does not invent a move',async()=>{
@@ -167,8 +171,10 @@ test('attack planner highlights only legal targets, keeps hidden stats private, 
  assert.equal(c.get('enemyField').children[0]['data-chosen-target'],'true');
  assert.match(c.get('attackComparison').children[1].textContent,/stats unavailable/);
  assert.equal(c.payloads.length,0);
+ c.get('confirmAttack').focus();
  await c.get('confirmAttack').events.click();
  assert.deepEqual(c.payloads,[{matchId:'test-match',expectedVersion:13,action:attack}]);
+ assert.equal(c.getFocus().textContent,'End turn');
  assert.equal(c.get('attackPlanner').hidden,true);
  assert.equal(c.get('enemyDelta').textContent,'−1800 LP · last exchange');
  assert.equal(c.get('enemyDelta')['data-change'],'loss');
@@ -216,4 +222,26 @@ test('starting another match does not steal focus from someone editing settings 
  await request;
  assert.equal(c.getFocus(),c.get('difficulty'));
  assert.equal(c.get('nextDuel').hidden,true);
+});
+
+test('a contextual move reaching the result does not leave focus on a hidden coach button',async()=>{
+ const initial={...ACTIVE,actions:[{kind:'advance'}]};
+ const terminal={...ACTIVE,view:{...ACTIVE.view,result:'Victory'},actions:[],botActions:0};
+ const c=await load({hash:'#'+'e'.repeat(64),active:initial,onAction:async()=>terminal});
+ const button=c.get('trainingMove');button.focus();
+ await button.events.click();
+ assert.equal(button.hidden,true);
+ assert.equal(c.getFocus(),c.get('result'));
+});
+
+test('a contextual move never steals focus after the player moves to a different control',async()=>{
+ let finish;
+ const waiting=new Promise(resolve=>{finish=resolve;});
+ const c=await load({hash:'#'+'e'.repeat(64),active:ACTIVE,onAction:()=>waiting});
+ c.get('trainingMove').focus();
+ const pending=c.get('trainingMove').events.click();
+ c.get('guideToggle').focus();
+ finish({...ACTIVE,view:{...ACTIVE.view,version:14},botActions:0});
+ await pending;
+ assert.equal(c.getFocus(),c.get('guideToggle'));
 });

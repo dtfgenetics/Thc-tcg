@@ -183,13 +183,33 @@ function renderActions(v){
   (replacement?.[0]??$(v.result?'result':'priority')).focus();
  }
 }
+function restoreContextFocus(control,resolved){
+ const v=s.view;
+ if(v.result){$('result').focus();return;}
+ if(!resolved&&!control.hidden&&!control.disabled){control.focus();return;}
+ if(v.pending&&!$('passPriority').disabled){$('passPriority').focus();return;}
+ const coach=$('trainingMove');
+ if(control===coach&&guideVisible&&!coach.hidden&&!coach.disabled){coach.focus();return;}
+ const next=[...actionButtons].find(([,a])=>a.kind!=='concede');
+ (next?.[0]??$('priority')).focus();
+}
 async function play(action){if(busy||!s?.actions.includes(action))return;if(action.kind==='concede'&&!confirm('Concede this match?'))return;
+ const active=document.activeElement;
+ const contextual=[ $('confirmAttack'),$('passPriority'),$('trainingMove') ].find(b=>b===active);
+ let resolved=false;
  busy=true;
  // Keep the focused button mounted while waiting. The busy guard prevents
  // repeated submissions even though native focus stays on the control.
  $('actions').setAttribute('aria-busy','true');
  for(const b of actionButtons.keys())b.setAttribute('aria-disabled','true');$('passPriority').disabled=true;$('trainingMove').disabled=true;$('confirmAttack').disabled=true;for(const b of $('attackTargets').children)b.disabled=true;
- try{const before=s.view;s=await api('/api/action',{matchId:s.view.matchId,expectedVersion:s.view.version,action});exchange={matchId:s.view.matchId,version:s.view.version,deltas:s.view.players.map((p,i)=>p.lp-before.players[i].lp)};const transitions=(s.events??[]).filter(e=>e.version>before.version);notes=transitions.length?transitions.map(e=>eventText(e,s.view)).filter(Boolean).slice(-12):battleSummary(before,s.view);if(!notes.length)notes=['Action resolved; no visible LP or field-count change.'];say('Opponent actions: '+s.botActions);}catch(e){say(e.message);try{s=await api('/api/state');}catch{}}finally{busy=false;render();}}
+ try{const before=s.view;s=await api('/api/action',{matchId:s.view.matchId,expectedVersion:s.view.version,action});resolved=true;exchange={matchId:s.view.matchId,version:s.view.version,deltas:s.view.players.map((p,i)=>p.lp-before.players[i].lp)};const transitions=(s.events??[]).filter(e=>e.version>before.version);notes=transitions.length?transitions.map(e=>eventText(e,s.view)).filter(Boolean).slice(-12):battleSummary(before,s.view);if(!notes.length)notes=['Action resolved; no visible LP or field-count change.'];say('Opponent actions: '+s.botActions);}catch(e){say(e.message);try{s=await api('/api/state');}catch{}}finally{
+  // These controls may disappear or lose focus when disabled; do not take
+  // focus from someone who moved elsewhere while the server was responding.
+  const focus=document.activeElement;
+  const restore=contextual&&(focus===contextual||!focus||focus===document.body);
+  busy=false;render();
+  if(restore)restoreContextFocus(contextual,resolved);
+ }}
 async function init(){
  const start=$('setup').querySelector('button');
  const launchHint='Open the launch URL printed by the local server.';
