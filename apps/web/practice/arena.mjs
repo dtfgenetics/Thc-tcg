@@ -147,7 +147,7 @@ function renderTraining(v){
 
 let actionButtons=new Map(),filterButtons=new Map();
 function render(){if(!s)return;const v=s.view,p=v.players[v.seat],o=v.players[1-v.seat];const key=v.matchId+':'+v.version;if(selectionVersion!==key){selectionVersion=key;selection=null;attackChoice=null;filterKind='all';}
- cardButtons=new Map();$('arena').hidden=false;$('turn').textContent='Turn '+(v.turn+1)+' · '+v.phase;$('result').textContent=v.result??'';player('enemy',o);player('own',p);
+ cardButtons=new Map();$('arena').hidden=false;$('turn').textContent='Turn '+(v.turn+1)+' · '+v.phase;$('result').textContent=v.result??'';$('nextDuel').hidden=!v.result;$('nextDuel').disabled=busy;player('enemy',o);player('own',p);
  $('enemyLP').value=Math.max(0,o.lp);$('ownLP').value=Math.max(0,p.lp);renderAttackPlanner(v);renderExchange(v);playerStatus('enemy',o);playerStatus('own',p);showReaction(v);$('banished').textContent='You: '+(p.banished.map(label).join(', ')||'None')+' · Opponent: '+(o.banished.map(label).join(', ')||'None');
  const phaseNames={start:'Draw',equipment:'Magic',deploy:'Deploy',battle:'Battle'};$('phases').replaceChildren(...Object.entries(phaseNames).map(([k,name])=>{const e=el('span',name,'phase'+(v.phase===k?' current':''));if(v.phase===k)e.setAttribute('aria-current','step');return e;}));
  $('phaseHint').textContent=v.result?'Duel complete. Start another match when ready.':v.pending?'Resolve the response window before continuing. Pass priority or use a listed reaction.':({start:'Draw to begin the turn.',equipment:'Activate available Equipment, Magic or Environment cards.',deploy:'Deploy a strain or change position using legal actions.',battle:'Select an attacker and a legal target, or end the turn.'}[v.phase]??'Choose a legal action.');
@@ -214,4 +214,33 @@ $('passPriority').addEventListener('click',()=>{if(busy)return;const action=s?.a
 $('confirmAttack').addEventListener('click',()=>{if(!busy&&attackChoice&&availableAttacks().includes(attackChoice))return play(attackChoice);});
 $('cancelAttack').addEventListener('click',()=>{if(busy)return;const previous=selection;selection=null;attackChoice=null;filterKind='all';render();cardButtons.get(previous)?.focus();});
 $('clearSelection').addEventListener('click',()=>{if(busy)return;selection=null;attackChoice=null;filterKind='all';render();});
-$('setup').addEventListener('submit',async ev=>{ev.preventDefault();if(busy)return;if(s&&!s.view.result&&!confirm('Replace the current match?'))return;busy=true;const b=$('setup').querySelector('button');b.disabled=true;render();try{s=await api('/api/start',{human:$('human').value,opponent:$('opponent').value,difficulty:$('difficulty').value,ascension:$('ascension').value==='on'});notes=[];selection=null;attackChoice=null;exchange=null;filterKind='all';$('inspect').textContent='Select a revealed card to inspect its rules.';say('Match ready.');}catch(e){say(e.message);}finally{busy=false;b.disabled=false;render();}});init();
+$('nextDuel').addEventListener('click',()=>{
+ if(busy||!s?.view.result)return;
+ // Return to the existing settings; only an explicit form submit starts a duel.
+ $('human').focus();
+});
+$('setup').addEventListener('submit',async ev=>{
+ ev.preventDefault();
+ if(busy)return;
+ if(s&&!s.view.result&&!confirm('Replace the current match?'))return;
+ const focused=document.activeElement;
+ const button=$('setup').querySelector('button');
+ let started=false;
+ busy=true;button.disabled=true;render();
+ try{
+  s=await api('/api/start',{human:$('human').value,opponent:$('opponent').value,difficulty:$('difficulty').value,ascension:$('ascension').value==='on'});
+  started=true;
+  notes=[];selection=null;attackChoice=null;exchange=null;filterKind='all';
+  $('inspect').textContent='Select a revealed card to inspect its rules.';say('Match ready.');
+ }catch(e){say(e.message);}
+ finally{
+  const active=document.activeElement;
+  const ownsFocus=active===focused||(focused===button&&active===document.body);
+  busy=false;button.disabled=false;render();
+  // Enter the new board on success, but do not interrupt a player who moved
+  // to another control while the server was preparing the match.
+  if(started&&ownsFocus)$('turn').focus();
+  else if(!started&&focused===button&&ownsFocus)button.focus();
+ }
+});
+init();

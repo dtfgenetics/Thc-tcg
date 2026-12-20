@@ -9,9 +9,9 @@ function node(){
  const n={textContent:'',hidden:true,disabled:true,value:'',children:[],events:{},append(...xs){this.children.push(...xs);},replaceChildren(...xs){this.children=xs;},addEventListener(k,f){this.events[k]=f;},querySelector(){return this.submit??=node();}};
  return n;
 }
-async function load({hash='',storage=new Map(),denyStorage=false,active=ACTIVE,rejected=false,onAction,cardCatalog={}}={}){
+async function load({hash='',storage=new Map(),denyStorage=false,active=ACTIVE,rejected=false,onAction,onStart,cardCatalog={}}={}){
  const nodes=new Map(), requests=[],payloads=[];
- const get=id=>{if(!nodes.has(id))nodes.set(id,create());return nodes.get(id);};
+ const get=id=>{if(!nodes.has(id)){const n=create();if(id==='setup')n.submit=create();nodes.set(id,n);}return nodes.get(id);};
  let focus=null;
  const create=()=>{const element=node();element.focus=()=>{focus=element;};element.setAttribute=(key,value)=>{element[key]=value;};return element;};
  const location={hash,pathname:'/'};
@@ -21,6 +21,7 @@ async function load({hash='',storage=new Map(),denyStorage=false,active=ACTIVE,r
  },document:{get activeElement(){return focus;},getElementById:get,createElement:create},fetch:async(path,opts)=>{
    requests.push([path,opts.headers.Authorization,opts.method]);if(opts.body)payloads.push(JSON.parse(opts.body));
    if(path==='/api/action'&&onAction)return {ok:true,json:onAction};
+   if(path==='/api/start'&&onStart)return {ok:true,json:onStart};
    const noMatch=path==='/api/state'&&!active;
    return {ok:!rejected&&!noMatch,json:async()=>rejected?{error:'UNAUTHORIZED'}:noMatch?{error:'NO_MATCH'}:path==='/api/catalog'?{cards:cardCatalog,decks:[{name:'Tropical',type:'tropical'}]}:active};
  }};
@@ -181,4 +182,38 @@ test('direct attack must be explicitly staged and cancel clears the plan',async(
  c.get('attackTargets').children[0].events.click();assert.equal(c.get('confirmAttack').disabled,false);
  c.get('cancelAttack').events.click();assert.equal(c.get('attackPlanner').hidden,true);assert.equal(c.get('confirmAttack').disabled,true);
  assert.equal(c.payloads.length,0);
+});
+
+test('the finished-duel shortcut returns to settings without starting or changing another match',async()=>{
+ const finished={...ACTIVE,view:{...ACTIVE.view,result:'Victory'},actions:[]};
+ const next={...ACTIVE,view:{...ACTIVE.view,matchId:'next-match',phase:'start',turn:0,version:0},actions:[{kind:'draw'}]};
+ const c=await load({hash:'#'+'a'.repeat(64),active:finished,onStart:async()=>next});
+ const shortcut=c.get('nextDuel'), form=c.get('setup'), start=form.querySelector();
+ assert.equal(shortcut.hidden,false);
+ shortcut.focus(); shortcut.events.click();
+ assert.equal(c.getFocus(),c.get('human'));
+ assert.equal(c.get('result').textContent,'Victory');
+ assert.equal(c.requests.filter(([url])=>url==='/api/start').length,0);
+ start.focus();
+ await form.events.submit({preventDefault(){}});
+ assert.equal(c.getFocus(),c.get('turn'));
+ assert.equal(shortcut.hidden,true);
+ assert.equal(c.get('result').textContent,'');
+ assert.equal(c.requests.filter(([url])=>url==='/api/start').length,1);
+ shortcut.events.click();
+ assert.equal(c.getFocus(),c.get('turn'));
+});
+
+test('starting another match does not steal focus from someone editing settings during the response',async()=>{
+ let complete;
+ const waiting=new Promise(resolve=>{complete=resolve;});
+ const finished={...ACTIVE,view:{...ACTIVE.view,result:'Victory'},actions:[]};
+ const c=await load({hash:'#'+'b'.repeat(64),active:finished,onStart:()=>waiting});
+ const form=c.get('setup');form.querySelector().focus();
+ const request=form.events.submit({preventDefault(){}});
+ c.get('difficulty').focus();
+ complete(ACTIVE);
+ await request;
+ assert.equal(c.getFocus(),c.get('difficulty'));
+ assert.equal(c.get('nextDuel').hidden,true);
 });
