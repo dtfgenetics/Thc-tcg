@@ -1,0 +1,17 @@
+{
+  "combinations": {
+    "1": 7,
+    "2": 21,
+    "3": 35,
+    "4": 35
+  },
+  "total": 98,
+  "existingEnvironments": 28,
+  "heldDraftEnvironments": 10,
+  "positions": 3,
+  "engineScenarios": 11172,
+  "existingMaxCombinedBonus": 400,
+  "draftMaxCombinedBonus": 800,
+  "activation": "none",
+  "method": "Actual extended Genesis engine loaded with synthetic test-only strain definitions and draft Environment fixtures. Existing and draft bonuses tested in attack, defense and hidden positions. No runtime catalog edits."
+}

@@ -1,0 +1,39 @@
+name: Genetic Wars PostgreSQL foundation
+on:
+  pull_request:
+    paths: ['db/**','packages/server/database.mjs','packages/server/durable-match-service.mjs','packages/server/private-http.mjs','tests/durable-match-postgres.test.mjs','tests/fixtures/durable-http-host.mjs','docs/genetic-wars/DATA_FOUNDATION.md','.github/workflows/tcg-data.yml']
+  push:
+    branches: [main]
+    paths: ['db/**','packages/server/database.mjs','packages/server/durable-match-service.mjs','packages/server/private-http.mjs','tests/durable-match-postgres.test.mjs','tests/fixtures/durable-http-host.mjs','docs/genetic-wars/DATA_FOUNDATION.md','.github/workflows/tcg-data.yml']
+permissions:
+  contents: read
+jobs:
+  postgres:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: test-only
+          POSTGRES_DB: genetic_wars_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      PGPASSWORD: test-only
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y postgresql-client
+      - run: psql -h 127.0.0.1 -U postgres -d genetic_wars_test -v ON_ERROR_STOP=1 -f db/migrations/001_foundation.up.sql
+      - run: psql -h 127.0.0.1 -U postgres -d genetic_wars_test -v ON_ERROR_STOP=1 -f db/tests/foundation.sql
+      - run: psql -h 127.0.0.1 -U postgres -d genetic_wars_test -v ON_ERROR_STOP=1 -f db/migrations/001_foundation.down.sql
+      - run: psql -h 127.0.0.1 -U postgres -d genetic_wars_test -v ON_ERROR_STOP=1 -f db/migrations/001_foundation.up.sql
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: psql -h 127.0.0.1 -U postgres -d genetic_wars_test -v ON_ERROR_STOP=1 -f db/migrations/002_durable_match.up.sql
+      - run: npm install --no-save --no-package-lock --ignore-scripts pg@8.16.3
+      - run: node --test tests/durable-match-postgres.test.mjs
+        env:
+          GW_TEST_DATABASE_URL: postgres://postgres:test-only@127.0.0.1:5432/genetic_wars_test

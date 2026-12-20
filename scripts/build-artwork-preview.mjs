@@ -4,7 +4,10 @@ import {resolve,dirname,relative,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {validateArtwork} from '../packages/catalog/artwork.mjs';
+import {validateSheetArchive,buildSheetGallery} from '../packages/catalog/sheet-archive.mjs';
 import {buildDeckEditorPreview} from '../packages/catalog/deck-editor.mjs';
+import {buildStarterSelectionPreview} from '../packages/catalog/starter-selection.mjs';
+import {validateStarterDecks} from '../packages/catalog/starter-deck-screen.mjs';
 import {integratedPreview} from '../packages/catalog/integrated-preview.mjs';
 const root=fileURLToPath(new URL('..',import.meta.url));
 const read=p=>readFileSync(resolve(root,p));
@@ -20,6 +23,8 @@ const readAsset=path=>{const base=path.startsWith('assets/environment/')?realpat
 const counts=validateArtwork(manifest,cards,roster,readAsset);
 const approval=parse('catalog/approved-playtest-cards.json');
 const result=integratedPreview({html:read('vendor/genesis-1.6/index.html').toString('utf8'),engine:read('vendor/genesis-1.6/engine.js').toString('utf8'),cards,roster,manifest,approval});
-const html=buildDeckEditorPreview(result.html);
-try{mkdirSync(temp,{recursive:true});for(const e of [...manifest.artwork,...(manifest.supportArtwork??[]),...manifest.emblems]){const file=resolve(temp,e.path);mkdirSync(dirname(file),{recursive:true});writeFileSync(file,readAsset(e.path));}writeFileSync(resolve(temp,'index.html'),html);renameSync(temp,out);}catch(e){rmSync(temp,{recursive:true,force:true});throw e;}
+const sheetArchive=parse('catalog/sheet-intake-20261213.json');
+validateSheetArchive(sheetArchive,cards,read);
+const html=buildSheetGallery(buildStarterSelectionPreview(buildDeckEditorPreview(result.html),parse('catalog/starter-decks.json'),validateStarterDecks),sheetArchive,cards);
+try{mkdirSync(temp,{recursive:true});for(const e of [...manifest.artwork,...(manifest.supportArtwork??[]),...manifest.emblems]){const file=resolve(temp,e.path);mkdirSync(dirname(file),{recursive:true});writeFileSync(file,readAsset(e.path));}for(const s of sheetArchive.sheets){const file=resolve(temp,s.path);mkdirSync(dirname(file),{recursive:true});writeFileSync(file,read(s.path));}writeFileSync(resolve(temp,'index.html'),html);renameSync(temp,out);}catch(e){rmSync(temp,{recursive:true,force:true});throw e;}
 console.log(JSON.stringify({counts:{...counts,playableArtwork:counts.playableArtwork+result.added,previewArtwork:counts.previewArtwork-result.added},registeredEffects:result.registeredEffects,output:out,mode:'local prototype; no release approval'},null,2));

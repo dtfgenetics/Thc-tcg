@@ -1,0 +1,49 @@
+{
+  "status": "local_beta_candidate_not_released",
+  "base": "7b119a9cd2acb527d2536f7fd00e389ad51ac8e8",
+  "sourceHeads": {
+    "21": "d5ae70624100ebf76e75e605e3920edb5c9ab17c",
+    "25": "946639c495328d063d03491d62dafcd7f150389b",
+    "29": "d3af43a3302277cdff45cf13ed208dc321878b03",
+    "31": "e54c317a8e330f0ede4c08a91f4be4cd1a012874",
+    "34": "d94452d7f11292c0f5336e25b7da72b794dfadce",
+    "35": "45f204d2bc8da2b73c8fe325cf23dcdbc631dbab",
+    "36": "2f34da56310b24a87dfb7e0250950eae50ac136d",
+    "37": "979711e1b9229f13e52909904583d514bac7cc70"
+  },
+  "inheritedPRs": [
+    30,
+    32,
+    33
+  ],
+  "preservedMainFiles": [
+    {
+      "pr": 21,
+      "path": "catalog/environment-master-log.json"
+    },
+    {
+      "pr": 21,
+      "path": "games/genetic-wars/test/environment-master-log.test.mjs"
+    },
+    {
+      "pr": 25,
+      "path": "catalog/environment-master-log.json"
+    },
+    {
+      "pr": 25,
+      "path": "games/genetic-wars/test/environment-master-log.test.mjs"
+    }
+  ],
+  "combinedConflict": "scripts/build-artwork-preview.mjs",
+  "reviewImagesExpected": 26,
+  "archivedSheets": 10,
+  "artworkBinaryBlobs": 38,
+  "releaseHolds": [
+    "Owner approval",
+    "runtime rules decisions",
+    "card attribution and missing artwork",
+    "real browser/device and physical print acceptance",
+    "authenticated durable multiplayer",
+    "production release coordinator"
+  ]
+}
