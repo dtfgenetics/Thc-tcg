@@ -14,3 +14,18 @@ test('runtime stats win over old printed images; pedigree and breeder read from 
 test('concealed/mismatched cards have no artwork HTML',()=>{const bridge=browserBridge(data,contract);assert.equal(bridge.image(c('S01'),false),'');assert.equal(bridge.image({...c('S01'),collectorId:'002'}),'');assert.match(bridge.image(c('S01')),/assets\/artwork\/001.webp/);assert.equal(bridge.image(c('E01'),false),'');});
 test('Cootie Pie corrected proof is separate from combat and credits Alwaysweet',()=>{const p=data.expansions.find(x=>x.collectorId==='143');assert.deepEqual(p.types,['earth','gas']);assert.equal(p.atk,2100);assert.equal(p.def,2200);assert.equal(p.breeder,'Alwaysweet');assert.match(browserBridge(data,contract).expansions(),/Sacred Fumes/);assert.ok(!cards.some(c=>c.collectorId==='143'));});
 test('real frozen game receives visible-field, visible-hand, and gallery integration; generated scripts compile',()=>{const original=readFileSync(new URL('../../vendor/genesis-1.6/index.html',import.meta.url),'utf8');const h=buildArtworkPreview(original,data);assert.match(h,/hidden\?'Concealed strain':GW_ART.image/);assert.match(h,/show\?p.hand.map/);assert.match(h,/GW_ART.image\(GW.db\[id\]\)/);assert.match(h,/GW_ART.expansions\(\)/);assert.notEqual(h,original);assert.throws(()=>buildArtworkPreview('bad',data),/anchor changed/);for(const m of h.matchAll(/<script>([\s\S]*?)<\/script>/g))new Script(m[1]);});
+
+test('strain corner emblems overlap without changing centered Environment badges or source artwork',()=>{
+ const original=readFileSync(new URL('../../vendor/genesis-1.6/index.html',import.meta.url),'utf8');
+ const html=buildArtworkPreview(original,data);
+ assert.ok(html.includes('.gw-card .gw-corner img+img{margin-left:-5px;z-index:1}'));
+ assert.ok(html.includes('.gw-card .gw-corner img:first-child{z-index:2}'));
+ assert.ok(html.includes('.gw-card .gw-corner:has(img+img)+header{padding-left:55px}'));
+ assert.ok(html.includes('.gw-card .gw-corner img+img{margin-left:-.07in}'));
+ assert.ok(!html.includes('.gw-center img+img{margin-left:'));
+ const calls=[];const observed={...contract,displayEmblems:(card,placement)=>{calls.push([card.type,placement]);return '';}};
+ const bridge=browserBridge(data,observed);
+ for(const strain of cards.filter(c=>c.type==='Strain'))bridge.card(strain);
+ assert.equal(calls.length,cards.filter(c=>c.type==='Strain').length);
+ assert.ok(calls.every(([type,placement])=>type==='Strain'&&placement==='corner'));
+});
