@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {engine} from './integrated-runtime.mjs';
+import {choosePracticeAction} from './practice-policy.mjs';
+import {createPracticeSession} from './practice-session.mjs';
+const decks=JSON.parse(readFileSync(new URL('../../catalog/starter-decks.json',import.meta.url))).decks;
+const rng=seed=>(min,max)=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return min+Math.floor(seed/4294967296*(max-min));};
+test('seven starter practice sessions finish through only legal projected commands',()=>{for(let i=0;i<7;i++){const p=createPracticeSession({matchId:'practice_'+i,decks:[decks[i].cardIds,decks[(i+1)%7].cardIds],humanSeat:i%2,difficulty:['beginner','standard','advanced'][i%3],rng:rng(192+i),eligible:[i%2===0,i%2===0]});let s=p.snapshot(),n=0;while(!s.view.result){assert.ok(++n<600);assert.ok(!('hand' in s.view.players[1-s.humanSeat]));assert.ok(!('set' in s.view.players[1-s.humanSeat]));const a=choosePracticeAction(s.view,s.actions,engine.db,'standard');assert.ok(a&&a.kind!=='concede');assert.ok(s.actions.some(x=>JSON.stringify(x)===JSON.stringify(a)));s=p.play({expectedVersion:s.view.version,action:a});}assert.deepEqual(s.actions,[]);assert.ok(s.view.players.every(x=>x.lp>=0&&x.lp<=10000));}});
+test('stale and illegal human actions do not mutate practice session',()=>{const p=createPracticeSession({matchId:'atomic',decks:decks.slice(0,2).map(d=>d.cardIds),rng:rng(13)});const s=p.snapshot();assert.throws(()=>p.play({expectedVersion:-1,action:{kind:'draw'}}),/STALE_VERSION/);assert.throws(()=>p.play({expectedVersion:s.view.version,action:{kind:'attack',unitId:'bad'}}));assert.deepEqual(p.snapshot(),s);});
+test('policy is deterministic, never concedes and leaves inputs intact',()=>{const p=createPracticeSession({matchId:'pure',decks:decks.slice(0,2).map(d=>d.cardIds),rng:rng(7)});const s=p.snapshot(),before=structuredClone(s);for(const level of ['beginner','standard','advanced']){const a=choosePracticeAction(s.view,s.actions,engine.db,level);assert.deepEqual(a,{kind:'draw'});}assert.deepEqual(s,before);assert.equal(choosePracticeAction(s.view,[{kind:'concede'}],engine.db),null);});
