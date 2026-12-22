@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {readFileSync} from 'node:fs';
+import {engine} from '../engine/integrated-runtime.mjs';
+import {createDeckEditorModel} from './deck-editor.mjs';
+import {validateStarterDecks,runStarterScreen} from './starter-deck-screen.mjs';
+const d=JSON.parse(readFileSync(new URL('../../catalog/starter-decks.json',import.meta.url)));
+test('seven fixed decks are legal through integrated engine and local deck editor',()=>{assert.ok(validateStarterDecks(engine,d.decks));for(const a of d.decks){const m=createDeckEditorModel(engine,[a.cardIds,a.cardIds]);assert.equal(m.stats(0).valid,true);assert.deepEqual(m.matchDecks()[0],a.cardIds);}});
+test('reject invalid type or altered composition',()=>{const x=structuredClone(d.decks);x[0].cardIds[0]='S05';assert.throws(()=>validateStarterDecks(engine,x));});
+test('all ordered pairs terminate and preserve invariants; reproduce published screen',()=>{const expected=JSON.parse(readFileSync(new URL('../../catalog/starter-deck-screen.json',import.meta.url)));assert.deepEqual(runStarterScreen(engine,d.decks,4),expected);});

@@ -1,0 +1,81 @@
+4507-01	stat_modifier	Target 1 revealed strain you control; it gains +300 ATK until end of turn.
+4507-02	stat_modifier,type_filter	All revealed Tropical and Forest strains gain +200 ATK and +100 DEF this turn.
+4507-03	draw,discard,type_filter	Draw 2 cards, then discard 1 card unless you control a Frost strain.
+4507-04	extra_attack,type_filter	Target Sweet or Berry strain can attack twice this battle phase.
+4507-05	stat_multiplier,delayed_destroy,type_filter	Double the ATK of 1 Gas strain until end of turn, then destroy it.
+4507-06	attack_cancel,stat_modifier	When an opponent strain declares an attack: Negate the attack and reduce its ATK by 200.
+4507-07	deploy_trigger,position_change,stat_modifier	When opponent summons a strain: Change it to Defense mode and reduce DEF by 300.
+4507-08	magic_counter,destroy	Negate the activation of an opponent Magic card and destroy it.
+4507-09	destroy_trigger,lp_damage	When your strain is destroyed: Inflict 300 damage to your opponent.
+4508-01	environment_remove,return_to_hand,draw	Return 1 Environment card on the field to the owner's hand; draw 1 card.
+4508-02	draw,type_filter	Draw 2 cards if you control 2 or more Forest strains.
+4508-03	stat_modifier,battle_protection,type_filter	Target Sweet strain gains +400 DEF and cannot be destroyed by battle this turn.
+4508-04	sacrifice,destroy,type_filter	Destroy 1 Gas strain you control; destroy up to 2 cards your opponent controls.
+4508-05	trap_immunity,type_filter	All Frost strains you control are unaffected by opponent's Trap effects this turn.
+4508-06	deploy_trigger,stat_modifier	When your opponent summons a strain: Reduce its ATK by 300 until end of turn.
+4508-07	trap_counter,destroy	When an opponent activates a Trap card: Negate the activation and destroy it.
+4508-08	stat_override,attack_trigger	Target 1 attacking strain; its ATK becomes 0 during this Battle Phase.
+4508-09	environment_suppress	Activate only while an Environment card is active: Negate all Environment effects this turn.
+4509-01	fusion,special_deploy,deck_search	Fuse 2 revealed strains you control to summon 1 Hybrid strain from your deck.
+4509-02	stat_modifier,draw,type_filter	All revealed Berry strains gain +300 ATK and draw 1 card if you control 2 or more.
+4509-03	deck_search,type_filter	Search your deck for 1 Earth or Forest strain and add it to your hand.
+4509-04	return_to_hand,backrow_target,type_filter	Return up to 2 opponent backrow cards to their hand if you control a Tropical strain.
+4509-05	discard_recover,stat_modifier	Target 1 strain in your discard pile; add it to your hand and gain +200 DEF.
+4509-06	deploy_trigger,attack_lock,position_lock	When an opponent summons a strain: It cannot attack or change position this turn.
+4509-07	magic_counter,type_filter	When an opponent activates a Magic card: Negate it if you control a Frost strain.
+4509-08	attack_trigger,destroy,type_filter	When your Gas strain is targeted for an attack: Destroy the attacking strain.
+4509-09	attack_redirect	When an opponent declares a direct attack: Redirect the attack to 1 strain you control.
+4510-01	stat_modifier,delayed_return	Target 1 strain you control; it gains +400 ATK until end of turn, then returns to your hand.
+4510-02	special_deploy,level_filter	Special Summon 1 Level 4 or lower strain from your hand in Defense mode.
+4510-03	stat_modifier,type_filter	All revealed Forest and Tropical strains gain +200 ATK and +200 DEF this turn.
+4510-04	extra_attack,type_filter	Target 1 Sweet strain; it can attack twice during this Battle Phase.
+4510-05	sacrifice,destroy,type_filter	Destroy 1 Earth or Gas strain you control; destroy 1 card on the field.
+4510-06	deploy_trigger,stat_modifier	When your opponent summons a strain: Reduce its ATK by 400 until the end of this turn.
+4510-07	persistent,attack_lock,ability_suppress	Target 1 opponent strain; it cannot attack or activate its effect while this card is face-up.
+4510-08	lp_cost,magic_counter,destroy	When an opponent activates a Magic card: Pay 300 LP; negate the activation and destroy it.
+4510-09	attack_cancel,lp_damage	When an opponent declares an attack: Negate the attack and inflict 200 damage to your opponent.
+4511-01	deck_search,special_deploy,type_filter	Search your deck for 1 Earth or Forest strain and Special Summon it in Defense mode.
+4511-02	discard_recover,draw,type_filter	Target 1 Frost strain in your discard pile; add it to your hand and draw 1 card.
+4511-03	stat_modifier,type_filter	All Tropical and Sweet strains you control gain +300 ATK until the end of this turn.
+4511-04	discard,deck_search,type_filter	Discard 1 card; add 2 Berry or Sweet strains with different names from your deck to your hand.
+4511-05	stat_modifier,battle_destroy_trigger,lp_damage,type_filter	Target 1 Gas strain you control; it gains +400 ATK, and if it destroys a strain by battle, inflict 300 damage.
+4511-06	attack_trigger,destroy,stat_threshold	When an opponent declares an attack: Destroy the attacking strain if its ATK is 1500 or less.
+4511-07	magic_counter,return_to_hand,targeted_effect	When an opponent activates a Magic card that targets a strain you control: Negate it and bounce 1 card.
+4511-08	special_deploy_trigger,ability_suppress	Activate when your opponent Special Summons a strain: Negate its effects until the end of this turn.
+4511-09	destroy_trigger,stat_modifier,type_filter	When a Gas or Earth strain you control is destroyed: All opponent strains lose 300 ATK permanently.
+4516-01	stat_modifier,trap_target_immunity,type_filter	Target 1 Tropical strain you control; it gains +300 ATK and cannot be targeted by Trap effects this turn.
+4516-02	draw,type_filter	Draw 1 card for each revealed Berry strain you control (max 3).
+4516-03	stat_swap,stat_modifier,type_filter	Target 1 Sweet strain; switch its ATK and DEF until the end of this turn, then gain +200 ATK.
+4516-04	stat_modifier,type_filter	All revealed Gas strains you control gain +400 ATK during this Battle Phase only.
+4516-05	special_deploy,draw,type_filter	Target 1 Frost strain in your hand; Special Summon it in Defense mode and draw 1 card.
+4516-06	attack_trigger,position_change	When an opponent's strain declares an attack: Change all Attack mode strains your opponent controls to Defense mode.
+4516-07	special_deploy_trigger,ability_suppress,stat_override	When your opponent Special Summons a strain: Negate its effects and reduce its DEF to 0 this turn.
+4516-08	stat_gain_trigger,destroy	Activate when an opponent's strain gains ATK from a card effect: Destroy that strain.
+4516-09	magic_counter,lp_damage	When an opponent activates a Magic card: Inflict 400 damage to your opponent and negate the effect.
+4517-01	environment_copy,discard_target	Target 1 revealed strain you control; it gains all effects of 1 Environment card in your discard pile this turn.
+4517-02	special_deploy,type_filter	Special Summon up to 2 Forest strains from your hand in Defense mode.
+4517-03	environment_remove,deck_search,type_filter	Destroy 1 Environment card on the field, then add 1 Earth Environment from your deck to your hand.
+4517-04	return_to_hand,trap_target,stat_modifier,type_filter	Return all Trap cards on the field to their owners' hands; Tropical strains gain +200 ATK this turn.
+4517-05	draw,lp_heal,type_filter	If you control both a Berry and a Sweet strain: Draw 2 cards and gain 300 LP.
+4517-06	strain_counter,destroy,type_filter	When an opponent's strain activates its effect while you control a Frost strain: Negate the effect and destroy that strain.
+4517-07	magic_trigger,lp_damage,type_filter	When an opponent activates a Magic card while you control a Gas strain: Inflict 500 damage to your opponent.
+4517-08	stat_multiplier,attack_lock,attack_trigger	Target 1 attacking strain; its ATK becomes halved and it cannot attack next turn.
+4517-09	draw_trigger,random_discard	When an opponent draws a card outside their Draw Phase: They must discard 1 random card.
+4518-01	stat_modifier,effect_protection,type_filter	All Earth and Forest strains you control gain +200 DEF and cannot be destroyed by card effects this turn.
+4518-02	ability_suppress,attack_lock	Target 1 opponent strain; negate its effects and freeze it (it cannot attack) until your next turn.
+4518-03	stat_multiplier,damage_calculation,type_filter	Target 1 Sweet or Berry strain; double its ATK during damage calculation only.
+4518-04	deck_to_discard,draw,type_filter	Send 1 Gas strain from your deck to the discard pile; draw 2 cards.
+4518-05	special_deploy,discard_recover,type_filter	Special Summon 1 Tropical strain from your discard pile in Attack mode.
+4518-06	stat_gain_trigger,lp_damage	When an opponent's strain gains ATK: Inflict damage to your opponent equal to the ATK gained.
+4518-07	magic_counter,random_discard	When your opponent activates a Magic card: Both players discard 1 random card, then negate the Magic.
+4518-08	special_deploy_trigger,position_change,stat_modifier	When an opponent Special Summons a strain: Change it to Defense mode and reduce its DEF by 400.
+4518-09	attack_trigger,destroy,type_filter	When a Gas strain you control is targeted for an attack: Destroy all Attack mode strains your opponent controls.
+4519-01	environment_control,special_deploy,type_filter	Activate only while you control an Environment card: Special Summon 1 Forest or Tropical strain from your deck.
+4519-02	destroy,trap_target,draw,type_filter	Destroy 1 Trap card on the field; if you control a Berry or Frost strain, draw 1 card.
+4519-03	stat_modifier,piercing,type_filter	All revealed Tropical and Earth strains you control gain +300 ATK and piercing damage this turn.
+4519-04	discard_to_deck,shuffle,lp_heal,type_filter	Target up to 2 Sweet or Berry strains in your discard pile; shuffle them into your deck and gain 400 LP.
+4519-05	sacrifice,special_deploy,level_filter,type_filter	Tribute 2 strains with different attributes; Special Summon 1 High-Level strain from your hand or deck.
+4519-06	attack_cancel,end_battle,type_filter	When an opponent declares an attack: Negate the attack and end the Battle Phase if you control a Frost strain.
+4519-07	battle_destroy_trigger,lp_damage,stat_modifier,type_filter	When your Forest or Earth strain is destroyed by battle: Inflict 400 damage to your opponent and reduce 1 opponent strain's ATK by 300.
+4519-08	magic_counter,sacrifice,destroy,type_filter	When an opponent activates a Magic card: Destroy 1 Gas strain you control; negate the activation and destroy all Magic/Trap cards they control.
+4519-09	stat_gain_trigger,return_to_hand,lp_damage	When an opponent's strain gains ATK from a card effect: Return that strain to the hand and inflict 300 damage.

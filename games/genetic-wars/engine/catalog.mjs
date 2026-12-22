@@ -11,7 +11,7 @@ export function validateRoster(roster) {
   const checkCard=(card,category,keys)=>{
     if(card.category!==category||!card.engine_id||!card.collector_id||!card.name)errors.push(`Invalid ${category} identity`);
     for(const id of [card.engine_id,card.collector_id]){if(ids.has(id))errors.push(`Duplicate card ID ${id}`);ids.add(id);}
-    if(!Array.isArray(keys)||keys.length<1||keys.length>2||new Set(keys).size!==keys.length||keys.some(k=>!types.has(k))) {errors.push(`Invalid types for ${card.engine_id}`);return false;}
+    if(!Array.isArray(keys)||keys.length<1||keys.length>(category==="strain"?4:2)||new Set(keys).size!==keys.length||keys.some(k=>!types.has(k))) {errors.push(`Invalid types for ${card.engine_id}`);return false;}
     if(JSON.stringify(card.emblems)!==JSON.stringify(keys.map(k=>types.get(k).asset)))errors.push(`Invalid emblem mapping for ${card.engine_id}`);
     return true;
   };
@@ -35,7 +35,7 @@ export function environmentBonus(strain,activeEnvironment,revealed=true) {
   if(!revealed||!activeEnvironment)return bonus;
   if(strain.category!=="strain"||activeEnvironment.category!=="environment")throw new Error("Invalid environment calculation");
   const types=new Set(strain.environment_type_ids);
-  if(types.size<1||types.size>2)throw new Error("Invalid strain type count");
+  if(types.size<1||types.size>4)throw new Error("Invalid strain type count");
   for(const t of new Set(activeEnvironment.eligible_type_ids)){
     if(!types.has(t))continue;
     const b=activeEnvironment.type_bonuses[t];
@@ -51,6 +51,6 @@ export function cardEmblemLayout(card,types) {
   if(!placement)throw new Error("Unknown card category");
   if(placement==="none")return {placement,assets:[]};
   const ids=card.category==="strain"?card.environment_type_ids:card.eligible_type_ids;
-  if(!Array.isArray(ids)||ids.length<1||ids.length>2||new Set(ids).size!==ids.length)throw new Error("Invalid emblem count");
+  if(!Array.isArray(ids)||ids.length<1||ids.length>(card.category==="strain"?4:2)||new Set(ids).size!==ids.length)throw new Error("Invalid emblem count");
   return {placement,assets:ids.map(id=>{const t=types.find(t=>t.type===id);if(!t)throw new Error(`Unknown environment ${id}`);return t.asset;})};
 }

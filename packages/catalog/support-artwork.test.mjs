@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {Script} from 'node:vm';
+import {createHash} from 'node:crypto';
+import {artworkMetadata,validateArtwork,browserBridge,buildArtworkPreview} from './artwork.mjs';
+const read=p=>readFileSync(new URL('../../'+p,import.meta.url),'utf8');
+const load=p=>JSON.parse(read(p));
+const cards=load('vendor/genesis-1.6/cards.json'),roster=load('docs/genetic-wars/genesis-140-proposal.json'),base=load('catalog/artwork-editions.json');
+const c=id=>cards.find(x=>x.id===id);
+const fixture=id=>({gameplayId:id,category:c(id).type,collectorId:c(id).collectorId??null,path:'assets/artwork/support/'+id+'.webp',sha256:createHash('sha256').update('fixture '+id).digest('hex'),status:'review_only'});
+const manifest={...base,supportArtwork:['E08','P09','N03'].map(fixture)};
+const data=artworkMetadata(manifest,cards,roster);
+const contract={prototypeCard:()=>'<article>fallback</article>',displayEmblems:()=>'<span>original emblem</span>',emblemHTML:()=>''};
+test('support and canonical Environment mappings are separate from strain identities',()=>{assert.equal(validateArtwork(manifest,cards,roster).supportArtwork,3);assert.equal(data.lookup.E08.category,'Equipment');assert.equal(data.lookup.P09.category,'Pressure');assert.equal(data.lookup.N03.collectorId,'ENV-001');assert.equal(c('E08').status,'draft');assert.equal(c('P09').status,'draft');});
+test('reject unknown, duplicate, wrong-category, traversal and legacy Environment mappings',()=>{for(const p of [{gameplayId:'E999'},{category:'Strain'},{collectorId:'001'},{path:'../x.webp'},{status:'released'},{sha256:'fake'}]){const m=structuredClone(manifest);Object.assign(m.supportArtwork[0],p);assert.throws(()=>validateArtwork(m,cards,roster));}assert.throws(()=>validateArtwork({...manifest,supportArtwork:[fixture('E08'),fixture('E08')]},cards,roster));const legacy=cards.find(x=>x.type==='Environment'&&!x.collectorId);assert.throws(()=>validateArtwork({...manifest,supportArtwork:[fixture(legacy.id)]},cards,roster));});
+test('mapped support cards render real effect text, no emblems on Equipment or Pressure',()=>{const bridge=browserBridge(data,contract);for(const id of ['E08','P09']){const html=bridge.card(c(id));assert.ok(html.includes(c(id).text));assert.match(html,/assets\/artwork\/support\//);assert.doesNotMatch(html,/original emblem/);}assert.match(bridge.card(c('N03')),/original emblem/);assert.equal(bridge.image(c('E08'),false),'');assert.equal(bridge.image({...c('E08'),type:'Pressure'}),'');assert.match(bridge.card(c('E01')),/fallback/);});
+test('derived preview includes both support gallery and active Environment artwork',()=>{const html=buildArtworkPreview(read('vendor/genesis-1.6/index.html'),data);assert.match(html,/supportGallery/);assert.match(html,/GW_ART.image\(GW.db\[s.environment.id\]\)/);for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Script(m[1]);});

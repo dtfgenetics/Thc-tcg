@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createContext,Script} from 'node:vm';
+import {integratedPreview,integratedDecks} from './integrated-preview.mjs';
+const read=p=>readFileSync(new URL('../../'+p,import.meta.url),'utf8');
+const load=p=>JSON.parse(read(p));
+const result=integratedPreview({html:read('vendor/genesis-1.6/index.html'),engine:read('vendor/genesis-1.6/engine.js'),cards:load('vendor/genesis-1.6/cards.json'),roster:load('docs/genetic-wars/genesis-140-proposal.json'),manifest:load('catalog/artwork-editions.json'),approval:load('catalog/approved-playtest-cards.json')});
+const scripts=[...result.html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m=>m[1]);
+const ctx=createContext({});
+for(const s of scripts.slice(0,-1))new Script(s).runInContext(ctx);
+const g=ctx.GW;
+test('one build contains original engine, accepted card and all 13 registered effects',()=>{assert.equal(g.cards.length,202);assert.equal(g.db.S143.name,'Jack Frost');assert.equal(g.db.S209.name,'Cootie Pie');assert.equal(g.db.S209.atk,2100);assert.equal(result.registeredEffects,13);assert.equal(result.added,1);assert.equal(g.db.P12.operation.kind,'persistentBanishZeroDef');assert.equal(g.db.E08.effect,'e08');assert.ok(!g.cards.some(c=>['141','142'].includes(c.collectorId)));});
+test('combined deck and browser setup are executable',()=>{const decks=integratedDecks(g);assert.ok(decks.every(d=>d.length===30&&g.validate(d)));assert.ok(decks[0].includes('S209'));assert.ok(decks.every(d=>d.includes('E12')&&d.includes('P11')));assert.match(result.html,/Artwork \+ registered effects playtest/);for(const s of scripts)new Script(s);});
+test('approved card uses existing Guard and interoperates with new equipment',()=>{const s=g.make(integratedDecks(g),()=>0.5,[false,false]);s.turn=2;s.phase='equipment';const u={id:'S209',pos:'defense',eq:[],ascend:0,loss:0,first:true,attacked:false,changed:false};s.p[0].field=[u];s.p[0].hand=['E12'];g.equip(s,0,0);assert.deepEqual(Array.from(u.eq),['E12']);assert.equal(g.stat(s,u,'def'),2200);});

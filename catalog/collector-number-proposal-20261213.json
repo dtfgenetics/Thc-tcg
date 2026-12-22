@@ -1,0 +1,5807 @@
+{
+  "version": 1,
+  "status": "proposal_only",
+  "scope": "Source-specific support concepts, not confirmed unique gameplay definitions. Earlier alternate appearances require effect comparison. No allocation of permanent gameplay IDs.",
+  "policy": [
+    "Keep first observed preferred number in source order for support concept proposals only.",
+    "Allocate colliding concepts above the entire existing preferred range (Magic 085+, Trap 052+); do not fill missing source numbers by guessing.",
+    "Do not merge same-name effects. Printed labels remain immutable.",
+    "No permanent strain number or type changes; exact generation match is a candidate, not verified identity."
+  ],
+  "sources": [
+    {
+      "ref": "catalog/submitted-artwork-intake-20261213",
+      "path": "catalog/submitted-groups.tsv",
+      "blob": "9e939f51a328770a16f78bd4c5c686d822187aa8"
+    },
+    {
+      "ref": "catalog/submitted-artwork-intake-20261213",
+      "path": "catalog/submitted-support-effects.tsv",
+      "blob": "39552ea897918c8135d1825d3d7153d0caf49f83"
+    },
+    {
+      "ref": "catalog/magic-trap-intake-20261213",
+      "path": "catalog/intake/2026-12-13-magic-trap/manifest.json",
+      "blob": "78829f1a771553f75bfb19a10db5f3c1d4c16d93"
+    },
+    {
+      "ref": "catalog/magic-trap-intake-20261213",
+      "path": "catalog/intake/2026-12-13-expansion-144-197/manifest.json",
+      "blob": "3ee2d86df9cd09877ee7269ed871eba77a54c90b"
+    },
+    {
+      "ref": "catalog/full-collection-reconciliation",
+      "path": "catalog/full-collection-reconciliation-20261213.json",
+      "blob": "a47d146cbb4dedf9d91757f181d9437d6b349cfc"
+    },
+    {
+      "ref": "catalog/full-collection-reconciliation",
+      "path": "catalog/cross-collection-review-20261213.json",
+      "blob": "4030dfbf0904c1ba6f8a32abdfcf9e68a81ae10e"
+    }
+  ],
+  "counts": {
+    "supportConcepts": 162,
+    "earlierTranscribed": 81,
+    "newTranscribed": 81,
+    "magic": 99,
+    "trap": 63,
+    "numberChanges": 37,
+    "renumberedPreferred": 37,
+    "unresolvedSupportAppearances": 38,
+    "duplicateNameGroups": 2,
+    "strainReviewRows": 90,
+    "strainExactGenerationCandidates": 7,
+    "strainGenerationHolds": 42,
+    "strainUnregisteredHolds": 41
+  },
+  "supportConcepts": [
+    {
+      "conceptKey": "earlier:4507-01",
+      "category": "magic",
+      "name": "Terpene Elixir",
+      "printedId": "MAG-001",
+      "preferredId": "MAG-001",
+      "effect": "Target 1 revealed strain you control; it gains +300 ATK until end of turn.",
+      "effectTags": [
+        "stat_modifier"
+      ],
+      "sourceAppearances": [
+        "4507-01"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-001"
+    },
+    {
+      "conceptKey": "earlier:4507-02",
+      "category": "magic",
+      "name": "Solar Bloom",
+      "printedId": "MAG-002",
+      "preferredId": "MAG-002",
+      "effect": "All revealed Tropical and Forest strains gain +200 ATK and +100 DEF this turn.",
+      "effectTags": [
+        "stat_modifier",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4507-02"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-002"
+    },
+    {
+      "conceptKey": "earlier:4507-03",
+      "category": "magic",
+      "name": "Frost Extraction",
+      "printedId": "MAG-003",
+      "preferredId": "MAG-003",
+      "effect": "Draw 2 cards, then discard 1 card unless you control a Frost strain.",
+      "effectTags": [
+        "draw",
+        "discard",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4507-03"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-003"
+    },
+    {
+      "conceptKey": "earlier:4507-04",
+      "category": "magic",
+      "name": "Sugar Rush",
+      "printedId": "MAG-004",
+      "preferredId": "MAG-004",
+      "effect": "Target Sweet or Berry strain can attack twice this battle phase.",
+      "effectTags": [
+        "extra_attack",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4507-04"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-004"
+    },
+    {
+      "conceptKey": "earlier:4507-05",
+      "category": "magic",
+      "name": "Heavy Fuel",
+      "printedId": "MAG-005",
+      "preferredId": "MAG-005",
+      "effect": "Double the ATK of 1 Gas strain until end of turn, then destroy it.",
+      "effectTags": [
+        "stat_multiplier",
+        "delayed_destroy",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4507-05"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-005"
+    },
+    {
+      "conceptKey": "earlier:4507-06",
+      "category": "trap",
+      "name": "Resin Snare",
+      "printedId": "TRP-001",
+      "preferredId": "TRP-001",
+      "effect": "When an opponent strain declares an attack: Negate the attack and reduce its ATK by 200.",
+      "effectTags": [
+        "attack_cancel",
+        "stat_modifier"
+      ],
+      "sourceAppearances": [
+        "4507-06"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-001"
+    },
+    {
+      "conceptKey": "earlier:4507-07",
+      "category": "trap",
+      "name": "Blizzard Ambush",
+      "printedId": "TRP-002",
+      "preferredId": "TRP-002",
+      "effect": "When opponent summons a strain: Change it to Defense mode and reduce DEF by 300.",
+      "effectTags": [
+        "deploy_trigger",
+        "position_change",
+        "stat_modifier"
+      ],
+      "sourceAppearances": [
+        "4507-07"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-002"
+    },
+    {
+      "conceptKey": "earlier:4507-08",
+      "category": "trap",
+      "name": "Thorn Barrier",
+      "printedId": "TRP-003",
+      "preferredId": "TRP-003",
+      "effect": "Negate the activation of an opponent Magic card and destroy it.",
+      "effectTags": [
+        "magic_counter",
+        "destroy"
+      ],
+      "sourceAppearances": [
+        "4507-08"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-003"
+    },
+    {
+      "conceptKey": "earlier:4507-09",
+      "category": "trap",
+      "name": "Toxic Cloud",
+      "printedId": "TRP-004",
+      "preferredId": "TRP-004",
+      "effect": "When your strain is destroyed: Inflict 300 damage to your opponent.",
+      "effectTags": [
+        "destroy_trigger",
+        "lp_damage"
+      ],
+      "sourceAppearances": [
+        "4507-09"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-004"
+    },
+    {
+      "conceptKey": "earlier:4508-01",
+      "category": "magic",
+      "name": "Nutrient Flush",
+      "printedId": "MAG-011",
+      "preferredId": "MAG-011",
+      "effect": "Return 1 Environment card on the field to the owner's hand; draw 1 card.",
+      "effectTags": [
+        "environment_remove",
+        "return_to_hand",
+        "draw"
+      ],
+      "sourceAppearances": [
+        "4508-01"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-011"
+    },
+    {
+      "conceptKey": "earlier:4508-02",
+      "category": "magic",
+      "name": "Golden Harvest",
+      "printedId": "MAG-012",
+      "preferredId": "MAG-012",
+      "effect": "Draw 2 cards if you control 2 or more Forest strains.",
+      "effectTags": [
+        "draw",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4508-02"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-012"
+    },
+    {
+      "conceptKey": "earlier:4508-03",
+      "category": "magic",
+      "name": "Candy Glaze",
+      "printedId": "MAG-013",
+      "preferredId": "MAG-013",
+      "effect": "Target Sweet strain gains +400 DEF and cannot be destroyed by battle this turn.",
+      "effectTags": [
+        "stat_modifier",
+        "battle_protection",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4508-03"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-013"
+    },
+    {
+      "conceptKey": "earlier:4508-04",
+      "category": "magic",
+      "name": "Combustion Surge",
+      "printedId": "MAG-018",
+      "preferredId": "MAG-018",
+      "effect": "Destroy 1 Gas strain you control; destroy up to 2 cards your opponent controls.",
+      "effectTags": [
+        "sacrifice",
+        "destroy",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4508-04"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-018"
+    },
+    {
+      "conceptKey": "earlier:4508-05",
+      "category": "magic",
+      "name": "Permafrost Shield",
+      "printedId": "MAG-015",
+      "preferredId": "MAG-015",
+      "effect": "All Frost strains you control are unaffected by opponent's Trap effects this turn.",
+      "effectTags": [
+        "trap_immunity",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4508-05"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-015"
+    },
+    {
+      "conceptKey": "earlier:4508-06",
+      "category": "trap",
+      "name": "Spore Cloud",
+      "printedId": "TRP-009",
+      "preferredId": "TRP-009",
+      "effect": "When your opponent summons a strain: Reduce its ATK by 300 until end of turn.",
+      "effectTags": [
+        "deploy_trigger",
+        "stat_modifier"
+      ],
+      "sourceAppearances": [
+        "4508-06"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-009"
+    },
+    {
+      "conceptKey": "earlier:4508-07",
+      "category": "trap",
+      "name": "Static Discharge",
+      "printedId": "TRP-010",
+      "preferredId": "TRP-010",
+      "effect": "When an opponent activates a Trap card: Negate the activation and destroy it.",
+      "effectTags": [
+        "trap_counter",
+        "destroy"
+      ],
+      "sourceAppearances": [
+        "4508-07"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-010"
+    },
+    {
+      "conceptKey": "earlier:4508-08",
+      "category": "trap",
+      "name": "Sticky Sap",
+      "printedId": "TRP-011",
+      "preferredId": "TRP-011",
+      "effect": "Target 1 attacking strain; its ATK becomes 0 during this Battle Phase.",
+      "effectTags": [
+        "stat_override",
+        "attack_trigger"
+      ],
+      "sourceAppearances": [
+        "4508-08"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-011"
+    },
+    {
+      "conceptKey": "earlier:4508-09",
+      "category": "trap",
+      "name": "Withering Drought",
+      "printedId": "TRP-012",
+      "preferredId": "TRP-012",
+      "effect": "Activate only while an Environment card is active: Negate all Environment effects this turn.",
+      "effectTags": [
+        "environment_suppress"
+      ],
+      "sourceAppearances": [
+        "4508-09"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-012"
+    },
+    {
+      "conceptKey": "earlier:4509-01",
+      "category": "magic",
+      "name": "Crossbreed Lab",
+      "printedId": "MAG-016",
+      "preferredId": "MAG-016",
+      "effect": "Fuse 2 revealed strains you control to summon 1 Hybrid strain from your deck.",
+      "effectTags": [
+        "fusion",
+        "special_deploy",
+        "deck_search"
+      ],
+      "sourceAppearances": [
+        "4509-01"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-016"
+    },
+    {
+      "conceptKey": "earlier:4509-02",
+      "category": "magic",
+      "name": "Berry Infusion",
+      "printedId": "MAG-017",
+      "preferredId": "MAG-017",
+      "effect": "All revealed Berry strains gain +300 ATK and draw 1 card if you control 2 or more.",
+      "effectTags": [
+        "stat_modifier",
+        "draw",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4509-02"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-017"
+    },
+    {
+      "conceptKey": "earlier:4509-03",
+      "category": "magic",
+      "name": "Root Network",
+      "printedId": "MAG-018",
+      "preferredId": "MAG-018",
+      "effect": "Search your deck for 1 Earth or Forest strain and add it to your hand.",
+      "effectTags": [
+        "deck_search",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4509-03"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-085"
+    },
+    {
+      "conceptKey": "earlier:4509-04",
+      "category": "magic",
+      "name": "Tropical Storm",
+      "printedId": "MAG-019",
+      "preferredId": "MAG-019",
+      "effect": "Return up to 2 opponent backrow cards to their hand if you control a Tropical strain.",
+      "effectTags": [
+        "return_to_hand",
+        "backrow_target",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4509-04"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-019"
+    },
+    {
+      "conceptKey": "earlier:4509-05",
+      "category": "magic",
+      "name": "Crystal Cure",
+      "printedId": "MAG-020",
+      "preferredId": "MAG-020",
+      "effect": "Target 1 strain in your discard pile; add it to your hand and gain +200 DEF.",
+      "effectTags": [
+        "discard_recover",
+        "stat_modifier"
+      ],
+      "sourceAppearances": [
+        "4509-05"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-020"
+    },
+    {
+      "conceptKey": "earlier:4509-06",
+      "category": "trap",
+      "name": "Root Entanglement",
+      "printedId": "TRP-013",
+      "preferredId": "TRP-013",
+      "effect": "When an opponent summons a strain: It cannot attack or change position this turn.",
+      "effectTags": [
+        "deploy_trigger",
+        "attack_lock",
+        "position_lock"
+      ],
+      "sourceAppearances": [
+        "4509-06"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-013"
+    },
+    {
+      "conceptKey": "earlier:4509-07",
+      "category": "trap",
+      "name": "Flash Freeze",
+      "printedId": "TRP-014",
+      "preferredId": "TRP-014",
+      "effect": "When an opponent activates a Magic card: Negate it if you control a Frost strain.",
+      "effectTags": [
+        "magic_counter",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4509-07"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-014"
+    },
+    {
+      "conceptKey": "earlier:4509-08",
+      "category": "trap",
+      "name": "Pressure Valve",
+      "printedId": "TRP-015",
+      "preferredId": "TRP-015",
+      "effect": "When your Gas strain is targeted for an attack: Destroy the attacking strain.",
+      "effectTags": [
+        "attack_trigger",
+        "destroy",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4509-08"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-015"
+    },
+    {
+      "conceptKey": "earlier:4509-09",
+      "category": "trap",
+      "name": "Pollen Mirage",
+      "printedId": "TRP-016",
+      "preferredId": "TRP-016",
+      "effect": "When an opponent declares a direct attack: Redirect the attack to 1 strain you control.",
+      "effectTags": [
+        "attack_redirect"
+      ],
+      "sourceAppearances": [
+        "4509-09"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-016"
+    },
+    {
+      "conceptKey": "earlier:4510-01",
+      "category": "magic",
+      "name": "Terpene Surge",
+      "printedId": "MAG-021",
+      "preferredId": "MAG-021",
+      "effect": "Target 1 strain you control; it gains +400 ATK until end of turn, then returns to your hand.",
+      "effectTags": [
+        "stat_modifier",
+        "delayed_return"
+      ],
+      "sourceAppearances": [
+        "4510-01"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-021"
+    },
+    {
+      "conceptKey": "earlier:4510-02",
+      "category": "magic",
+      "name": "Greenhouse Bloom",
+      "printedId": "MAG-022",
+      "preferredId": "MAG-022",
+      "effect": "Special Summon 1 Level 4 or lower strain from your hand in Defense mode.",
+      "effectTags": [
+        "special_deploy",
+        "level_filter"
+      ],
+      "sourceAppearances": [
+        "4510-02"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-022"
+    },
+    {
+      "conceptKey": "earlier:4510-03",
+      "category": "magic",
+      "name": "Hydro Boost",
+      "printedId": "MAG-023",
+      "preferredId": "MAG-023",
+      "effect": "All revealed Forest and Tropical strains gain +200 ATK and +200 DEF this turn.",
+      "effectTags": [
+        "stat_modifier",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4510-03"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-023"
+    },
+    {
+      "conceptKey": "earlier:4510-04",
+      "category": "magic",
+      "name": "Sugar Rush",
+      "printedId": "MAG-024",
+      "preferredId": "MAG-024",
+      "effect": "Target 1 Sweet strain; it can attack twice during this Battle Phase.",
+      "effectTags": [
+        "extra_attack",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4510-04"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-024"
+    },
+    {
+      "conceptKey": "earlier:4510-05",
+      "category": "magic",
+      "name": "Volcanic Ash",
+      "printedId": "MAG-025",
+      "preferredId": "MAG-025",
+      "effect": "Destroy 1 Earth or Gas strain you control; destroy 1 card on the field.",
+      "effectTags": [
+        "sacrifice",
+        "destroy",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4510-05"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-025"
+    },
+    {
+      "conceptKey": "earlier:4510-06",
+      "category": "trap",
+      "name": "Spore Ambush",
+      "printedId": "TRP-017",
+      "preferredId": "TRP-017",
+      "effect": "When your opponent summons a strain: Reduce its ATK by 400 until the end of this turn.",
+      "effectTags": [
+        "deploy_trigger",
+        "stat_modifier"
+      ],
+      "sourceAppearances": [
+        "4510-06"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-017"
+    },
+    {
+      "conceptKey": "earlier:4510-07",
+      "category": "trap",
+      "name": "Frostbite Lock",
+      "printedId": "TRP-018",
+      "preferredId": "TRP-018",
+      "effect": "Target 1 opponent strain; it cannot attack or activate its effect while this card is face-up.",
+      "effectTags": [
+        "persistent",
+        "attack_lock",
+        "ability_suppress"
+      ],
+      "sourceAppearances": [
+        "4510-07"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-018"
+    },
+    {
+      "conceptKey": "earlier:4510-08",
+      "category": "trap",
+      "name": "Acid Mist",
+      "printedId": "TRP-019",
+      "preferredId": "TRP-019",
+      "effect": "When an opponent activates a Magic card: Pay 300 LP; negate the activation and destroy it.",
+      "effectTags": [
+        "lp_cost",
+        "magic_counter",
+        "destroy"
+      ],
+      "sourceAppearances": [
+        "4510-08"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-019"
+    },
+    {
+      "conceptKey": "earlier:4510-09",
+      "category": "trap",
+      "name": "Thorn Snare",
+      "printedId": "TRP-020",
+      "preferredId": "TRP-020",
+      "effect": "When an opponent declares an attack: Negate the attack and inflict 200 damage to your opponent.",
+      "effectTags": [
+        "attack_cancel",
+        "lp_damage"
+      ],
+      "sourceAppearances": [
+        "4510-09"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-020"
+    },
+    {
+      "conceptKey": "earlier:4511-01",
+      "category": "magic",
+      "name": "Mycelium Link",
+      "printedId": "MAG-026",
+      "preferredId": "MAG-026",
+      "effect": "Search your deck for 1 Earth or Forest strain and Special Summon it in Defense mode.",
+      "effectTags": [
+        "deck_search",
+        "special_deploy",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4511-01"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-026"
+    },
+    {
+      "conceptKey": "earlier:4511-02",
+      "category": "magic",
+      "name": "Cryo Preserve",
+      "printedId": "MAG-027",
+      "preferredId": "MAG-027",
+      "effect": "Target 1 Frost strain in your discard pile; add it to your hand and draw 1 card.",
+      "effectTags": [
+        "discard_recover",
+        "draw",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4511-02"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-027"
+    },
+    {
+      "conceptKey": "earlier:4511-03",
+      "category": "magic",
+      "name": "Solar Overdrive",
+      "printedId": "MAG-028",
+      "preferredId": "MAG-028",
+      "effect": "All Tropical and Sweet strains you control gain +300 ATK until the end of this turn.",
+      "effectTags": [
+        "stat_modifier",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4511-03"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-028"
+    },
+    {
+      "conceptKey": "earlier:4511-04",
+      "category": "magic",
+      "name": "Distillation Lab",
+      "printedId": "MAG-029",
+      "preferredId": "MAG-029",
+      "effect": "Discard 1 card; add 2 Berry or Sweet strains with different names from your deck to your hand.",
+      "effectTags": [
+        "discard",
+        "deck_search",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4511-04"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-029"
+    },
+    {
+      "conceptKey": "earlier:4511-05",
+      "category": "magic",
+      "name": "Ignition Spark",
+      "printedId": "MAG-030",
+      "preferredId": "MAG-030",
+      "effect": "Target 1 Gas strain you control; it gains +400 ATK, and if it destroys a strain by battle, inflict 300 damage.",
+      "effectTags": [
+        "stat_modifier",
+        "battle_destroy_trigger",
+        "lp_damage",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4511-05"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-030"
+    },
+    {
+      "conceptKey": "earlier:4511-06",
+      "category": "trap",
+      "name": "Thorn Ambush",
+      "printedId": "TRP-021",
+      "preferredId": "TRP-021",
+      "effect": "When an opponent declares an attack: Destroy the attacking strain if its ATK is 1500 or less.",
+      "effectTags": [
+        "attack_trigger",
+        "destroy",
+        "stat_threshold"
+      ],
+      "sourceAppearances": [
+        "4511-06"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-021"
+    },
+    {
+      "conceptKey": "earlier:4511-07",
+      "category": "trap",
+      "name": "Frost Mirror",
+      "printedId": "TRP-022",
+      "preferredId": "TRP-022",
+      "effect": "When an opponent activates a Magic card that targets a strain you control: Negate it and bounce 1 card.",
+      "effectTags": [
+        "magic_counter",
+        "return_to_hand",
+        "targeted_effect"
+      ],
+      "sourceAppearances": [
+        "4511-07"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-022"
+    },
+    {
+      "conceptKey": "earlier:4511-08",
+      "category": "trap",
+      "name": "Amber Lockdown",
+      "printedId": "TRP-023",
+      "preferredId": "TRP-023",
+      "effect": "Activate when your opponent Special Summons a strain: Negate its effects until the end of this turn.",
+      "effectTags": [
+        "special_deploy_trigger",
+        "ability_suppress"
+      ],
+      "sourceAppearances": [
+        "4511-08"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-023"
+    },
+    {
+      "conceptKey": "earlier:4511-09",
+      "category": "trap",
+      "name": "Toxic Vent",
+      "printedId": "TRP-024",
+      "preferredId": "TRP-024",
+      "effect": "When a Gas or Earth strain you control is destroyed: All opponent strains lose 300 ATK permanently.",
+      "effectTags": [
+        "destroy_trigger",
+        "stat_modifier",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4511-09"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-024"
+    },
+    {
+      "conceptKey": "earlier:4516-01",
+      "category": "magic",
+      "name": "Nectar Drip",
+      "printedId": "MAG-031",
+      "preferredId": "MAG-031",
+      "effect": "Target 1 Tropical strain you control; it gains +300 ATK and cannot be targeted by Trap effects this turn.",
+      "effectTags": [
+        "stat_modifier",
+        "trap_target_immunity",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4516-01"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-031"
+    },
+    {
+      "conceptKey": "earlier:4516-02",
+      "category": "magic",
+      "name": "Berry Harvest",
+      "printedId": "MAG-032",
+      "preferredId": "MAG-032",
+      "effect": "Draw 1 card for each revealed Berry strain you control (max 3).",
+      "effectTags": [
+        "draw",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4516-02"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-032"
+    },
+    {
+      "conceptKey": "earlier:4516-03",
+      "category": "magic",
+      "name": "Caramelize",
+      "printedId": "MAG-033",
+      "preferredId": "MAG-033",
+      "effect": "Target 1 Sweet strain; switch its ATK and DEF until the end of this turn, then gain +200 ATK.",
+      "effectTags": [
+        "stat_swap",
+        "stat_modifier",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4516-03"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-033"
+    },
+    {
+      "conceptKey": "earlier:4516-04",
+      "category": "magic",
+      "name": "Octane Boost",
+      "printedId": "MAG-034",
+      "preferredId": "MAG-034",
+      "effect": "All revealed Gas strains you control gain +400 ATK during this Battle Phase only.",
+      "effectTags": [
+        "stat_modifier",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4516-04"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-034"
+    },
+    {
+      "conceptKey": "earlier:4516-05",
+      "category": "magic",
+      "name": "Glacial Infusion",
+      "printedId": "MAG-035",
+      "preferredId": "MAG-035",
+      "effect": "Target 1 Frost strain in your hand; Special Summon it in Defense mode and draw 1 card.",
+      "effectTags": [
+        "special_deploy",
+        "draw",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4516-05"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-035"
+    },
+    {
+      "conceptKey": "earlier:4516-06",
+      "category": "trap",
+      "name": "Quicksand Pit",
+      "printedId": "TRP-025",
+      "preferredId": "TRP-025",
+      "effect": "When an opponent's strain declares an attack: Change all Attack mode strains your opponent controls to Defense mode.",
+      "effectTags": [
+        "attack_trigger",
+        "position_change"
+      ],
+      "sourceAppearances": [
+        "4516-06"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-025"
+    },
+    {
+      "conceptKey": "earlier:4516-07",
+      "category": "trap",
+      "name": "Canopy Snare",
+      "printedId": "TRP-026",
+      "preferredId": "TRP-026",
+      "effect": "When your opponent Special Summons a strain: Negate its effects and reduce its DEF to 0 this turn.",
+      "effectTags": [
+        "special_deploy_trigger",
+        "ability_suppress",
+        "stat_override"
+      ],
+      "sourceAppearances": [
+        "4516-07"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-026"
+    },
+    {
+      "conceptKey": "earlier:4516-08",
+      "category": "trap",
+      "name": "Sugar Crash",
+      "printedId": "TRP-027",
+      "preferredId": "TRP-027",
+      "effect": "Activate when an opponent's strain gains ATK from a card effect: Destroy that strain.",
+      "effectTags": [
+        "stat_gain_trigger",
+        "destroy"
+      ],
+      "sourceAppearances": [
+        "4516-08"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-027"
+    },
+    {
+      "conceptKey": "earlier:4516-09",
+      "category": "trap",
+      "name": "Backfire Blast",
+      "printedId": "TRP-028",
+      "preferredId": "TRP-028",
+      "effect": "When an opponent activates a Magic card: Inflict 400 damage to your opponent and negate the effect.",
+      "effectTags": [
+        "magic_counter",
+        "lp_damage"
+      ],
+      "sourceAppearances": [
+        "4516-09"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-028"
+    },
+    {
+      "conceptKey": "earlier:4517-01",
+      "category": "magic",
+      "name": "Terpene Distillate",
+      "printedId": "MAG-036",
+      "preferredId": "MAG-036",
+      "effect": "Target 1 revealed strain you control; it gains all effects of 1 Environment card in your discard pile this turn.",
+      "effectTags": [
+        "environment_copy",
+        "discard_target"
+      ],
+      "sourceAppearances": [
+        "4517-01"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-036"
+    },
+    {
+      "conceptKey": "earlier:4517-02",
+      "category": "magic",
+      "name": "Canopy Overgrowth",
+      "printedId": "MAG-037",
+      "preferredId": "MAG-037",
+      "effect": "Special Summon up to 2 Forest strains from your hand in Defense mode.",
+      "effectTags": [
+        "special_deploy",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4517-02"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-037"
+    },
+    {
+      "conceptKey": "earlier:4517-03",
+      "category": "magic",
+      "name": "Tectonic Shift",
+      "printedId": "MAG-038",
+      "preferredId": "MAG-038",
+      "effect": "Destroy 1 Environment card on the field, then add 1 Earth Environment from your deck to your hand.",
+      "effectTags": [
+        "environment_remove",
+        "deck_search",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4517-03"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-038"
+    },
+    {
+      "conceptKey": "earlier:4517-04",
+      "category": "magic",
+      "name": "Monsoon Surge",
+      "printedId": "MAG-039",
+      "preferredId": "MAG-039",
+      "effect": "Return all Trap cards on the field to their owners' hands; Tropical strains gain +200 ATK this turn.",
+      "effectTags": [
+        "return_to_hand",
+        "trap_target",
+        "stat_modifier",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4517-04"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-039"
+    },
+    {
+      "conceptKey": "earlier:4517-05",
+      "category": "magic",
+      "name": "Crystal Synergy",
+      "printedId": "MAG-040",
+      "preferredId": "MAG-040",
+      "effect": "If you control both a Berry and a Sweet strain: Draw 2 cards and gain 300 LP.",
+      "effectTags": [
+        "draw",
+        "lp_heal",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4517-05"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-040"
+    },
+    {
+      "conceptKey": "earlier:4517-06",
+      "category": "trap",
+      "name": "Frost Shatter",
+      "printedId": "TRP-029",
+      "preferredId": "TRP-029",
+      "effect": "When an opponent's strain activates its effect while you control a Frost strain: Negate the effect and destroy that strain.",
+      "effectTags": [
+        "strain_counter",
+        "destroy",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4517-06"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-029"
+    },
+    {
+      "conceptKey": "earlier:4517-07",
+      "category": "trap",
+      "name": "Fumes Ignition",
+      "printedId": "TRP-030",
+      "preferredId": "TRP-030",
+      "effect": "When an opponent activates a Magic card while you control a Gas strain: Inflict 500 damage to your opponent.",
+      "effectTags": [
+        "magic_trigger",
+        "lp_damage",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4517-07"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-030"
+    },
+    {
+      "conceptKey": "earlier:4517-08",
+      "category": "trap",
+      "name": "Venomous Thorns",
+      "printedId": "TRP-031",
+      "preferredId": "TRP-031",
+      "effect": "Target 1 attacking strain; its ATK becomes halved and it cannot attack next turn.",
+      "effectTags": [
+        "stat_multiplier",
+        "attack_lock",
+        "attack_trigger"
+      ],
+      "sourceAppearances": [
+        "4517-08"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-031"
+    },
+    {
+      "conceptKey": "earlier:4517-09",
+      "category": "trap",
+      "name": "Static Backlash",
+      "printedId": "TRP-032",
+      "preferredId": "TRP-032",
+      "effect": "When an opponent draws a card outside their Draw Phase: They must discard 1 random card.",
+      "effectTags": [
+        "draw_trigger",
+        "random_discard"
+      ],
+      "sourceAppearances": [
+        "4517-09"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-032"
+    },
+    {
+      "conceptKey": "earlier:4518-01",
+      "category": "magic",
+      "name": "Mycorrhizal Web",
+      "printedId": "MAG-041",
+      "preferredId": "MAG-041",
+      "effect": "All Earth and Forest strains you control gain +200 DEF and cannot be destroyed by card effects this turn.",
+      "effectTags": [
+        "stat_modifier",
+        "effect_protection",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4518-01"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-041"
+    },
+    {
+      "conceptKey": "earlier:4518-02",
+      "category": "magic",
+      "name": "Liquid Nitrogen",
+      "printedId": "MAG-042",
+      "preferredId": "MAG-042",
+      "effect": "Target 1 opponent strain; negate its effects and freeze it (it cannot attack) until your next turn.",
+      "effectTags": [
+        "ability_suppress",
+        "attack_lock"
+      ],
+      "sourceAppearances": [
+        "4518-02"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-042"
+    },
+    {
+      "conceptKey": "earlier:4518-03",
+      "category": "magic",
+      "name": "Sour Catalyst",
+      "printedId": "MAG-043",
+      "preferredId": "MAG-043",
+      "effect": "Target 1 Sweet or Berry strain; double its ATK during damage calculation only.",
+      "effectTags": [
+        "stat_multiplier",
+        "damage_calculation",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4518-03"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-043"
+    },
+    {
+      "conceptKey": "earlier:4518-04",
+      "category": "magic",
+      "name": "High Octane Refinery",
+      "printedId": "MAG-044",
+      "preferredId": "MAG-044",
+      "effect": "Send 1 Gas strain from your deck to the discard pile; draw 2 cards.",
+      "effectTags": [
+        "deck_to_discard",
+        "draw",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4518-04"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-044"
+    },
+    {
+      "conceptKey": "earlier:4518-05",
+      "category": "magic",
+      "name": "Sunset Pollination",
+      "printedId": "MAG-045",
+      "preferredId": "MAG-045",
+      "effect": "Special Summon 1 Tropical strain from your discard pile in Attack mode.",
+      "effectTags": [
+        "special_deploy",
+        "discard_recover",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4518-05"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-045"
+    },
+    {
+      "conceptKey": "earlier:4518-06",
+      "category": "trap",
+      "name": "Resin Overload",
+      "printedId": "TRP-033",
+      "preferredId": "TRP-033",
+      "effect": "When an opponent's strain gains ATK: Inflict damage to your opponent equal to the ATK gained.",
+      "effectTags": [
+        "stat_gain_trigger",
+        "lp_damage"
+      ],
+      "sourceAppearances": [
+        "4518-06"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-033"
+    },
+    {
+      "conceptKey": "earlier:4518-07",
+      "category": "trap",
+      "name": "Blackout Spores",
+      "printedId": "TRP-034",
+      "preferredId": "TRP-034",
+      "effect": "When your opponent activates a Magic card: Both players discard 1 random card, then negate the Magic.",
+      "effectTags": [
+        "magic_counter",
+        "random_discard"
+      ],
+      "sourceAppearances": [
+        "4518-07"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-034"
+    },
+    {
+      "conceptKey": "earlier:4518-08",
+      "category": "trap",
+      "name": "Subzero Snare",
+      "printedId": "TRP-035",
+      "preferredId": "TRP-035",
+      "effect": "When an opponent Special Summons a strain: Change it to Defense mode and reduce its DEF by 400.",
+      "effectTags": [
+        "special_deploy_trigger",
+        "position_change",
+        "stat_modifier"
+      ],
+      "sourceAppearances": [
+        "4518-08"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-035"
+    },
+    {
+      "conceptKey": "earlier:4518-09",
+      "category": "trap",
+      "name": "Combustion Trap",
+      "printedId": "TRP-036",
+      "preferredId": "TRP-036",
+      "effect": "When a Gas strain you control is targeted for an attack: Destroy all Attack mode strains your opponent controls.",
+      "effectTags": [
+        "attack_trigger",
+        "destroy",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4518-09"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-036"
+    },
+    {
+      "conceptKey": "earlier:4519-01",
+      "category": "magic",
+      "name": "Bio-Dome Overgrowth",
+      "printedId": "MAG-046",
+      "preferredId": "MAG-046",
+      "effect": "Activate only while you control an Environment card: Special Summon 1 Forest or Tropical strain from your deck.",
+      "effectTags": [
+        "environment_control",
+        "special_deploy",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4519-01"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-046"
+    },
+    {
+      "conceptKey": "earlier:4519-02",
+      "category": "magic",
+      "name": "Crystal Solvent",
+      "printedId": "MAG-047",
+      "preferredId": "MAG-047",
+      "effect": "Destroy 1 Trap card on the field; if you control a Berry or Frost strain, draw 1 card.",
+      "effectTags": [
+        "destroy",
+        "trap_target",
+        "draw",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4519-02"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-047"
+    },
+    {
+      "conceptKey": "earlier:4519-03",
+      "category": "magic",
+      "name": "Solar Flare Infusion",
+      "printedId": "MAG-048",
+      "preferredId": "MAG-048",
+      "effect": "All revealed Tropical and Earth strains you control gain +300 ATK and piercing damage this turn.",
+      "effectTags": [
+        "stat_modifier",
+        "piercing",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4519-03"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-048"
+    },
+    {
+      "conceptKey": "earlier:4519-04",
+      "category": "magic",
+      "name": "Sweet Nectar Rejuvenation",
+      "printedId": "MAG-049",
+      "preferredId": "MAG-049",
+      "effect": "Target up to 2 Sweet or Berry strains in your discard pile; shuffle them into your deck and gain 400 LP.",
+      "effectTags": [
+        "discard_to_deck",
+        "shuffle",
+        "lp_heal",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4519-04"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-049"
+    },
+    {
+      "conceptKey": "earlier:4519-05",
+      "category": "magic",
+      "name": "Apex Hybridization",
+      "printedId": "MAG-050",
+      "preferredId": "MAG-050",
+      "effect": "Tribute 2 strains with different attributes; Special Summon 1 High-Level strain from your hand or deck.",
+      "effectTags": [
+        "sacrifice",
+        "special_deploy",
+        "level_filter",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4519-05"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-050"
+    },
+    {
+      "conceptKey": "earlier:4519-06",
+      "category": "trap",
+      "name": "Glacial Lockdown",
+      "printedId": "TRP-037",
+      "preferredId": "TRP-037",
+      "effect": "When an opponent declares an attack: Negate the attack and end the Battle Phase if you control a Frost strain.",
+      "effectTags": [
+        "attack_cancel",
+        "end_battle",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4519-06"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-037"
+    },
+    {
+      "conceptKey": "earlier:4519-07",
+      "category": "trap",
+      "name": "Toxic Spore Burst",
+      "printedId": "TRP-038",
+      "preferredId": "TRP-038",
+      "effect": "When your Forest or Earth strain is destroyed by battle: Inflict 400 damage to your opponent and reduce 1 opponent strain's ATK by 300.",
+      "effectTags": [
+        "battle_destroy_trigger",
+        "lp_damage",
+        "stat_modifier",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4519-07"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-038"
+    },
+    {
+      "conceptKey": "earlier:4519-08",
+      "category": "trap",
+      "name": "Ignition Overload",
+      "printedId": "TRP-039",
+      "preferredId": "TRP-039",
+      "effect": "When an opponent activates a Magic card: Destroy 1 Gas strain you control; negate the activation and destroy all Magic/Trap cards they control.",
+      "effectTags": [
+        "magic_counter",
+        "sacrifice",
+        "destroy",
+        "type_filter"
+      ],
+      "sourceAppearances": [
+        "4519-08"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-039"
+    },
+    {
+      "conceptKey": "earlier:4519-09",
+      "category": "trap",
+      "name": "Sugar Rush Rebound",
+      "printedId": "TRP-040",
+      "preferredId": "TRP-040",
+      "effect": "When an opponent's strain gains ATK from a card effect: Return that strain to the hand and inflict 300 damage.",
+      "effectTags": [
+        "stat_gain_trigger",
+        "return_to_hand",
+        "lp_damage"
+      ],
+      "sourceAppearances": [
+        "4519-09"
+      ],
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-040"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:1",
+      "category": "magic",
+      "name": "Hybrid Graft",
+      "printedId": "MAG-051 (appears so; ambiguous)",
+      "preferredId": "MAG-031",
+      "sourceAppearances": [
+        "1000024534.jpg:1"
+      ],
+      "effect": "Target 2 different strains you control; combine their ATK until end of turn, then draw 1 card.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-086"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:2",
+      "category": "magic",
+      "name": "Nitrogen Surge",
+      "printedId": "MAG-032",
+      "preferredId": "MAG-032",
+      "sourceAppearances": [
+        "1000024534.jpg:2"
+      ],
+      "effect": "All Forest and Earth strains you control gain +300 ATK and cannot be destroyed by opponent’s card effects until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-087"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:3",
+      "category": "magic",
+      "name": "Photosynthetic Booster",
+      "printedId": "MAG-033",
+      "preferredId": "MAG-033",
+      "sourceAppearances": [
+        "1000024534.jpg:3"
+      ],
+      "effect": "Add 1 Solar or Tropical strain from your deck to your hand. If you control a Sun strain, you can Special Summon it instead.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-088"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:4",
+      "category": "magic",
+      "name": "Enzyme Catalyst",
+      "printedId": "MAG-034",
+      "preferredId": "MAG-034",
+      "sourceAppearances": [
+        "1000024534.jpg:4"
+      ],
+      "effect": "Target 1 strain you control; activate its on-summon effect again. Draw 1 card.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-089"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:5",
+      "category": "magic",
+      "name": "Spore Dispersal",
+      "printedId": "MAG-035",
+      "preferredId": "MAG-035",
+      "sourceAppearances": [
+        "1000024534.jpg:5"
+      ],
+      "effect": "Target 1 Forest or Fungal strain you control; opponent’s strains lose 300 ATK and DEF for each strain you control.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-090"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:6",
+      "category": "magic",
+      "name": "Genetic Resequence",
+      "printedId": "MAG-036",
+      "preferredId": "MAG-036",
+      "sourceAppearances": [
+        "1000024534.jpg:6"
+      ],
+      "effect": "Shuffle 3 strains from your discard pile into your deck; Special Summon 1 Level 4 or lower strain from your deck.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-091"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:7",
+      "category": "trap",
+      "name": "Bramble Barrier",
+      "printedId": "TRP-025",
+      "preferredId": "TRP-025",
+      "sourceAppearances": [
+        "1000024534.jpg:7"
+      ],
+      "effect": "When an opponent declares an attack: Negate the attack, and if you control a Forest strain, inflict 400 damage to your opponent.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-052"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:8",
+      "category": "trap",
+      "name": "Venomous Miasma",
+      "printedId": "TRP-026",
+      "preferredId": "TRP-026",
+      "sourceAppearances": [
+        "1000024534.jpg:8"
+      ],
+      "effect": "Activate when your opponent Special Summons a strain: Reduce its ATK to 0 and negate its effects this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-053"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:9",
+      "category": "trap",
+      "name": "Deep Root Trap",
+      "printedId": "TRP-027",
+      "preferredId": "TRP-027",
+      "sourceAppearances": [
+        "1000024534.jpg:9"
+      ],
+      "effect": "When an opponent activates a Magic card: Negate the activation, then target 1 strain your opponent controls and switch it to Defense mode.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-054"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:1",
+      "category": "magic",
+      "name": "Sapphire Resin",
+      "printedId": "MAG-037",
+      "preferredId": "MAG-037",
+      "sourceAppearances": [
+        "1000024535.jpg:1"
+      ],
+      "effect": "Target 1 strain you control; it gains +300 DEF and cannot be targeted by opponent’s Magic cards this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-092"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:2",
+      "category": "magic",
+      "name": "Wildfire Bloom",
+      "printedId": "MAG-038",
+      "preferredId": "MAG-038",
+      "sourceAppearances": [
+        "1000024535.jpg:2"
+      ],
+      "effect": "Destroy 1 Forest strain you control; inflict 500 damage to your opponent and draw 1 card.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-093"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:3",
+      "category": "magic",
+      "name": "Solar Prism",
+      "printedId": "MAG-039",
+      "preferredId": "MAG-039",
+      "sourceAppearances": [
+        "1000024535.jpg:3"
+      ],
+      "effect": "All Solar and Tropical strains you control gain +250 ATK until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-094"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:4",
+      "category": "magic",
+      "name": "Fungal Symbiosis",
+      "printedId": "MAG-040",
+      "preferredId": "MAG-040",
+      "sourceAppearances": [
+        "1000024535.jpg:4"
+      ],
+      "effect": "Special Summon 1 Level 3 or lower Fungal strain from your discard pile in Defense mode.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-095"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:5",
+      "category": "magic",
+      "name": "Thermal Distiller",
+      "printedId": "MAG-041",
+      "preferredId": "MAG-041",
+      "sourceAppearances": [
+        "1000024535.jpg:5"
+      ],
+      "effect": "Discard 1 Magic card; add 1 Gas or Berry strain from your deck to your hand.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-096"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:6",
+      "category": "magic",
+      "name": "Ember Spore",
+      "printedId": "MAG-042",
+      "preferredId": "MAG-042",
+      "sourceAppearances": [
+        "1000024535.jpg:6"
+      ],
+      "effect": "Target 1 opponent strain; reduce its ATK by 400 until the end of this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-097"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:7",
+      "category": "trap",
+      "name": "Briar Snare",
+      "printedId": "TRP-028",
+      "preferredId": "TRP-028",
+      "sourceAppearances": [
+        "1000024535.jpg:7"
+      ],
+      "effect": "When an opponent declares an attack: Negate the attack and switch the attacking strain to Defense mode.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-055"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:8",
+      "category": "trap",
+      "name": "Cryo Shatter",
+      "printedId": "TRP-029",
+      "preferredId": "TRP-029",
+      "sourceAppearances": [
+        "1000024535.jpg:8"
+      ],
+      "effect": "When an opponent Special Summons a strain: Destroy it if its DEF is 1200 or less.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-056"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:9",
+      "category": "trap",
+      "name": "Toxic Spore Trap",
+      "printedId": "TRP-030",
+      "preferredId": "TRP-030",
+      "sourceAppearances": [
+        "1000024535.jpg:9"
+      ],
+      "effect": "When an opponent activates a Trap card: Negate the activation and inflict 300 damage to your opponent.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-057"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:1",
+      "category": "magic",
+      "name": "Nectar Overload",
+      "printedId": "MAG-043",
+      "preferredId": "MAG-043",
+      "sourceAppearances": [
+        "1000024536.jpg:1"
+      ],
+      "effect": "All Sweet strains you control gain +300 ATK and +200 DEF until the end of this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-098"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:2",
+      "category": "magic",
+      "name": "Subterranean Mycelium",
+      "printedId": "MAG-044",
+      "preferredId": "MAG-044",
+      "sourceAppearances": [
+        "1000024536.jpg:2"
+      ],
+      "effect": "Search your deck for 1 Earth strain and add it to your hand, then draw 1 card.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-099"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:3",
+      "category": "magic",
+      "name": "Glacial Pulse",
+      "printedId": "MAG-045",
+      "preferredId": "MAG-045",
+      "sourceAppearances": [
+        "1000024536.jpg:3"
+      ],
+      "effect": "Target 1 Frost strain you control; it cannot be destroyed by battle this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-100"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:4",
+      "category": "magic",
+      "name": "Chlorophyll Surge",
+      "printedId": "MAG-046",
+      "preferredId": "MAG-046",
+      "sourceAppearances": [
+        "1000024536.jpg:4"
+      ],
+      "effect": "Target 1 Forest strain you control; it gains +400 ATK until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-101"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:5",
+      "category": "magic",
+      "name": "Vapor Condensate",
+      "printedId": "MAG-047",
+      "preferredId": "MAG-047",
+      "sourceAppearances": [
+        "1000024536.jpg:5"
+      ],
+      "effect": "Return 1 card from your discard pile to your deck and draw 1 card.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-102"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:6",
+      "category": "magic",
+      "name": "Solar Flare Pulse",
+      "printedId": "MAG-048",
+      "preferredId": "MAG-048",
+      "sourceAppearances": [
+        "1000024536.jpg:6"
+      ],
+      "effect": "Destroy 1 opponent backrow card if you control a Solar strain.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-103"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:7",
+      "category": "trap",
+      "name": "Thorn Wall",
+      "printedId": "TRP-031",
+      "preferredId": "TRP-031",
+      "sourceAppearances": [
+        "1000024536.jpg:7"
+      ],
+      "effect": "When an opponent declares a direct attack: Negate the attack and gain 400 LP.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-058"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:8",
+      "category": "trap",
+      "name": "Frost Prison",
+      "printedId": "TRP-032",
+      "preferredId": "TRP-032",
+      "sourceAppearances": [
+        "1000024536.jpg:8"
+      ],
+      "effect": "Target 1 opponent strain; it cannot attack or change battle position this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-059"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:9",
+      "category": "trap",
+      "name": "Acid Corrosion",
+      "printedId": "TRP-033",
+      "preferredId": "TRP-033",
+      "sourceAppearances": [
+        "1000024536.jpg:9"
+      ],
+      "effect": "When a strain you control is destroyed: Destroy 1 face-up card your opponent controls.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-060"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:1",
+      "category": "magic",
+      "name": "Berry Extract",
+      "printedId": "MAG-049",
+      "preferredId": "MAG-049",
+      "sourceAppearances": [
+        "1000024537.jpg:1"
+      ],
+      "effect": "Target 1 Berry strain you control; gain 400 LP and draw 1 card.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-104"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:2",
+      "category": "magic",
+      "name": "Magma Core",
+      "printedId": "MAG-050",
+      "preferredId": "MAG-050",
+      "sourceAppearances": [
+        "1000024537.jpg:2"
+      ],
+      "effect": "All Gas and Earth strains you control gain +250 ATK until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "MAG-105"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:3",
+      "category": "magic",
+      "name": "Canopy Shield",
+      "printedId": "MAG-051",
+      "preferredId": "MAG-051",
+      "sourceAppearances": [
+        "1000024537.jpg:3"
+      ],
+      "effect": "All Forest strains you control cannot be targeted by opponent’s Trap effects this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-051"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:4",
+      "category": "magic",
+      "name": "Spore Bloom",
+      "printedId": "MAG-052",
+      "preferredId": "MAG-052",
+      "sourceAppearances": [
+        "1000024537.jpg:4"
+      ],
+      "effect": "Special Summon 1 Level 4 or lower strain from your hand in Attack mode.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-052"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:5",
+      "category": "magic",
+      "name": "Refinery Catalyst",
+      "printedId": "MAG-053",
+      "preferredId": "MAG-053",
+      "sourceAppearances": [
+        "1000024537.jpg:5"
+      ],
+      "effect": "Target 1 Magic card in your discard pile; add it to your hand.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-053"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:6",
+      "category": "magic",
+      "name": "Tropical Surge",
+      "printedId": "MAG-054",
+      "preferredId": "MAG-054",
+      "sourceAppearances": [
+        "1000024537.jpg:6"
+      ],
+      "effect": "Return up to 2 opponent strains with 1000 or less ATK to their hand.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-054"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:7",
+      "category": "trap",
+      "name": "Root Lock",
+      "printedId": "TRP-034",
+      "preferredId": "TRP-034",
+      "sourceAppearances": [
+        "1000024537.jpg:7"
+      ],
+      "effect": "When your opponent summons a strain: Negate its effects until the end of this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-061"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:8",
+      "category": "trap",
+      "name": "Blizzard Gust",
+      "printedId": "TRP-035",
+      "preferredId": "TRP-035",
+      "sourceAppearances": [
+        "1000024537.jpg:8"
+      ],
+      "effect": "When an opponent declares an attack: Reduce the attacking strain’s ATK by 500 this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-062"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:9",
+      "category": "trap",
+      "name": "Venom Barrier",
+      "printedId": "TRP-036",
+      "preferredId": "TRP-036",
+      "sourceAppearances": [
+        "1000024537.jpg:9"
+      ],
+      "effect": "When an opponent activates a Magic card: Inflict 400 damage to your opponent.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-063"
+    },
+    {
+      "conceptKey": "batch1:1000024538.jpg:1",
+      "category": "magic",
+      "name": "Helix Fusion",
+      "printedId": "MAG-055",
+      "preferredId": "MAG-055",
+      "sourceAppearances": [
+        "1000024538.jpg:1"
+      ],
+      "effect": "Fuse 2 strains you control to Special Summon 1 Hybrid strain from your hand or deck.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-055"
+    },
+    {
+      "conceptKey": "batch1:1000024538.jpg:2",
+      "category": "magic",
+      "name": "Resin Armor",
+      "printedId": "MAG-056",
+      "preferredId": "MAG-056",
+      "sourceAppearances": [
+        "1000024538.jpg:2"
+      ],
+      "effect": "Target 1 strain you control; it gains +500 DEF until the end of this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-056"
+    },
+    {
+      "conceptKey": "batch1:1000024538.jpg:3",
+      "category": "magic",
+      "name": "Sundrenched Grove",
+      "printedId": "MAG-057",
+      "preferredId": "MAG-057",
+      "sourceAppearances": [
+        "1000024538.jpg:3"
+      ],
+      "effect": "Draw 1 card for each Solar strain you control, up to 2 cards.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-057"
+    },
+    {
+      "conceptKey": "batch1:1000024538.jpg:4",
+      "category": "magic",
+      "name": "Mycelial Pulse",
+      "printedId": "MAG-058",
+      "preferredId": "MAG-058",
+      "sourceAppearances": [
+        "1000024538.jpg:4"
+      ],
+      "effect": "Target 1 opponent strain; switch its battle position and reduce its DEF by 300.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-058"
+    },
+    {
+      "conceptKey": "batch1:1000024538.jpg:5",
+      "category": "magic",
+      "name": "Alchemical Still",
+      "printedId": "MAG-059",
+      "preferredId": "MAG-059",
+      "sourceAppearances": [
+        "1000024538.jpg:5"
+      ],
+      "effect": "Add 1 Berry or Sweet strain from your deck to your hand.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-059"
+    },
+    {
+      "conceptKey": "batch1:1000024538.jpg:6",
+      "category": "magic",
+      "name": "Thermal Vent",
+      "printedId": "MAG-060",
+      "preferredId": "MAG-060",
+      "sourceAppearances": [
+        "1000024538.jpg:6"
+      ],
+      "effect": "Destroy 1 Gas strain you control; destroy 1 Magic or Trap card your opponent controls.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-060"
+    },
+    {
+      "conceptKey": "batch1:1000024538.jpg:7",
+      "category": "trap",
+      "name": "Bramble Ambush",
+      "printedId": "TRP-037",
+      "preferredId": "TRP-037",
+      "sourceAppearances": [
+        "1000024538.jpg:7"
+      ],
+      "effect": "When an opponent declares an attack: Destroy the attacking strain if its DEF is 1400 or less.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-064"
+    },
+    {
+      "conceptKey": "batch1:1000024538.jpg:8",
+      "category": "trap",
+      "name": "Permafrost Trap",
+      "printedId": "TRP-038",
+      "preferredId": "TRP-038",
+      "sourceAppearances": [
+        "1000024538.jpg:8"
+      ],
+      "effect": "When your opponent Special Summons a strain: It cannot attack this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-065"
+    },
+    {
+      "conceptKey": "batch1:1000024538.jpg:9",
+      "category": "trap",
+      "name": "Spore Contagion",
+      "printedId": "TRP-039",
+      "preferredId": "TRP-039",
+      "sourceAppearances": [
+        "1000024538.jpg:9"
+      ],
+      "effect": "When a strain you control is destroyed: All opponent strains lose 200 ATK until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-066"
+    },
+    {
+      "conceptKey": "batch2:1000024539.jpg:1",
+      "category": "magic",
+      "name": "Spore Harvest",
+      "printedId": "MAG-061",
+      "preferredId": "MAG-061",
+      "sourceAppearances": [
+        "1000024539.jpg:1"
+      ],
+      "effect": "Draw 1 card if you control a Fungal or Berry strain.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-061"
+    },
+    {
+      "conceptKey": "batch2:1000024539.jpg:2",
+      "category": "magic",
+      "name": "Solar Catalyst",
+      "printedId": "MAG-062",
+      "preferredId": "MAG-062",
+      "sourceAppearances": [
+        "1000024539.jpg:2"
+      ],
+      "effect": "Target 1 Solar strain you control; it gains +400 ATK until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-062"
+    },
+    {
+      "conceptKey": "batch2:1000024539.jpg:3",
+      "category": "magic",
+      "name": "Hydroponic Surge",
+      "printedId": "MAG-063",
+      "preferredId": "MAG-063",
+      "sourceAppearances": [
+        "1000024539.jpg:3"
+      ],
+      "effect": "All Tropical and Forest strains you control gain +200 DEF until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-063"
+    },
+    {
+      "conceptKey": "batch2:1000024539.jpg:4",
+      "category": "magic",
+      "name": "Distillation Pulse",
+      "printedId": "MAG-064",
+      "preferredId": "MAG-064",
+      "sourceAppearances": [
+        "1000024539.jpg:4"
+      ],
+      "effect": "Target 1 card in your opponent's discard pile; banish it.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-064"
+    },
+    {
+      "conceptKey": "batch2:1000024539.jpg:5",
+      "category": "magic",
+      "name": "Ember Bloom",
+      "printedId": "MAG-065",
+      "preferredId": "MAG-065",
+      "sourceAppearances": [
+        "1000024539.jpg:5"
+      ],
+      "effect": "Destroy 1 Gas strain you control; inflict 400 damage to your opponent.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-065"
+    },
+    {
+      "conceptKey": "batch2:1000024539.jpg:6",
+      "category": "magic",
+      "name": "Deep Mycelium",
+      "printedId": "MAG-066",
+      "preferredId": "MAG-066",
+      "sourceAppearances": [
+        "1000024539.jpg:6"
+      ],
+      "effect": "Search your deck for 1 Earth or Fungal strain and add it to your hand.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-066"
+    },
+    {
+      "conceptKey": "batch2:1000024539.jpg:7",
+      "category": "trap",
+      "name": "Briar Barrier",
+      "printedId": "TRP-040",
+      "preferredId": "TRP-040",
+      "sourceAppearances": [
+        "1000024539.jpg:7"
+      ],
+      "effect": "When an opponent declares an attack: Negate the attack and gain 300 LP.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number already occupied by earlier source concept",
+      "proposedCollectorId": "TRP-067"
+    },
+    {
+      "conceptKey": "batch2:1000024539.jpg:8",
+      "category": "trap",
+      "name": "Frost Snare",
+      "printedId": "TRP-041",
+      "preferredId": "TRP-041",
+      "sourceAppearances": [
+        "1000024539.jpg:8"
+      ],
+      "effect": "When an opponent Special Summons a strain: Switch it to Defense mode.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-041"
+    },
+    {
+      "conceptKey": "batch2:1000024539.jpg:9",
+      "category": "trap",
+      "name": "Toxic Vapor",
+      "printedId": "TRP-042",
+      "preferredId": "TRP-042",
+      "sourceAppearances": [
+        "1000024539.jpg:9"
+      ],
+      "effect": "When an opponent activates a Magic card: Negate the activation.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-042"
+    },
+    {
+      "conceptKey": "batch2:1000024540.jpg:1",
+      "category": "magic",
+      "name": "Nectar Infusion",
+      "printedId": "MAG-067",
+      "preferredId": "MAG-067",
+      "sourceAppearances": [
+        "1000024540.jpg:1"
+      ],
+      "effect": "Target 1 Sweet strain you control; gain 500 LP.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-067"
+    },
+    {
+      "conceptKey": "batch2:1000024540.jpg:2",
+      "category": "magic",
+      "name": "Basalt Shield",
+      "printedId": "MAG-068",
+      "preferredId": "MAG-068",
+      "sourceAppearances": [
+        "1000024540.jpg:2"
+      ],
+      "effect": "All Earth strains you control gain +300 DEF until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-068"
+    },
+    {
+      "conceptKey": "batch2:1000024540.jpg:3",
+      "category": "magic",
+      "name": "Monsoon Bloom",
+      "printedId": "MAG-069",
+      "preferredId": "MAG-069",
+      "sourceAppearances": [
+        "1000024540.jpg:3"
+      ],
+      "effect": "Special Summon 1 Level 3 or lower Tropical strain from your hand.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-069"
+    },
+    {
+      "conceptKey": "batch2:1000024540.jpg:4",
+      "category": "magic",
+      "name": "Spore Resonance",
+      "printedId": "MAG-070",
+      "preferredId": "MAG-070",
+      "sourceAppearances": [
+        "1000024540.jpg:4"
+      ],
+      "effect": "All Fungal strains you control gain +250 ATK until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-070"
+    },
+    {
+      "conceptKey": "batch2:1000024540.jpg:5",
+      "category": "magic",
+      "name": "Solar Flare Burst",
+      "printedId": "MAG-071",
+      "preferredId": "MAG-071",
+      "sourceAppearances": [
+        "1000024540.jpg:5"
+      ],
+      "effect": "Destroy 1 opponent strain with 1200 or less ATK.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-071"
+    },
+    {
+      "conceptKey": "batch2:1000024540.jpg:6",
+      "category": "magic",
+      "name": "Genetic Splice",
+      "printedId": "MAG-072",
+      "preferredId": "MAG-072",
+      "sourceAppearances": [
+        "1000024540.jpg:6"
+      ],
+      "effect": "Target 1 strain you control; it gains +300 ATK and +300 DEF this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-072"
+    },
+    {
+      "conceptKey": "batch2:1000024540.jpg:7",
+      "category": "trap",
+      "name": "Thorn Trap",
+      "printedId": "TRP-043",
+      "preferredId": "TRP-043",
+      "sourceAppearances": [
+        "1000024540.jpg:7"
+      ],
+      "effect": "When an opponent declares an attack: Inflict 300 damage to your opponent.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-043"
+    },
+    {
+      "conceptKey": "batch2:1000024540.jpg:8",
+      "category": "trap",
+      "name": "Glacial Lock",
+      "printedId": "TRP-044",
+      "preferredId": "TRP-044",
+      "sourceAppearances": [
+        "1000024540.jpg:8"
+      ],
+      "effect": "When your opponent summons a strain: It cannot change position this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-044"
+    },
+    {
+      "conceptKey": "batch2:1000024540.jpg:9",
+      "category": "trap",
+      "name": "Acid Mist Trap",
+      "printedId": "TRP-045",
+      "preferredId": "TRP-045",
+      "sourceAppearances": [
+        "1000024540.jpg:9"
+      ],
+      "effect": "When an opponent activates a Trap card: Destroy 1 Magic or Trap card they control.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-045"
+    },
+    {
+      "conceptKey": "batch2:1000024541.jpg:1",
+      "category": "magic",
+      "name": "Berry Surge",
+      "printedId": "MAG-073",
+      "preferredId": "MAG-073",
+      "sourceAppearances": [
+        "1000024541.jpg:1"
+      ],
+      "effect": "All Berry strains you control gain +250 ATK until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-073"
+    },
+    {
+      "conceptKey": "batch2:1000024541.jpg:2",
+      "category": "magic",
+      "name": "Thermal Surge",
+      "printedId": "MAG-074",
+      "preferredId": "MAG-074",
+      "sourceAppearances": [
+        "1000024541.jpg:2"
+      ],
+      "effect": "Target 1 Gas strain you control; it gains +400 ATK until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-074"
+    },
+    {
+      "conceptKey": "batch2:1000024541.jpg:3",
+      "category": "magic",
+      "name": "Root Sanctuary",
+      "printedId": "MAG-075",
+      "preferredId": "MAG-075",
+      "sourceAppearances": [
+        "1000024541.jpg:3"
+      ],
+      "effect": "Target 1 Forest strain you control; it cannot be destroyed by card effects this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-075"
+    },
+    {
+      "conceptKey": "batch2:1000024541.jpg:4",
+      "category": "magic",
+      "name": "Prism Refraction",
+      "printedId": "MAG-076",
+      "preferredId": "MAG-076",
+      "sourceAppearances": [
+        "1000024541.jpg:4"
+      ],
+      "effect": "Draw 1 card, then discard 1 card.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-076"
+    },
+    {
+      "conceptKey": "batch2:1000024541.jpg:5",
+      "category": "magic",
+      "name": "Spore Overgrowth",
+      "printedId": "MAG-077",
+      "preferredId": "MAG-077",
+      "sourceAppearances": [
+        "1000024541.jpg:5"
+      ],
+      "effect": "Special Summon 1 Level 4 or lower Earth or Fungal strain from your hand.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-077"
+    },
+    {
+      "conceptKey": "batch2:1000024541.jpg:6",
+      "category": "magic",
+      "name": "Nectar Concentrate",
+      "printedId": "MAG-078",
+      "preferredId": "MAG-078",
+      "sourceAppearances": [
+        "1000024541.jpg:6"
+      ],
+      "effect": "Target 1 Sweet or Berry strain you control; it gains +300 ATK this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-078"
+    },
+    {
+      "conceptKey": "batch2:1000024541.jpg:7",
+      "category": "trap",
+      "name": "Bramble Snare",
+      "printedId": "TRP-046",
+      "preferredId": "TRP-046",
+      "sourceAppearances": [
+        "1000024541.jpg:7"
+      ],
+      "effect": "When an opponent declares a direct attack: Negate the attack.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-046"
+    },
+    {
+      "conceptKey": "batch2:1000024541.jpg:8",
+      "category": "trap",
+      "name": "Cryo Prison",
+      "printedId": "TRP-047",
+      "preferredId": "TRP-047",
+      "sourceAppearances": [
+        "1000024541.jpg:8"
+      ],
+      "effect": "Target 1 opponent strain; reduce its ATK by 500 until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-047"
+    },
+    {
+      "conceptKey": "batch2:1000024541.jpg:9",
+      "category": "trap",
+      "name": "Venom Spore Trap",
+      "printedId": "TRP-048",
+      "preferredId": "TRP-048",
+      "sourceAppearances": [
+        "1000024541.jpg:9"
+      ],
+      "effect": "When a strain you control is destroyed: Inflict 300 damage to your opponent.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-048"
+    },
+    {
+      "conceptKey": "batch2:1000024542.jpg:1",
+      "category": "magic",
+      "name": "Solar Harvest",
+      "printedId": "MAG-079",
+      "preferredId": "MAG-079",
+      "sourceAppearances": [
+        "1000024542.jpg:1"
+      ],
+      "effect": "Search your deck for 1 Solar strain and add it to your hand.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-079"
+    },
+    {
+      "conceptKey": "batch2:1000024542.jpg:2",
+      "category": "magic",
+      "name": "Vapor Infusion",
+      "printedId": "MAG-080",
+      "preferredId": "MAG-080",
+      "sourceAppearances": [
+        "1000024542.jpg:2"
+      ],
+      "effect": "Target 1 Gas strain you control; it cannot be destroyed by battle this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-080"
+    },
+    {
+      "conceptKey": "batch2:1000024542.jpg:3",
+      "category": "magic",
+      "name": "Tropical Canopy",
+      "printedId": "MAG-081",
+      "preferredId": "MAG-081",
+      "sourceAppearances": [
+        "1000024542.jpg:3"
+      ],
+      "effect": "All Tropical strains you control gain +250 ATK until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-081"
+    },
+    {
+      "conceptKey": "batch2:1000024542.jpg:4",
+      "category": "magic",
+      "name": "Mycelial Bloom",
+      "printedId": "MAG-082",
+      "preferredId": "MAG-082",
+      "sourceAppearances": [
+        "1000024542.jpg:4"
+      ],
+      "effect": "Target 1 Fungal strain you control; gain 400 LP.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-082"
+    },
+    {
+      "conceptKey": "batch2:1000024542.jpg:5",
+      "category": "magic",
+      "name": "Earth Crest",
+      "printedId": "MAG-083",
+      "preferredId": "MAG-083",
+      "sourceAppearances": [
+        "1000024542.jpg:5"
+      ],
+      "effect": "Target 1 Earth strain you control; it gains +400 DEF until end of turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-083"
+    },
+    {
+      "conceptKey": "batch2:1000024542.jpg:6",
+      "category": "magic",
+      "name": "Essence Extraction",
+      "printedId": "MAG-084",
+      "preferredId": "MAG-084",
+      "sourceAppearances": [
+        "1000024542.jpg:6"
+      ],
+      "effect": "Target 1 card in your discard pile; shuffle it into your deck and draw 1 card.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "MAG-084"
+    },
+    {
+      "conceptKey": "batch2:1000024542.jpg:7",
+      "category": "trap",
+      "name": "Thorn Ambush",
+      "printedId": "TRP-049",
+      "preferredId": "TRP-049",
+      "sourceAppearances": [
+        "1000024542.jpg:7"
+      ],
+      "effect": "When an opponent declares an attack: Destroy the attacking strain if its ATK is 1200 or less.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-049"
+    },
+    {
+      "conceptKey": "batch2:1000024542.jpg:8",
+      "category": "trap",
+      "name": "Frost Blast",
+      "printedId": "TRP-050",
+      "preferredId": "TRP-050",
+      "sourceAppearances": [
+        "1000024542.jpg:8"
+      ],
+      "effect": "When your opponent Special Summons a strain: Reduce its ATK by 400 this turn.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-050"
+    },
+    {
+      "conceptKey": "batch2:1000024542.jpg:9",
+      "category": "trap",
+      "name": "Toxic Barrier",
+      "printedId": "TRP-051",
+      "preferredId": "TRP-051",
+      "sourceAppearances": [
+        "1000024542.jpg:9"
+      ],
+      "effect": "When an opponent activates a Magic or Trap card: Inflict 300 damage to your opponent.",
+      "effectTags": null,
+      "status": "review_only",
+      "numberReason": "preferred number free in submitted support ledger",
+      "proposedCollectorId": "TRP-051"
+    }
+  ],
+  "numberChanges": [
+    {
+      "conceptKey": "earlier:4509-03",
+      "name": "Root Network",
+      "printedId": "MAG-018",
+      "preferredId": "MAG-018",
+      "proposedCollectorId": "MAG-085",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:1",
+      "name": "Hybrid Graft",
+      "printedId": "MAG-051 (appears so; ambiguous)",
+      "preferredId": "MAG-031",
+      "proposedCollectorId": "MAG-086",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:2",
+      "name": "Nitrogen Surge",
+      "printedId": "MAG-032",
+      "preferredId": "MAG-032",
+      "proposedCollectorId": "MAG-087",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:3",
+      "name": "Photosynthetic Booster",
+      "printedId": "MAG-033",
+      "preferredId": "MAG-033",
+      "proposedCollectorId": "MAG-088",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:4",
+      "name": "Enzyme Catalyst",
+      "printedId": "MAG-034",
+      "preferredId": "MAG-034",
+      "proposedCollectorId": "MAG-089",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:5",
+      "name": "Spore Dispersal",
+      "printedId": "MAG-035",
+      "preferredId": "MAG-035",
+      "proposedCollectorId": "MAG-090",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:6",
+      "name": "Genetic Resequence",
+      "printedId": "MAG-036",
+      "preferredId": "MAG-036",
+      "proposedCollectorId": "MAG-091",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:7",
+      "name": "Bramble Barrier",
+      "printedId": "TRP-025",
+      "preferredId": "TRP-025",
+      "proposedCollectorId": "TRP-052",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:8",
+      "name": "Venomous Miasma",
+      "printedId": "TRP-026",
+      "preferredId": "TRP-026",
+      "proposedCollectorId": "TRP-053",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024534.jpg:9",
+      "name": "Deep Root Trap",
+      "printedId": "TRP-027",
+      "preferredId": "TRP-027",
+      "proposedCollectorId": "TRP-054",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:1",
+      "name": "Sapphire Resin",
+      "printedId": "MAG-037",
+      "preferredId": "MAG-037",
+      "proposedCollectorId": "MAG-092",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:2",
+      "name": "Wildfire Bloom",
+      "printedId": "MAG-038",
+      "preferredId": "MAG-038",
+      "proposedCollectorId": "MAG-093",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:3",
+      "name": "Solar Prism",
+      "printedId": "MAG-039",
+      "preferredId": "MAG-039",
+      "proposedCollectorId": "MAG-094",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:4",
+      "name": "Fungal Symbiosis",
+      "printedId": "MAG-040",
+      "preferredId": "MAG-040",
+      "proposedCollectorId": "MAG-095",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:5",
+      "name": "Thermal Distiller",
+      "printedId": "MAG-041",
+      "preferredId": "MAG-041",
+      "proposedCollectorId": "MAG-096",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:6",
+      "name": "Ember Spore",
+      "printedId": "MAG-042",
+      "preferredId": "MAG-042",
+      "proposedCollectorId": "MAG-097",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:7",
+      "name": "Briar Snare",
+      "printedId": "TRP-028",
+      "preferredId": "TRP-028",
+      "proposedCollectorId": "TRP-055",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:8",
+      "name": "Cryo Shatter",
+      "printedId": "TRP-029",
+      "preferredId": "TRP-029",
+      "proposedCollectorId": "TRP-056",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024535.jpg:9",
+      "name": "Toxic Spore Trap",
+      "printedId": "TRP-030",
+      "preferredId": "TRP-030",
+      "proposedCollectorId": "TRP-057",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:1",
+      "name": "Nectar Overload",
+      "printedId": "MAG-043",
+      "preferredId": "MAG-043",
+      "proposedCollectorId": "MAG-098",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:2",
+      "name": "Subterranean Mycelium",
+      "printedId": "MAG-044",
+      "preferredId": "MAG-044",
+      "proposedCollectorId": "MAG-099",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:3",
+      "name": "Glacial Pulse",
+      "printedId": "MAG-045",
+      "preferredId": "MAG-045",
+      "proposedCollectorId": "MAG-100",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:4",
+      "name": "Chlorophyll Surge",
+      "printedId": "MAG-046",
+      "preferredId": "MAG-046",
+      "proposedCollectorId": "MAG-101",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:5",
+      "name": "Vapor Condensate",
+      "printedId": "MAG-047",
+      "preferredId": "MAG-047",
+      "proposedCollectorId": "MAG-102",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:6",
+      "name": "Solar Flare Pulse",
+      "printedId": "MAG-048",
+      "preferredId": "MAG-048",
+      "proposedCollectorId": "MAG-103",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:7",
+      "name": "Thorn Wall",
+      "printedId": "TRP-031",
+      "preferredId": "TRP-031",
+      "proposedCollectorId": "TRP-058",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:8",
+      "name": "Frost Prison",
+      "printedId": "TRP-032",
+      "preferredId": "TRP-032",
+      "proposedCollectorId": "TRP-059",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024536.jpg:9",
+      "name": "Acid Corrosion",
+      "printedId": "TRP-033",
+      "preferredId": "TRP-033",
+      "proposedCollectorId": "TRP-060",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:1",
+      "name": "Berry Extract",
+      "printedId": "MAG-049",
+      "preferredId": "MAG-049",
+      "proposedCollectorId": "MAG-104",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:2",
+      "name": "Magma Core",
+      "printedId": "MAG-050",
+      "preferredId": "MAG-050",
+      "proposedCollectorId": "MAG-105",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:7",
+      "name": "Root Lock",
+      "printedId": "TRP-034",
+      "preferredId": "TRP-034",
+      "proposedCollectorId": "TRP-061",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:8",
+      "name": "Blizzard Gust",
+      "printedId": "TRP-035",
+      "preferredId": "TRP-035",
+      "proposedCollectorId": "TRP-062",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024537.jpg:9",
+      "name": "Venom Barrier",
+      "printedId": "TRP-036",
+      "preferredId": "TRP-036",
+      "proposedCollectorId": "TRP-063",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024538.jpg:7",
+      "name": "Bramble Ambush",
+      "printedId": "TRP-037",
+      "preferredId": "TRP-037",
+      "proposedCollectorId": "TRP-064",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024538.jpg:8",
+      "name": "Permafrost Trap",
+      "printedId": "TRP-038",
+      "preferredId": "TRP-038",
+      "proposedCollectorId": "TRP-065",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch1:1000024538.jpg:9",
+      "name": "Spore Contagion",
+      "printedId": "TRP-039",
+      "preferredId": "TRP-039",
+      "proposedCollectorId": "TRP-066",
+      "reason": "preferred number already occupied by earlier source concept"
+    },
+    {
+      "conceptKey": "batch2:1000024539.jpg:7",
+      "name": "Briar Barrier",
+      "printedId": "TRP-040",
+      "preferredId": "TRP-040",
+      "proposedCollectorId": "TRP-067",
+      "reason": "preferred number already occupied by earlier source concept"
+    }
+  ],
+  "duplicateNameGroups": [
+    {
+      "key": "magic|sugarrush",
+      "concepts": [
+        {
+          "key": "earlier:4507-04",
+          "name": "Sugar Rush",
+          "id": "MAG-004",
+          "effect": "Target Sweet or Berry strain can attack twice this battle phase."
+        },
+        {
+          "key": "earlier:4510-04",
+          "name": "Sugar Rush",
+          "id": "MAG-024",
+          "effect": "Target 1 Sweet strain; it can attack twice during this Battle Phase."
+        }
+      ],
+      "resolution": "hold title/effect decision; do not merge based on name"
+    },
+    {
+      "key": "trap|thornambush",
+      "concepts": [
+        {
+          "key": "earlier:4511-06",
+          "name": "Thorn Ambush",
+          "id": "TRP-021",
+          "effect": "When an opponent declares an attack: Destroy the attacking strain if its ATK is 1500 or less."
+        },
+        {
+          "key": "batch2:1000024542.jpg:7",
+          "name": "Thorn Ambush",
+          "id": "TRP-049",
+          "effect": "When an opponent declares an attack: Destroy the attacking strain if its ATK is 1200 or less."
+        }
+      ],
+      "resolution": "hold title/effect decision; do not merge based on name"
+    }
+  ],
+  "unresolvedSupportAppearances": [
+    {
+      "appearance": "4506-01",
+      "candidateConcept": null,
+      "name": "Terpene Elixir",
+      "printedId": "MAG-001",
+      "status": "effect_transcription_missing",
+      "candidateConcepts": [
+        "earlier:4507-01"
+      ]
+    },
+    {
+      "appearance": "4506-02",
+      "candidateConcept": null,
+      "name": "Resin Snare",
+      "printedId": "TRP-001",
+      "status": "effect_transcription_missing",
+      "candidateConcepts": [
+        "earlier:4507-06"
+      ]
+    },
+    {
+      "appearance": "4515-01",
+      "candidateConcept": "earlier:4507-01",
+      "name": "Terpene Elixir",
+      "printedId": "MAG-001",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4515-02",
+      "candidateConcept": "earlier:4507-02",
+      "name": "Solar Bloom",
+      "printedId": "MAG-002",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4515-03",
+      "candidateConcept": "earlier:4507-03",
+      "name": "Frost Extraction",
+      "printedId": "MAG-003",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4515-04",
+      "candidateConcept": "earlier:4507-04",
+      "name": "Sugar Rush",
+      "printedId": "MAG-004",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4515-05",
+      "candidateConcept": "earlier:4507-05",
+      "name": "Heavy Fuel",
+      "printedId": "MAG-005",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4515-06",
+      "candidateConcept": "earlier:4507-06",
+      "name": "Resin Snare",
+      "printedId": "TRP-001",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4515-07",
+      "candidateConcept": "earlier:4507-07",
+      "name": "Blizzard Ambush",
+      "printedId": "TRP-002",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4515-08",
+      "candidateConcept": "earlier:4507-08",
+      "name": "Thorn Barrier",
+      "printedId": "TRP-003",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4515-09",
+      "candidateConcept": "earlier:4507-09",
+      "name": "Toxic Cloud",
+      "printedId": "TRP-004",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4514-01",
+      "candidateConcept": "earlier:4508-01",
+      "name": "Nutrient Flush",
+      "printedId": "MAG-011",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4514-02",
+      "candidateConcept": "earlier:4508-02",
+      "name": "Golden Harvest",
+      "printedId": "MAG-012",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4514-03",
+      "candidateConcept": "earlier:4508-03",
+      "name": "Candy Glaze",
+      "printedId": "MAG-013",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4514-04",
+      "candidateConcept": "earlier:4508-04",
+      "name": "Combustion Surge",
+      "printedId": "MAG-018",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4514-05",
+      "candidateConcept": "earlier:4508-05",
+      "name": "Permafrost Shield",
+      "printedId": "MAG-015",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4514-06",
+      "candidateConcept": "earlier:4508-06",
+      "name": "Spore Cloud",
+      "printedId": "TRP-009",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4514-07",
+      "candidateConcept": "earlier:4508-07",
+      "name": "Static Discharge",
+      "printedId": "TRP-010",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4514-08",
+      "candidateConcept": "earlier:4508-08",
+      "name": "Sticky Sap",
+      "printedId": "TRP-011",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4514-09",
+      "candidateConcept": "earlier:4508-09",
+      "name": "Withering Drought",
+      "printedId": "TRP-012",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4513-01",
+      "candidateConcept": "earlier:4509-01",
+      "name": "Crossbreed Lab",
+      "printedId": "MAG-016",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4513-02",
+      "candidateConcept": "earlier:4509-02",
+      "name": "Berry Infusion",
+      "printedId": "MAG-017",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4513-03",
+      "candidateConcept": "earlier:4509-03",
+      "name": "Root Network",
+      "printedId": "MAG-018",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4513-04",
+      "candidateConcept": "earlier:4509-04",
+      "name": "Tropical Storm",
+      "printedId": "MAG-019",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4513-05",
+      "candidateConcept": "earlier:4509-05",
+      "name": "Crystal Cure",
+      "printedId": "MAG-020",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4513-06",
+      "candidateConcept": "earlier:4509-06",
+      "name": "Root Entanglement",
+      "printedId": "TRP-013",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4513-07",
+      "candidateConcept": "earlier:4509-07",
+      "name": "Flash Freeze",
+      "printedId": "TRP-014",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4513-08",
+      "candidateConcept": "earlier:4509-08",
+      "name": "Pressure Valve",
+      "printedId": "TRP-015",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4513-09",
+      "candidateConcept": "earlier:4509-09",
+      "name": "Pollen Mirage",
+      "printedId": "TRP-016",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4512-01",
+      "candidateConcept": "earlier:4510-01",
+      "name": "Terpene Surge",
+      "printedId": "MAG-021",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4512-02",
+      "candidateConcept": "earlier:4510-02",
+      "name": "Greenhouse Bloom",
+      "printedId": "MAG-022",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4512-03",
+      "candidateConcept": "earlier:4510-03",
+      "name": "Hydro Boost",
+      "printedId": "MAG-023",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4512-04",
+      "candidateConcept": "earlier:4510-04",
+      "name": "Sugar Rush",
+      "printedId": "MAG-024",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4512-05",
+      "candidateConcept": "earlier:4510-05",
+      "name": "Volcanic Ash",
+      "printedId": "MAG-025",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4512-06",
+      "candidateConcept": "earlier:4510-06",
+      "name": "Spore Ambush",
+      "printedId": "TRP-017",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4512-07",
+      "candidateConcept": "earlier:4510-07",
+      "name": "Frostbite Lock",
+      "printedId": "TRP-018",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4512-08",
+      "candidateConcept": "earlier:4510-08",
+      "name": "Acid Mist",
+      "printedId": "TRP-019",
+      "status": "compare_art_and_effect_before_linking"
+    },
+    {
+      "appearance": "4512-09",
+      "candidateConcept": "earlier:4510-09",
+      "name": "Thorn Snare",
+      "printedId": "TRP-020",
+      "status": "compare_art_and_effect_before_linking"
+    }
+  ],
+  "strainIdentityReview": [
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 1,
+      "printedId": "144",
+      "name": "Sour Diesel",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "gas",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 2100
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "043",
+          "gameplayId": "S111",
+          "generation": null,
+          "types": [
+            "gas"
+          ],
+          "atk": 2300,
+          "def": 1700,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 2,
+      "printedId": "145",
+      "name": "Girl Scout Cookies",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "sweet",
+        "berry"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2200
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 3,
+      "printedId": "146",
+      "name": "Gorilla Glue #4",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "gas",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2700,
+        "def": 2000
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "041",
+          "gameplayId": "S109",
+          "generation": null,
+          "types": [
+            "gas"
+          ],
+          "atk": 1900,
+          "def": 2300,
+          "breederCredit": "Original clone: GG Strains; DTF parent stock: Nirvana Seeds"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 4,
+      "printedId": "147",
+      "name": "Wedding Cake",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "sweet",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2300
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "039",
+          "gameplayId": "S107",
+          "generation": null,
+          "types": [
+            "sweet"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 5,
+      "printedId": "148",
+      "name": "MAC 1",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "gas",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 2200
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 6,
+      "printedId": "149",
+      "name": "Slurricane",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "berry",
+        "sweet"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2400
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 7,
+      "printedId": "150",
+      "name": "Jack Herer",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "forest",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2300
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "029",
+          "gameplayId": "S35",
+          "generation": null,
+          "types": [
+            "forest"
+          ],
+          "atk": 2100,
+          "def": 1900,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 8,
+      "printedId": "151",
+      "name": "White Widow",
+      "printedGeneration": "IBL Landrace",
+      "printedTypes": [
+        "earth",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2500
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "022",
+          "gameplayId": "S28",
+          "generation": null,
+          "types": [
+            "frost"
+          ],
+          "atk": 2000,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024543.jpg",
+      "slot": 9,
+      "printedId": "152",
+      "name": "Forbidden Fruit",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "tropical",
+        "berry"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2100
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 1,
+      "printedId": "153",
+      "name": "Permanent Marker",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "gas",
+        "sweet"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 2100
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 2,
+      "printedId": "154",
+      "name": "Super Boof",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "tropical",
+        "berry"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2200
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 3,
+      "printedId": "155",
+      "name": "Jealousy",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "sweet",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 2200
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 4,
+      "printedId": "156",
+      "name": "Runtz",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "sweet",
+        "tropical"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2100
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "065",
+          "gameplayId": "S133",
+          "generation": null,
+          "types": [
+            "sweet"
+          ],
+          "atk": 2300,
+          "def": 1700,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 5,
+      "printedId": "187",
+      "name": "Gelato #41",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "sweet",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2200
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 6,
+      "printedId": "158",
+      "name": "Apples & Bananas",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "tropical",
+        "gas"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2100
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 7,
+      "printedId": "159",
+      "name": "Pavé",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "gas",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 2300
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 8,
+      "printedId": "160",
+      "name": "Gastro Pop",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "berry",
+        "gas"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2000
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024544.jpg",
+      "slot": 9,
+      "printedId": "161",
+      "name": "Rainbow Belts",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "sweet",
+        "tropical"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2200
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "038",
+          "gameplayId": "S106",
+          "generation": null,
+          "types": [
+            "sweet"
+          ],
+          "atk": 2300,
+          "def": 1700,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 1,
+      "printedId": "162",
+      "name": "Blue Lobster",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "berry",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 2300
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 2,
+      "printedId": "163",
+      "name": "Black Maple",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "sweet",
+        "gas"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2200
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 3,
+      "printedId": "164",
+      "name": "Dante's Inferno",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "gas",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2700,
+        "def": 1900
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 4,
+      "printedId": "165",
+      "name": "Toad Venom",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "gas",
+        "forest"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 2100
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 5,
+      "printedId": "166",
+      "name": "Glitter Bomb",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "berry",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2200
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 6,
+      "printedId": "167",
+      "name": "Lantz",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "sweet",
+        "gas"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2100
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 7,
+      "printedId": "168",
+      "name": "Sub Zero",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "frost",
+        "tropical"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2400
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 8,
+      "printedId": "169",
+      "name": "Moroccan Peaches",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "tropical",
+        "sweet"
+      ],
+      "printedStats": {
+        "atk": 2300,
+        "def": 2100
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024545.jpg",
+      "slot": 9,
+      "printedId": "170",
+      "name": "Chimera #3",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "sweet",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 2200
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 1,
+      "printedId": "171",
+      "name": "Hash Burger",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "gas",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2700,
+        "def": 2200
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 2,
+      "printedId": "172",
+      "name": "GMO Cookies",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "gas",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2700,
+        "def": 2100
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 3,
+      "printedId": "173",
+      "name": "OG Kush",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "gas",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 2200
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "069",
+          "gameplayId": "S137",
+          "generation": null,
+          "types": [
+            "gas"
+          ],
+          "atk": 2300,
+          "def": 1700,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 4,
+      "printedId": "174",
+      "name": "Chemdog #4",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "gas",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 2000
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 5,
+      "printedId": "175",
+      "name": "Blue Dream",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "berry",
+        "forest"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2200
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 6,
+      "printedId": "176",
+      "name": "Granddaddy Purple",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "berry",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2300,
+        "def": 2500
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "062",
+          "gameplayId": "S130",
+          "generation": null,
+          "types": [
+            "berry"
+          ],
+          "atk": 1800,
+          "def": 2300,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 7,
+      "printedId": "177",
+      "name": "Bubba Kush",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "earth",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2100,
+        "def": 2600
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "051",
+          "gameplayId": "S119",
+          "generation": null,
+          "types": [
+            "earth"
+          ],
+          "atk": 2300,
+          "def": 1700,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 8,
+      "printedId": "178",
+      "name": "Trainwreck",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "forest",
+        "gas"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 1900
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "031",
+          "gameplayId": "S37",
+          "generation": null,
+          "types": [
+            "forest"
+          ],
+          "atk": 2200,
+          "def": 1800,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024546.jpg",
+      "slot": 9,
+      "printedId": "179",
+      "name": "AK-47",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "forest",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2100
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "115",
+          "gameplayId": "S183",
+          "generation": null,
+          "types": [
+            "gas"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 1,
+      "printedId": "180",
+      "name": "Super Silver Haze",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "forest",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2100
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "055",
+          "gameplayId": "S123",
+          "generation": null,
+          "types": [
+            "forest"
+          ],
+          "atk": 1900,
+          "def": 2300,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 2,
+      "printedId": "181",
+      "name": "White Rhino",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "earth",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2300,
+        "def": 2600
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "023",
+          "gameplayId": "S29",
+          "generation": null,
+          "types": [
+            "frost"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 3,
+      "printedId": "182",
+      "name": "Amnesia Haze",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "tropical",
+        "forest"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2000
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "084",
+          "gameplayId": "S152",
+          "generation": null,
+          "types": [
+            "forest"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 4,
+      "printedId": "183",
+      "name": "Blueberry",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "berry",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2200,
+        "def": 2300
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "035",
+          "gameplayId": "S103",
+          "generation": null,
+          "types": [
+            "berry"
+          ],
+          "atk": 1800,
+          "def": 2200,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 5,
+      "printedId": "184",
+      "name": "Cheese (Exodus)",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "earth",
+        "gas"
+      ],
+      "printedStats": {
+        "atk": 2300,
+        "def": 2400
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 6,
+      "printedId": "185",
+      "name": "NYC Diesel",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "gas",
+        "tropical"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2000
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 7,
+      "printedId": "186",
+      "name": "LA Confidential",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "earth",
+        "forest"
+      ],
+      "printedStats": {
+        "atk": 2200,
+        "def": 2500
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "050",
+          "gameplayId": "S118",
+          "generation": null,
+          "types": [
+            "earth"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 8,
+      "printedId": "187",
+      "name": "Tangie",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "tropical",
+        "sweet"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2000
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "060",
+          "gameplayId": "S128",
+          "generation": null,
+          "types": [
+            "tropical"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024547.jpg",
+      "slot": 9,
+      "printedId": "188",
+      "name": "Chocolope",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "sweet",
+        "tropical"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2100
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 1,
+      "printedId": "189",
+      "name": "Cherry Pie",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "berry",
+        "sweet"
+      ],
+      "printedStats": {
+        "atk": 2300,
+        "def": 2200
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 2,
+      "printedId": "190",
+      "name": "Do-Si-Dos",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "sweet",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2300
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 3,
+      "printedId": "191",
+      "name": "Skywalker OG",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "gas",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2200
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 4,
+      "printedId": "192",
+      "name": "Bruce Banner #3",
+      "printedGeneration": "Clone",
+      "printedTypes": [
+        "gas",
+        "forest"
+      ],
+      "printedStats": {
+        "atk": 2800,
+        "def": 2000
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 5,
+      "printedId": "193",
+      "name": "Hindu Kush",
+      "printedGeneration": "IBL Landrace",
+      "printedTypes": [
+        "earth",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2100,
+        "def": 2700
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "025",
+          "gameplayId": "S31",
+          "generation": null,
+          "types": [
+            "earth"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 6,
+      "printedId": "194",
+      "name": "Durban Poison",
+      "printedGeneration": "IBL Landrace",
+      "printedTypes": [
+        "forest",
+        "sweet"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 1900
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "054",
+          "gameplayId": "S122",
+          "generation": null,
+          "types": [
+            "forest"
+          ],
+          "atk": 2300,
+          "def": 1700,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 7,
+      "printedId": "195",
+      "name": "Afghani #1",
+      "printedGeneration": "IBL Landrace",
+      "printedTypes": [
+        "earth",
+        "gas"
+      ],
+      "printedStats": {
+        "atk": 2000,
+        "def": 2700
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 8,
+      "printedId": "196",
+      "name": "Lamb's Bread",
+      "printedGeneration": "IBL Landrace",
+      "printedTypes": [
+        "tropical",
+        "forest"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2100
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "expansion",
+      "sheet": "1000024548.jpg",
+      "slot": 9,
+      "printedId": "197",
+      "name": "Malawi Gold",
+      "printedGeneration": "IBL Landrace",
+      "printedTypes": [
+        "tropical",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 2000
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 1,
+      "printedId": "001",
+      "name": "6 Thousand Dollar Snake",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "gas",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 1800
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "001",
+          "gameplayId": "S01",
+          "generation": "F1 Reg",
+          "types": [
+            "tropical"
+          ],
+          "atk": 2400,
+          "def": 1800,
+          "breederCredit": "DTF Genetics"
+        }
+      ],
+      "exactGenerationCandidates": [
+        "001"
+      ],
+      "disposition": "candidate_existing_identity_review",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 2,
+      "printedId": "002",
+      "name": "Blue Cali Glue",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "earth",
+        "gas"
+      ],
+      "printedStats": {
+        "atk": 1600,
+        "def": 2800
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "002",
+          "gameplayId": "S02",
+          "generation": "F1 Reg",
+          "types": [
+            "gas"
+          ],
+          "atk": 1600,
+          "def": 2400,
+          "breederCredit": "DTF Genetics"
+        }
+      ],
+      "exactGenerationCandidates": [
+        "002"
+      ],
+      "disposition": "candidate_existing_identity_review",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 3,
+      "printedId": "002",
+      "name": "Blue Cali Glue",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "berry",
+        "tropical"
+      ],
+      "printedStats": {
+        "atk": 1600,
+        "def": 2400
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "002",
+          "gameplayId": "S02",
+          "generation": "F1 Reg",
+          "types": [
+            "gas"
+          ],
+          "atk": 1600,
+          "def": 2400,
+          "breederCredit": "DTF Genetics"
+        }
+      ],
+      "exactGenerationCandidates": [
+        "002"
+      ],
+      "disposition": "candidate_existing_identity_review",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 4,
+      "printedId": "005",
+      "name": "Berry Blue",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "berry",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 1700,
+        "def": 2300
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "005",
+          "gameplayId": "S05",
+          "generation": "F2",
+          "types": [
+            "berry"
+          ],
+          "atk": 1700,
+          "def": 2300,
+          "breederCredit": "DTF Genetics"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 5,
+      "printedId": "007",
+      "name": "Zestberry",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "tropical",
+        "sweet"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 1600
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "007",
+          "gameplayId": "S07",
+          "generation": "F1",
+          "types": [
+            "tropical"
+          ],
+          "atk": 2400,
+          "def": 1600,
+          "breederCredit": "DTF Genetics"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 6,
+      "printedId": "006",
+      "name": "Blue Frequency",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "berry",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 1800
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "006",
+          "gameplayId": "S06",
+          "generation": "F1 Reg",
+          "types": [
+            "berry"
+          ],
+          "atk": 2400,
+          "def": 1800,
+          "breederCredit": "DTF Genetics"
+        }
+      ],
+      "exactGenerationCandidates": [
+        "006"
+      ],
+      "disposition": "candidate_existing_identity_review",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 7,
+      "printedId": "009",
+      "name": "Mighty Mango",
+      "printedGeneration": "F1 BX1",
+      "printedTypes": [
+        "tropical",
+        "berry"
+      ],
+      "printedStats": {
+        "atk": 2800,
+        "def": 1600
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "009",
+          "gameplayId": "S09",
+          "generation": "F1 BX1",
+          "types": [
+            "tropical"
+          ],
+          "atk": 2400,
+          "def": 1600,
+          "breederCredit": "DTF Genetics"
+        }
+      ],
+      "exactGenerationCandidates": [
+        "009"
+      ],
+      "disposition": "candidate_existing_identity_review",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 8,
+      "printedId": "010",
+      "name": "Mango Bubbles",
+      "printedGeneration": "F1 Hybrid",
+      "printedTypes": [
+        "sweet",
+        "tropical"
+      ],
+      "printedStats": {
+        "atk": 1900,
+        "def": 2300
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "010",
+          "gameplayId": "S10",
+          "generation": "F1",
+          "types": [
+            "sweet"
+          ],
+          "atk": 1900,
+          "def": 2300,
+          "breederCredit": "DTF Genetics"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024559.jpg",
+      "slot": 9,
+      "printedId": "014",
+      "name": "Northern Lights Auto",
+      "printedGeneration": "Auto Fem",
+      "printedTypes": [
+        "frost",
+        "forest"
+      ],
+      "printedStats": {
+        "atk": 1800,
+        "def": 2400
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "014",
+          "gameplayId": "S13",
+          "generation": "Auto Fem",
+          "types": [
+            "frost"
+          ],
+          "atk": 1800,
+          "def": 2400,
+          "breederCredit": "Breeder unverified"
+        }
+      ],
+      "exactGenerationCandidates": [
+        "014"
+      ],
+      "disposition": "candidate_existing_identity_review",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 1,
+      "printedId": "015",
+      "name": "Blue Bubblegum F1",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "berry",
+        "sweet"
+      ],
+      "printedStats": {
+        "atk": 2200,
+        "def": 2000
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "003",
+          "gameplayId": "S03",
+          "generation": "F1 Reg",
+          "types": [
+            "sweet"
+          ],
+          "atk": 1700,
+          "def": 2100,
+          "breederCredit": "DTF Genetics"
+        },
+        {
+          "collectorId": "019",
+          "gameplayId": "S25",
+          "generation": "F2",
+          "types": [
+            "sweet"
+          ],
+          "atk": 2000,
+          "def": 2000,
+          "breederCredit": "DTF Genetics"
+        }
+      ],
+      "exactGenerationCandidates": [
+        "003"
+      ],
+      "disposition": "candidate_existing_identity_review",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 2,
+      "printedId": "016",
+      "name": "Blue Bubblegum F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "berry",
+        "sweet"
+      ],
+      "printedStats": {
+        "atk": 2100,
+        "def": 2100
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "003",
+          "gameplayId": "S03",
+          "generation": "F1 Reg",
+          "types": [
+            "sweet"
+          ],
+          "atk": 1700,
+          "def": 2100,
+          "breederCredit": "DTF Genetics"
+        },
+        {
+          "collectorId": "019",
+          "gameplayId": "S25",
+          "generation": "F2",
+          "types": [
+            "sweet"
+          ],
+          "atk": 2000,
+          "def": 2000,
+          "breederCredit": "DTF Genetics"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 3,
+      "printedId": "017",
+      "name": "Rainbow Bubblegum F1",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "sweet",
+        "tropical"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 1900
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "015",
+          "gameplayId": "S16",
+          "generation": "F1",
+          "types": [
+            "sweet"
+          ],
+          "atk": 1800,
+          "def": 2200,
+          "breederCredit": "AMFIBEON × DTF Genetics"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 4,
+      "printedId": "018",
+      "name": "Green Poison F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "gas",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2300,
+        "def": 1900
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "008",
+          "gameplayId": "S08",
+          "generation": "F2 Fem",
+          "types": [
+            "gas"
+          ],
+          "atk": 2200,
+          "def": 2000,
+          "breederCredit": "DTF-worked catalog edition; original breeder unverified"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 5,
+      "printedId": "019",
+      "name": "Blue Widow F1",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "frost",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2200,
+        "def": 2200
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "012",
+          "gameplayId": "S12",
+          "generation": "F1 Fem",
+          "types": [
+            "gas"
+          ],
+          "atk": 2200,
+          "def": 1800,
+          "breederCredit": "DTF Genetics"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 6,
+      "printedId": "020",
+      "name": "Blue Dream Auto F2",
+      "printedGeneration": "Auto F2",
+      "printedTypes": [
+        "berry",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2100,
+        "def": 2100
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "013",
+          "gameplayId": "S21",
+          "generation": "F2 Auto",
+          "types": [
+            "berry"
+          ],
+          "atk": 1800,
+          "def": 2000,
+          "breederCredit": "DTF-worked F2 edition; original breeder unverified"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 7,
+      "printedId": "021",
+      "name": "Original Haze IBL S1",
+      "printedGeneration": "IBL S1",
+      "printedTypes": [
+        "forest",
+        "gas"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 1800
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "053",
+          "gameplayId": "S121",
+          "generation": null,
+          "types": [
+            "forest"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": "Original breeder / S1 producer unverified"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 8,
+      "printedId": "022",
+      "name": "Agent Orange S1",
+      "printedGeneration": "S1",
+      "printedTypes": [
+        "tropical",
+        "gas"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 1900
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "059",
+          "gameplayId": "S127",
+          "generation": "S1 Fem",
+          "types": [
+            "tropical"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": "DTF-worked S1 Fem; growshop clone, original breeder unverified"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024560.jpg",
+      "slot": 9,
+      "printedId": "023",
+      "name": "Cali Orange F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "earth",
+        "tropical"
+      ],
+      "printedStats": {
+        "atk": 2200,
+        "def": 2200
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "058",
+          "gameplayId": "S126",
+          "generation": "F2 Fem",
+          "types": [
+            "tropical"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": "DTF-worked F2 Fem; source Nirvana Seeds"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 1,
+      "printedId": "024",
+      "name": "Sour Diesel F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "gas"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 1800
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "043",
+          "gameplayId": "S111",
+          "generation": null,
+          "types": [
+            "gas"
+          ],
+          "atk": 2300,
+          "def": 1700,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 2,
+      "printedId": "025",
+      "name": "Lemon Haze S1",
+      "printedGeneration": "S1",
+      "printedTypes": [
+        "sweet",
+        "forest"
+      ],
+      "printedStats": {
+        "atk": 2300,
+        "def": 1900
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 3,
+      "printedId": "026",
+      "name": "White Widow F1",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "frost",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2200,
+        "def": 2200
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "022",
+          "gameplayId": "S28",
+          "generation": null,
+          "types": [
+            "frost"
+          ],
+          "atk": 2000,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 4,
+      "printedId": "027",
+      "name": "Purple Kush F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "earth",
+        "berry"
+      ],
+      "printedStats": {
+        "atk": 2100,
+        "def": 2400
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "080",
+          "gameplayId": "S148",
+          "generation": null,
+          "types": [
+            "earth"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 5,
+      "printedId": "028",
+      "name": "Gorilla Glue #4 S1",
+      "printedGeneration": "S1",
+      "printedTypes": [
+        "gas",
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 1700
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "041",
+          "gameplayId": "S109",
+          "generation": null,
+          "types": [
+            "gas"
+          ],
+          "atk": 1900,
+          "def": 2300,
+          "breederCredit": "Original clone: GG Strains; DTF parent stock: Nirvana Seeds"
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 6,
+      "printedId": "029",
+      "name": "Jack Herer F1",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "forest"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2000
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "029",
+          "gameplayId": "S35",
+          "generation": null,
+          "types": [
+            "forest"
+          ],
+          "atk": 2100,
+          "def": 1900,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 7,
+      "printedId": "030",
+      "name": "Pineapple Express F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "tropical"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 1800
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 8,
+      "printedId": "031",
+      "name": "Super Silver Haze S1",
+      "printedGeneration": "S1",
+      "printedTypes": [
+        "forest",
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2300,
+        "def": 2100
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "055",
+          "gameplayId": "S123",
+          "generation": null,
+          "types": [
+            "forest"
+          ],
+          "atk": 1900,
+          "def": 2300,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024561.jpg",
+      "slot": 9,
+      "printedId": "032",
+      "name": "Granddaddy Purple F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "berry",
+        "sweet"
+      ],
+      "printedStats": {
+        "atk": 2200,
+        "def": 2500
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "062",
+          "gameplayId": "S130",
+          "generation": null,
+          "types": [
+            "berry"
+          ],
+          "atk": 1800,
+          "def": 2300,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 1,
+      "printedId": "042",
+      "name": "Northern Lights F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2100
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 2,
+      "printedId": "043",
+      "name": "Super Lemon Haze F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "tropical"
+      ],
+      "printedStats": {
+        "atk": 2500,
+        "def": 1800
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 3,
+      "printedId": "044",
+      "name": "Bubblegum Kush F1",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "sweet"
+      ],
+      "printedStats": {
+        "atk": 2100,
+        "def": 2400
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 4,
+      "printedId": "045",
+      "name": "Chocolope F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "sweet"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 1900
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 5,
+      "printedId": "046",
+      "name": "Durban Poison F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "forest"
+      ],
+      "printedStats": {
+        "atk": 2300,
+        "def": 2000
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "054",
+          "gameplayId": "S122",
+          "generation": null,
+          "types": [
+            "forest"
+          ],
+          "atk": 2300,
+          "def": 1700,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 6,
+      "printedId": "047",
+      "name": "Green Crack F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "tropical"
+      ],
+      "printedStats": {
+        "atk": 2600,
+        "def": 1700
+      },
+      "registeredCandidates": [],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_unregistered_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 7,
+      "printedId": "048",
+      "name": "AK-47 F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "earth"
+      ],
+      "printedStats": {
+        "atk": 2400,
+        "def": 2100
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "115",
+          "gameplayId": "S183",
+          "generation": null,
+          "types": [
+            "gas"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 8,
+      "printedId": "049",
+      "name": "White Rhino F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "frost"
+      ],
+      "printedStats": {
+        "atk": 2200,
+        "def": 2500
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "023",
+          "gameplayId": "S29",
+          "generation": null,
+          "types": [
+            "frost"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    },
+    {
+      "source": "latest",
+      "sheet": "1000024562.jpg",
+      "slot": 9,
+      "printedId": "050",
+      "name": "Strawberry Cough F2",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "berry"
+      ],
+      "printedStats": {
+        "atk": 2300,
+        "def": 2100
+      },
+      "registeredCandidates": [
+        {
+          "collectorId": "097",
+          "gameplayId": "S165",
+          "generation": null,
+          "types": [
+            "berry"
+          ],
+          "atk": 1900,
+          "def": 2100,
+          "breederCredit": null
+        }
+      ],
+      "exactGenerationCandidates": [],
+      "disposition": "hold_generation_or_identity",
+      "proposedCollectorId": null
+    }
+  ]
+}

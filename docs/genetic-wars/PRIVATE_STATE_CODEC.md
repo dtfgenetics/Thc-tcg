@@ -1,0 +1,7 @@
+# Private match state codec and random journal (#6 / #28 N02)
+
+Server-only prototype building block for the PostgreSQL bytea state column in PR #35. Node 22 V8 serialization preserves graph aliases (pending combat, field handles, duplicate card instances). A fixed envelope binds format, runtime source fingerprint and payload SHA-256, with a 2 MiB payload limit. Decode requires the locked row's match ID, version and codec. Incompatible runtime fails closed; an explicit migration or previous engine version is required before restoring historical matches. The checksum detects corruption, not malicious edits: only trusted authenticated storage may supply bytes; never deserialize a client payload. No private bytes, journals, or raw session in public responses.
+
+The random journal records bounded integer requests and results from the trusted RNG; replay requires exact call sequence and consumption. Creation records 58 shuffle samples for two 30-card decks. Ascension records one d6 sample. Future DB transaction must commit accepted command, journal, state, event and outbox together; rejected commands must not publish a journal. This PR does not implement persistence transactions, public replays, authenticated transport, encrypted storage or reconnect.
+
+Tests: node --test packages/server/state-codec.test.mjs. Initial and pending snapshots, concealed target, response stack, stable handles, view and action parity, integrity/version rejection, shuffle and Ascension replay. No rules, card data, vendor or release changes. Node tests must pass on exact PR head.

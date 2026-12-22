@@ -1,0 +1,19 @@
+name: Genetic Wars regression
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm run check
+      - run: pip install -r requirements.txt
+      - run: sudo apt-get update && sudo apt-get install -y fonts-dejavu-core
+      - run: python test_render.py && python sync_catalog.py
+      - run: python -m playwright install --with-deps chromium
+      - run: python browser_check.py

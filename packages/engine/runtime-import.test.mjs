@@ -1,15 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
-import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
-const root=new URL('../../vendor/genesis-1.6-runtime/',import.meta.url);
-const g=require('../../vendor/genesis-1.6-runtime/engine.js');
-const m=require('../../vendor/genesis-1.6-runtime/master.json');
-const manifest=JSON.parse(readFileSync(new URL('IMPORT.json',root),'utf8'));
-// Verify the frozen code against original Git object IDs, not newly computed expectations.
-test('exact recovered source objects',()=>{for(const [path,expected] of Object.entries(manifest.files)){const bytes=readFileSync(new URL(path,root));const actual=createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');assert.equal(actual,expected,path);}});
+const g=require('../../vendor/genesis-1.6/engine.js');
+const m=require('../../vendor/genesis-1.6/master.json');
+// Check the complete original Git subtree, including all file names, modes and blobs.
+test('exact recovered 46-file source tree',()=>{const cwd=new URL('../../',import.meta.url);assert.equal(execFileSync('git',['rev-parse','HEAD:vendor/genesis-1.6'],{cwd,encoding:'utf8'}).trim(),'571d931be5b3f656e1d1abcd909bfa75a78ddf06');assert.equal(execFileSync('git',['ls-tree','-r','--name-only','HEAD:vendor/genesis-1.6'],{cwd,encoding:'utf8'}).trim().split('\n').length,46);assert.equal(execFileSync('git',['status','--porcelain','--untracked-files=no','--','vendor/genesis-1.6'],{cwd,encoding:'utf8'}).trim(),'');});
 test('140 registered, 137 mapped, 28 canonical environments',()=>{assert.equal(m.strains.length,140);const mapped=m.strains.filter(c=>c.engine_id);assert.equal(mapped.length,137);assert.equal(m.environment_card_register.length,28);assert.equal(new Set(g.cards.map(c=>c.id)).size,g.cards.length);for(const c of mapped){const d=g.db[c.engine_id];assert.equal(d.collectorId,c.collector_id);assert.equal(d.atk,c.atk);assert.equal(d.def,c.defense);assert.equal(d.text,c.engine_effect_text);}});
 test('seeded opening and all starter deck legality',()=>{for(const deck of [g.starter,g.starterTwo,g.starterExpansion])assert.ok(g.validate(deck));const make=()=>g.make([g.starter,g.starterTwo],()=>0.5,[false,false]);const s=make();assert.deepEqual(s,make());assert.equal(s.p[0].hand.length,7);assert.equal(s.p[1].lp,10000);g.start(s);assert.equal(s.p[0].hand.length,8);assert.equal(s.phase,'equipment');assert.throws(()=>g.validate([]));});
 const unit=(id,pos='attack')=>({id,pos,ascend:0,loss:0,eq:[],attacked:false,changed:false,born:-1,first:true});

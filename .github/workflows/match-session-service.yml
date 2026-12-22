@@ -1,0 +1,32 @@
+name: Match session service
+on:
+  pull_request:
+    paths:
+      - 'packages/server/**'
+      - 'packages/engine/**'
+      - 'packages/catalog/**'
+      - 'packages/protocol/**'
+      - 'catalog/**'
+      - 'vendor/genesis-1.6/**'
+      - '.github/workflows/match-session-service.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'packages/server/**'
+      - 'packages/engine/**'
+      - 'packages/catalog/**'
+      - 'packages/protocol/**'
+      - 'catalog/**'
+      - 'vendor/genesis-1.6/**'
+      - '.github/workflows/match-session-service.yml'
+permissions:
+  contents: read
+jobs:
+  match-service:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test packages/server/match-service.test.mjs packages/server/state-codec.test.mjs
