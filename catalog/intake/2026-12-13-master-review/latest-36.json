@@ -1,0 +1,1239 @@
+{
+  "status": "review_only",
+  "counts": {
+    "runtime": 207,
+    "runtimeByCategory": {
+      "Strain": 143,
+      "Equipment": 15,
+      "Environment": 36,
+      "Pressure": 13
+    },
+    "plannedStrainRoster": 140,
+    "approvedPlaytest": 1,
+    "earlierAppearances": 243,
+    "previousExpansion": 135,
+    "latest": 36,
+    "totalAppearances": 414
+  },
+  "latestSheets": [
+    {
+      "sourceSheet": "1000024559.jpg",
+      "sha256": "8784530d45be68248e71dd74948f7151c5c83d8c3a3bfbab11797163e8bf4d40",
+      "width": 1152,
+      "height": 1536
+    },
+    {
+      "sourceSheet": "1000024560.jpg",
+      "sha256": "71dd0a28261497864c31ae35b3c929438e4b2ff4e9d6bbe64d654c758432fb15",
+      "width": 1152,
+      "height": 1536
+    },
+    {
+      "sourceSheet": "1000024561.jpg",
+      "sha256": "f5bbaeef9bddceecadac5e3559b50960a5d9719e5ce59c18d6598fc51eb00460",
+      "width": 1152,
+      "height": 1536
+    },
+    {
+      "sourceSheet": "1000024562.jpg",
+      "sha256": "b0ff17c4623c8a6ae9f134b4be00a42c82d70a000456381714851432e2bd2e91",
+      "width": 1152,
+      "height": 1536
+    }
+  ],
+  "latest": [
+    {
+      "appearanceId": "1000024559-1",
+      "sourceSheet": "1000024559.jpg",
+      "slot": 1,
+      "printedId": "001",
+      "name": "6 Thousand Dollar Snake",
+      "category": "strain",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "gas",
+        "earth"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Blue Mango F3 × Cali Orange",
+      "printedCharacter": "Serpent",
+      "atk": 2400,
+      "def": 1800,
+      "ability": "Venom Strike",
+      "effect": "When attacking, lower the target's DEF by 400.",
+      "proposedCorrection": {
+        "credit": "DTF Genetics",
+        "lineage": "Blue Mango F3 × Cali Orange",
+        "type": [
+          "tropical"
+        ],
+        "note": "Retain baseline S01 Tropical until owner approves secondary type; latest Gas/Earth contradicts baseline."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024559-2",
+      "sourceSheet": "1000024559.jpg",
+      "slot": 2,
+      "printedId": "002",
+      "name": "Blue Cali Glue",
+      "category": "strain",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "earth",
+        "gas"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "[verified lineage] (placeholder)",
+      "printedCharacter": "Guardian",
+      "atk": 1600,
+      "def": 2800,
+      "ability": "Resin Trap",
+      "effect": "Prevent an opposing card from attacking next turn.",
+      "proposedCorrection": {
+        "credit": "DTF Genetics",
+        "lineage": "Cali Glue × Blueberry Butcher; Cali Glue = Cali Orange × Gorilla Glue #4 (Nirvana source)",
+        "type": [
+          "gas"
+        ],
+        "note": "S02 legacy 1600/2400; 2800 DEF alternative held. Berry secondary proposal, not approved."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024559-3",
+      "sourceSheet": "1000024559.jpg",
+      "slot": 3,
+      "printedId": "002",
+      "name": "Blue Cali Glue",
+      "category": "strain",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "berry",
+        "tropical"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Cali Orange × Gorilla Glue #4",
+      "printedCharacter": "Glue Series",
+      "atk": 1600,
+      "def": 2400,
+      "ability": "Resin Trap",
+      "effect": "Awaken — One enemy cannot attack during its next turn.",
+      "proposedCorrection": {
+        "credit": "DTF Genetics",
+        "lineage": "Cali Glue × Blueberry Butcher; Cali Glue = Cali Orange × Gorilla Glue #4 (Nirvana source)",
+        "type": [
+          "gas"
+        ],
+        "note": "S02 legacy 1600/2400; 2800 DEF alternative held. Berry secondary proposal, not approved."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024559-4",
+      "sourceSheet": "1000024559.jpg",
+      "slot": 4,
+      "printedId": "005",
+      "name": "Berry Blue",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "berry",
+        "frost"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Blue Family · Berry Affinity",
+      "printedCharacter": "Frost Wolf",
+      "atk": 1700,
+      "def": 2300,
+      "ability": "Deep Freeze",
+      "effect": "Awaken — One enemy loses 600 ATK through its next turn.",
+      "proposedCorrection": {
+        "credit": "DTF Genetics",
+        "lineage": "Berry Blue F1 × Berry Blue F1 parent IDs to confirm; legacy pedigree Blueberry Butcher × Blueberry Butcher requires reconciliation",
+        "type": [
+          "berry"
+        ],
+        "note": "Frost secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024559-5",
+      "sourceSheet": "1000024559.jpg",
+      "slot": 5,
+      "printedId": "007",
+      "name": "Zestberry",
+      "category": "strain",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "tropical",
+        "sweet"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Blue Mango F2 × Cali Orange",
+      "printedCharacter": "Phoenix",
+      "atk": 2600,
+      "def": 1600,
+      "ability": "Citrus Surge",
+      "effect": "Gain 400 ATK during your first attack after deployment.",
+      "proposedCorrection": {
+        "credit": "DTF Genetics",
+        "lineage": "Blue Mango F2 × Cali Orange",
+        "type": [
+          "tropical"
+        ],
+        "note": "Legacy S07 2400/1600, new 2600/1600; Sweet secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024559-6",
+      "sourceSheet": "1000024559.jpg",
+      "slot": 6,
+      "printedId": "006",
+      "name": "Blue Frequency",
+      "category": "strain",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "berry",
+        "frost"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Frequency Shift × Blueberry Butcher",
+      "printedCharacter": "Energy",
+      "atk": 2400,
+      "def": 1800,
+      "ability": "Frequency Pulse",
+      "effect": "Strike — Gain 400 ATK if another Frequency strain is allied.",
+      "proposedCorrection": {
+        "credit": "DTF Genetics",
+        "lineage": "Frequency Shift (Irie Genetics) × Blueberry Butcher",
+        "type": [
+          "berry"
+        ],
+        "note": "Frost secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024559-7",
+      "sourceSheet": "1000024559.jpg",
+      "slot": 7,
+      "printedId": "009",
+      "name": "Mighty Mango",
+      "category": "strain",
+      "printedGeneration": "F1 BX1",
+      "printedTypes": [
+        "tropical",
+        "berry"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Blue Mango F2 × Somango XXL",
+      "printedCharacter": "Tropical Titan",
+      "atk": 2800,
+      "def": 1600,
+      "ability": "Titan Smash",
+      "effect": "Strike — Target loses 200 DEF for this battle.",
+      "proposedCorrection": {
+        "credit": "DTF Genetics",
+        "lineage": "Blue Mango F2 × Somango XXL (Nirvana)",
+        "type": [
+          "tropical"
+        ],
+        "note": "F1 BX1; legacy 2400/1600 vs 2800/1600; Berry secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024559-8",
+      "sourceSheet": "1000024559.jpg",
+      "slot": 8,
+      "printedId": "010",
+      "name": "Mango Bubbles",
+      "category": "strain",
+      "printedGeneration": "F1 Hybrid",
+      "printedTypes": [
+        "sweet",
+        "tropical"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Blue Bubblegum F1 × Blue Mango F2",
+      "printedCharacter": "Bubble Dragon",
+      "atk": 1900,
+      "def": 2300,
+      "ability": "Bubble Burst",
+      "effect": "Fall — Deal 400 LP damage to your opponent.",
+      "proposedCorrection": {
+        "credit": "DTF Genetics",
+        "lineage": "Blue Bubblegum F1 (mother) × Blue Mango F2 (father)",
+        "type": [
+          "sweet"
+        ],
+        "note": "Tropical secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024559-9",
+      "sourceSheet": "1000024559.jpg",
+      "slot": 9,
+      "printedId": "014",
+      "name": "Northern Lights Auto",
+      "category": "strain",
+      "printedGeneration": "Auto Fem",
+      "printedTypes": [
+        "frost",
+        "forest"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Northern Lights × Ruderalis",
+      "printedCharacter": "Aurora Bear",
+      "atk": 1800,
+      "def": 2400,
+      "ability": "Aurora Shield",
+      "effect": "Guard — Reduce incoming combat LP damage by 400.",
+      "proposedCorrection": {
+        "credit": "DTF edition; source breeder unverified",
+        "lineage": "Exact auto parent stock unverified",
+        "type": [
+          "frost"
+        ],
+        "note": "Forest secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024560-1",
+      "sourceSheet": "1000024560.jpg",
+      "slot": 1,
+      "printedId": "015",
+      "name": "Blue Bubblegum F1",
+      "category": "strain",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "berry",
+        "sweet"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Blueberry × Bubblegum",
+      "printedCharacter": "Bubble Hydra",
+      "atk": 2200,
+      "def": 2000,
+      "ability": "Bubble Surge",
+      "effect": "Awaken — Restore 350 LP.",
+      "proposedCorrection": {
+        "credit": "DTF Genetics",
+        "lineage": "Bubblelicious (Nirvana) × Blueberry Butcher",
+        "type": [
+          "sweet"
+        ],
+        "note": "Legacy S03 1700/2100 vs new 2200/2000. Berry secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024560-2",
+      "sourceSheet": "1000024560.jpg",
+      "slot": 2,
+      "printedId": "016",
+      "name": "Blue Bubblegum F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "berry",
+        "sweet"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Blue Bubblegum F1 × Blue Bubblegum F1",
+      "printedCharacter": "Sapphire Sprite",
+      "atk": 2100,
+      "def": 2100,
+      "ability": "Nectar Shield",
+      "effect": "Guard — Reduce incoming combat damage by 300.",
+      "proposedCorrection": {
+        "credit": "DTF Genetics",
+        "lineage": "Blue Bubblegum F1 × Blue Bubblegum F1",
+        "type": [
+          "sweet"
+        ],
+        "note": "Exact parent IDs confirm; legacy S25 2000/2000 vs new 2100/2100. Berry secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024560-3",
+      "sourceSheet": "1000024560.jpg",
+      "slot": 3,
+      "printedId": "017",
+      "name": "Rainbow Bubblegum F1",
+      "category": "strain",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "sweet",
+        "tropical"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Rainbow Bubblegum Lineage",
+      "printedCharacter": "Prism Chimera",
+      "atk": 2400,
+      "def": 1900,
+      "ability": "Prism Flare",
+      "effect": "Strike — Gain 350 ATK when attacking.",
+      "proposedCorrection": {
+        "credit": "AMFIBEON × DTF Genetics",
+        "lineage": "Blue Bubblegum F1 × Rainbow Belts F1",
+        "type": [
+          "sweet"
+        ],
+        "note": "Restore collaboration; Tropical secondary candidate; stat conflict."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024560-4",
+      "sourceSheet": "1000024560.jpg",
+      "slot": 4,
+      "printedId": "018",
+      "name": "Green Poison F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "gas",
+        "earth"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Green Poison Lineage",
+      "printedCharacter": "Venom Wyvern",
+      "atk": 2300,
+      "def": 1900,
+      "ability": "Toxic Fang",
+      "effect": "Strike — Lower target's DEF by 350.",
+      "proposedCorrection": {
+        "credit": "DTF edition; source breeder to verify",
+        "lineage": "Exact parent IDs unverified",
+        "type": [
+          "gas"
+        ],
+        "note": "Owner record F2 Fem, not Reg. Earth secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024560-5",
+      "sourceSheet": "1000024560.jpg",
+      "slot": 5,
+      "printedId": "019",
+      "name": "Blue Widow F1",
+      "category": "strain",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "frost",
+        "earth"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Blueberry × White Widow",
+      "printedCharacter": "Frost Arachnid",
+      "atk": 2200,
+      "def": 2200,
+      "ability": "Silk Snare",
+      "effect": "Guard — Target opposing strain cannot attack next turn.",
+      "proposedCorrection": {
+        "credit": "DTF edition; parent stock unverified",
+        "lineage": "Exact parent IDs unverified; printed Blueberry × White Widow is a claim",
+        "type": [
+          "gas"
+        ],
+        "note": "Owner record F1 Fem; old Gas vs printed Frost/Earth hold."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024560-6",
+      "sourceSheet": "1000024560.jpg",
+      "slot": 6,
+      "printedId": "020",
+      "name": "Blue Dream Auto F2",
+      "category": "strain",
+      "printedGeneration": "Auto F2",
+      "printedTypes": [
+        "berry",
+        "frost"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Blueberry × Haze × Ruderalis",
+      "printedCharacter": "Dream Pegasus",
+      "atk": 2100,
+      "def": 2100,
+      "ability": "Starlight Dart",
+      "effect": "Awaken — Draw 1 card.",
+      "proposedCorrection": {
+        "credit": "DTF edition; original auto source unverified",
+        "lineage": "Exact parent IDs unverified",
+        "type": [
+          "berry"
+        ],
+        "note": "Frost secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024560-7",
+      "sourceSheet": "1000024560.jpg",
+      "slot": 7,
+      "printedId": "021",
+      "name": "Original Haze IBL S1",
+      "category": "strain",
+      "printedGeneration": "IBL S1",
+      "printedTypes": [
+        "forest",
+        "gas"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Pure Haze IBL Lineage",
+      "printedCharacter": "Solar Griffon",
+      "atk": 2500,
+      "def": 1800,
+      "ability": "Dawn Talon",
+      "effect": "Strike — Gain 400 ATK if another Haze strain is allied.",
+      "proposedCorrection": {
+        "credit": "DTF edition; original source unverified",
+        "lineage": "S1 of selected Original Haze IBL parent; parent ID unverified",
+        "type": [
+          "forest"
+        ],
+        "note": "Owner record S1 Fem. Gas secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024560-8",
+      "sourceSheet": "1000024560.jpg",
+      "slot": 8,
+      "printedId": "022",
+      "name": "Agent Orange S1",
+      "category": "strain",
+      "printedGeneration": "S1",
+      "printedTypes": [
+        "tropical",
+        "gas"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Jack's Cleaner × Space Queen",
+      "printedCharacter": "Citrus Hellhound",
+      "atk": 2400,
+      "def": 1900,
+      "ability": "Solar Howl",
+      "effect": "Awaken — All allied strains gain +200 ATK this turn.",
+      "proposedCorrection": {
+        "credit": "DTF edition; original breeder unverified, acquired growshop clone",
+        "lineage": "S1 of acquired clone; ancestral printed claim not verified",
+        "type": [
+          "tropical"
+        ],
+        "note": "S1 Fem; Gas secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024560-9",
+      "sourceSheet": "1000024560.jpg",
+      "slot": 9,
+      "printedId": "023",
+      "name": "Cali Orange F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "earth",
+        "tropical"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Cali Orange Lineage",
+      "printedCharacter": "Grove Sphinx",
+      "atk": 2200,
+      "def": 2200,
+      "ability": "Sungrove Riddle",
+      "effect": "Guard — Restore 400 LP at end of turn.",
+      "proposedCorrection": {
+        "credit": "DTF edition; Nirvana Seeds source",
+        "lineage": "Exact F1 parent IDs unverified",
+        "type": [
+          "tropical"
+        ],
+        "note": "Owner record F2 Fem, not Reg. Earth secondary candidate."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024561-1",
+      "sourceSheet": "1000024561.jpg",
+      "slot": 1,
+      "printedId": "024",
+      "name": "Sour Diesel F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "gas"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Original Diesel × DNL",
+      "printedCharacter": "Storm Basilisk",
+      "atk": 2400,
+      "def": 1800,
+      "ability": "Acid Tempest",
+      "effect": "Strike — Lower target's DEF by 400.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "gas"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024561-2",
+      "sourceSheet": "1000024561.jpg",
+      "slot": 2,
+      "printedId": "025",
+      "name": "Lemon Haze S1",
+      "category": "strain",
+      "printedGeneration": "S1",
+      "printedTypes": [
+        "sweet",
+        "forest"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Lemon Skunk × Amnesia Haze",
+      "printedCharacter": "Sunburst Manticore",
+      "atk": 2300,
+      "def": 1900,
+      "ability": "Solar Sting",
+      "effect": "Strike — Deal 300 LP damage when attacking.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "sweet",
+          "forest"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024561-3",
+      "sourceSheet": "1000024561.jpg",
+      "slot": 3,
+      "printedId": "026",
+      "name": "White Widow F1",
+      "category": "strain",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "frost",
+        "earth"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Brazilian × South Indian",
+      "printedCharacter": "Glacial Banshee",
+      "atk": 2200,
+      "def": 2200,
+      "ability": "Frost Shroud",
+      "effect": "Guard — Reduce incoming combat damage by 350.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "frost",
+          "earth"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024561-4",
+      "sourceSheet": "1000024561.jpg",
+      "slot": 4,
+      "printedId": "027",
+      "name": "Purple Kush F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "earth",
+        "berry"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Hindu Kush × Purple Afghani",
+      "printedCharacter": "Twilight Leviathan",
+      "atk": 2100,
+      "def": 2400,
+      "ability": "Abyssal Tide",
+      "effect": "Awaken — Target opposing card cannot attack next turn.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "earth",
+          "berry"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024561-5",
+      "sourceSheet": "1000024561.jpg",
+      "slot": 5,
+      "printedId": "028",
+      "name": "Gorilla Glue #4 S1",
+      "category": "strain",
+      "printedGeneration": "S1",
+      "printedTypes": [
+        "gas",
+        "earth"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Chem's Sister × Sour Dubb × Chocolate Diesel",
+      "printedCharacter": "Resin Golem",
+      "atk": 2600,
+      "def": 1700,
+      "ability": "Sap Lock",
+      "effect": "Strike — Target loses 300 ATK this turn.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "gas",
+          "earth"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024561-6",
+      "sourceSheet": "1000024561.jpg",
+      "slot": 6,
+      "printedId": "029",
+      "name": "Jack Herer F1",
+      "category": "strain",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "forest"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Haze × Northern Lights #5 × Shiva Skunk",
+      "printedCharacter": "Crowned Valkyrie",
+      "atk": 2400,
+      "def": 2000,
+      "ability": "Herbal Aegis",
+      "effect": "Guard — Allied strains gain +250 DEF.",
+      "proposedCorrection": {
+        "credit": "Sensi Seeds (original line); specific F1 producer unverified",
+        "type": [
+          "forest"
+        ],
+        "note": "Original Sensi lineage history; specific parent order and DTF generation unverified."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024561-7",
+      "sourceSheet": "1000024561.jpg",
+      "slot": 7,
+      "printedId": "030",
+      "name": "Pineapple Express F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "tropical"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Trainwreck × Hawaiian",
+      "printedCharacter": "Amber Roc",
+      "atk": 2500,
+      "def": 1800,
+      "ability": "Tropical Gale",
+      "effect": "Strike — Gain 350 ATK if another Tropical strain is allied.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "tropical"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024561-8",
+      "sourceSheet": "1000024561.jpg",
+      "slot": 8,
+      "printedId": "031",
+      "name": "Super Silver Haze S1",
+      "category": "strain",
+      "printedGeneration": "S1",
+      "printedTypes": [
+        "forest",
+        "frost"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Skunk #1 × Northern Lights #5 × Haze",
+      "printedCharacter": "Starlight Seraph",
+      "atk": 2300,
+      "def": 2100,
+      "ability": "Radiant Beam",
+      "effect": "Awaken — Restore 400 LP.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "forest",
+          "frost"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024561-9",
+      "sourceSheet": "1000024561.jpg",
+      "slot": 9,
+      "printedId": "032",
+      "name": "Granddaddy Purple F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "berry",
+        "sweet"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Purple Urkle × Big Bud",
+      "printedCharacter": "Royal Behemoth",
+      "atk": 2200,
+      "def": 2500,
+      "ability": "Velvet Crush",
+      "effect": "Guard — Reduce incoming combat LP damage by 400.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "berry",
+          "sweet"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024562-1",
+      "sourceSheet": "1000024562.jpg",
+      "slot": 1,
+      "printedId": "042",
+      "name": "Northern Lights F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "frost"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Northern Lights Lineage",
+      "printedCharacter": "Aurora Wyvern",
+      "atk": 2400,
+      "def": 2100,
+      "ability": "Polar Flare",
+      "effect": "Strike — Lower target's DEF by 350.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "frost"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024562-2",
+      "sourceSheet": "1000024562.jpg",
+      "slot": 2,
+      "printedId": "043",
+      "name": "Super Lemon Haze F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "tropical"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Super Silver Haze × Lemon Skunk",
+      "printedCharacter": "Storm Griffon",
+      "atk": 2500,
+      "def": 1800,
+      "ability": "Thunderbolt",
+      "effect": "Strike — Deal 300 LP damage when attacking.",
+      "proposedCorrection": {
+        "credit": "Green House Seed Co. (original line); F2 producer unverified",
+        "type": [
+          "tropical"
+        ],
+        "note": "Original release Lemon Skunk × Super Silver Haze; printed reversed order is not proof of parental roles. F2 not verified."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024562-3",
+      "sourceSheet": "1000024562.jpg",
+      "slot": 3,
+      "printedId": "044",
+      "name": "Bubblegum Kush F1",
+      "category": "strain",
+      "printedGeneration": "F1 Reg",
+      "printedTypes": [
+        "sweet"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Bubblegum × OG Kush",
+      "printedCharacter": "Crystal Golem",
+      "atk": 2100,
+      "def": 2400,
+      "ability": "Diamond Shell",
+      "effect": "Guard — Reduce incoming combat damage by 350.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "sweet"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024562-4",
+      "sourceSheet": "1000024562.jpg",
+      "slot": 4,
+      "printedId": "045",
+      "name": "Chocolope F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "sweet"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Chocolate Thai × Cannalope Haze",
+      "printedCharacter": "Cocoa Hellhound",
+      "atk": 2400,
+      "def": 1900,
+      "ability": "Roasted Howl",
+      "effect": "Awaken — Gain 350 ATK this turn.",
+      "proposedCorrection": {
+        "credit": "DNA Genetics (original line); F2 producer unverified",
+        "type": [
+          "sweet"
+        ],
+        "note": "Original pedigree Chocolate Thai × Cannalope Haze per https://dnagenetics.com/classic-weed-strains/"
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024562-5",
+      "sourceSheet": "1000024562.jpg",
+      "slot": 5,
+      "printedId": "046",
+      "name": "Durban Poison F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "forest"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "South African Landrace",
+      "printedCharacter": "Emerald Basilisk",
+      "atk": 2300,
+      "def": 2000,
+      "ability": "Venom Mist",
+      "effect": "Strike — Target opposing card cannot attack next turn.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "forest"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024562-6",
+      "sourceSheet": "1000024562.jpg",
+      "slot": 6,
+      "printedId": "047",
+      "name": "Green Crack F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "tropical"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Skunk #1 Lineage",
+      "printedCharacter": "Sunburst Pegasus",
+      "atk": 2600,
+      "def": 1700,
+      "ability": "Sonic Gallop",
+      "effect": "Strike — Gain 350 ATK if another Tropical strain is allied.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "tropical"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024562-7",
+      "sourceSheet": "1000024562.jpg",
+      "slot": 7,
+      "printedId": "048",
+      "name": "AK-47 F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "earth"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Colombian × Mexican × Thai × Afghani",
+      "printedCharacter": "Iron Valkyrie",
+      "atk": 2400,
+      "def": 2100,
+      "ability": "Aegis Strike",
+      "effect": "Guard — Allied strains gain +250 DEF.",
+      "proposedCorrection": {
+        "credit": "Serious Seeds (original line); F2 producer unverified",
+        "type": [
+          "earth"
+        ],
+        "note": "Printed DTF producer not established. Original ancestry source https://www.seriousseeds.com/cannabis-seeds/ak-47?page=1"
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024562-8",
+      "sourceSheet": "1000024562.jpg",
+      "slot": 8,
+      "printedId": "049",
+      "name": "White Rhino F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "frost"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "White Widow × Afghani",
+      "printedCharacter": "Frost Behemoth",
+      "atk": 2200,
+      "def": 2500,
+      "ability": "Avalanche",
+      "effect": "Guard — Reduce incoming combat LP damage by 400.",
+      "proposedCorrection": {
+        "credit": "Original release attribution and F2 source to verify; Green House has a named release",
+        "type": [
+          "frost"
+        ],
+        "note": "Printed pedigree is not evidence of exact F2 parent stock."
+      },
+      "status": "intake_not_playable"
+    },
+    {
+      "appearanceId": "1000024562-9",
+      "sourceSheet": "1000024562.jpg",
+      "slot": 9,
+      "printedId": "050",
+      "name": "Strawberry Cough F2",
+      "category": "strain",
+      "printedGeneration": "F2 Reg",
+      "printedTypes": [
+        "berry"
+      ],
+      "printedBreeder": "DTF Genetics",
+      "printedLineage": "Strawberry Fields × Haze",
+      "printedCharacter": "Crimson Seraph",
+      "atk": 2300,
+      "def": 2100,
+      "ability": "Ruby Halo",
+      "effect": "Awaken — Restore 400 LP.",
+      "proposedCorrection": {
+        "credit": "Original breeder and specific generation producer require verification; do not assign DTF by default.",
+        "type": [
+          "berry"
+        ],
+        "note": "Proposed game types only; compare exact generation with prior records."
+      },
+      "status": "intake_not_playable"
+    }
+  ],
+  "proposedCorrections": {
+    "6 Thousand Dollar Snake": {
+      "credit": "DTF Genetics",
+      "lineage": "Blue Mango F3 × Cali Orange",
+      "type": [
+        "tropical"
+      ],
+      "note": "Retain baseline S01 Tropical until owner approves secondary type; latest Gas/Earth contradicts baseline."
+    },
+    "Blue Cali Glue": {
+      "credit": "DTF Genetics",
+      "lineage": "Cali Glue × Blueberry Butcher; Cali Glue = Cali Orange × Gorilla Glue #4 (Nirvana source)",
+      "type": [
+        "gas"
+      ],
+      "note": "S02 legacy 1600/2400; 2800 DEF alternative held. Berry secondary proposal, not approved."
+    },
+    "Berry Blue": {
+      "credit": "DTF Genetics",
+      "lineage": "Berry Blue F1 × Berry Blue F1 parent IDs to confirm; legacy pedigree Blueberry Butcher × Blueberry Butcher requires reconciliation",
+      "type": [
+        "berry"
+      ],
+      "note": "Frost secondary candidate."
+    },
+    "Zestberry": {
+      "credit": "DTF Genetics",
+      "lineage": "Blue Mango F2 × Cali Orange",
+      "type": [
+        "tropical"
+      ],
+      "note": "Legacy S07 2400/1600, new 2600/1600; Sweet secondary candidate."
+    },
+    "Blue Frequency": {
+      "credit": "DTF Genetics",
+      "lineage": "Frequency Shift (Irie Genetics) × Blueberry Butcher",
+      "type": [
+        "berry"
+      ],
+      "note": "Frost secondary candidate."
+    },
+    "Mighty Mango": {
+      "credit": "DTF Genetics",
+      "lineage": "Blue Mango F2 × Somango XXL (Nirvana)",
+      "type": [
+        "tropical"
+      ],
+      "note": "F1 BX1; legacy 2400/1600 vs 2800/1600; Berry secondary candidate."
+    },
+    "Mango Bubbles": {
+      "credit": "DTF Genetics",
+      "lineage": "Blue Bubblegum F1 (mother) × Blue Mango F2 (father)",
+      "type": [
+        "sweet"
+      ],
+      "note": "Tropical secondary candidate."
+    },
+    "Northern Lights Auto": {
+      "credit": "DTF edition; source breeder unverified",
+      "lineage": "Exact auto parent stock unverified",
+      "type": [
+        "frost"
+      ],
+      "note": "Forest secondary candidate."
+    },
+    "Blue Bubblegum F1": {
+      "credit": "DTF Genetics",
+      "lineage": "Bubblelicious (Nirvana) × Blueberry Butcher",
+      "type": [
+        "sweet"
+      ],
+      "note": "Legacy S03 1700/2100 vs new 2200/2000. Berry secondary candidate."
+    },
+    "Blue Bubblegum F2": {
+      "credit": "DTF Genetics",
+      "lineage": "Blue Bubblegum F1 × Blue Bubblegum F1",
+      "type": [
+        "sweet"
+      ],
+      "note": "Exact parent IDs confirm; legacy S25 2000/2000 vs new 2100/2100. Berry secondary candidate."
+    },
+    "Rainbow Bubblegum F1": {
+      "credit": "AMFIBEON × DTF Genetics",
+      "lineage": "Blue Bubblegum F1 × Rainbow Belts F1",
+      "type": [
+        "sweet"
+      ],
+      "note": "Restore collaboration; Tropical secondary candidate; stat conflict."
+    },
+    "Green Poison F2": {
+      "credit": "DTF edition; source breeder to verify",
+      "lineage": "Exact parent IDs unverified",
+      "type": [
+        "gas"
+      ],
+      "note": "Owner record F2 Fem, not Reg. Earth secondary candidate."
+    },
+    "Blue Widow F1": {
+      "credit": "DTF edition; parent stock unverified",
+      "lineage": "Exact parent IDs unverified; printed Blueberry × White Widow is a claim",
+      "type": [
+        "gas"
+      ],
+      "note": "Owner record F1 Fem; old Gas vs printed Frost/Earth hold."
+    },
+    "Blue Dream Auto F2": {
+      "credit": "DTF edition; original auto source unverified",
+      "lineage": "Exact parent IDs unverified",
+      "type": [
+        "berry"
+      ],
+      "note": "Frost secondary candidate."
+    },
+    "Original Haze IBL S1": {
+      "credit": "DTF edition; original source unverified",
+      "lineage": "S1 of selected Original Haze IBL parent; parent ID unverified",
+      "type": [
+        "forest"
+      ],
+      "note": "Owner record S1 Fem. Gas secondary candidate."
+    },
+    "Agent Orange S1": {
+      "credit": "DTF edition; original breeder unverified, acquired growshop clone",
+      "lineage": "S1 of acquired clone; ancestral printed claim not verified",
+      "type": [
+        "tropical"
+      ],
+      "note": "S1 Fem; Gas secondary candidate."
+    },
+    "Cali Orange F2": {
+      "credit": "DTF edition; Nirvana Seeds source",
+      "lineage": "Exact F1 parent IDs unverified",
+      "type": [
+        "tropical"
+      ],
+      "note": "Owner record F2 Fem, not Reg. Earth secondary candidate."
+    },
+    "AK-47 F2": {
+      "credit": "Serious Seeds (original line); F2 producer unverified",
+      "type": [
+        "earth"
+      ],
+      "note": "Printed DTF producer not established. Original ancestry source https://www.seriousseeds.com/cannabis-seeds/ak-47?page=1"
+    },
+    "Super Lemon Haze F2": {
+      "credit": "Green House Seed Co. (original line); F2 producer unverified",
+      "type": [
+        "tropical"
+      ],
+      "note": "Original release Lemon Skunk × Super Silver Haze; printed reversed order is not proof of parental roles. F2 not verified."
+    },
+    "Chocolope F2": {
+      "credit": "DNA Genetics (original line); F2 producer unverified",
+      "type": [
+        "sweet"
+      ],
+      "note": "Original pedigree Chocolate Thai × Cannalope Haze per https://dnagenetics.com/classic-weed-strains/"
+    },
+    "Jack Herer F1": {
+      "credit": "Sensi Seeds (original line); specific F1 producer unverified",
+      "type": [
+        "forest"
+      ],
+      "note": "Original Sensi lineage history; specific parent order and DTF generation unverified."
+    },
+    "White Rhino F2": {
+      "credit": "Original release attribution and F2 source to verify; Green House has a named release",
+      "type": [
+        "frost"
+      ],
+      "note": "Printed pedigree is not evidence of exact F2 parent stock."
+    }
+  }
+}
