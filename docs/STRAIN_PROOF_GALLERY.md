@@ -1,0 +1,5 @@
+# Emblem and breeder proof gallery
+
+Open docs/strain-emblem-attribution-proofs.html in a local repository checkout. The 141 review headers (140 registered entries plus Cootie Pie) reference the immutable original seven PNG files; one to four type layouts work in this review surface. No generated logo or gameplay changes. All 98 combinations passed inline markup checks, invalid inputs rejected. Owner-documented credits and explicit review overrides are shown separately from unverified candidate information; explicit null values stay null. No inference of original breeder from a supplier. 3/4 examples are visual layout demonstrations only. Original flattened art not repaired, no final print release. The six untyped runtime definitions and 90 expansion appearances are held. Browser/physical print inspection and Node/CI still required. The existing PR #24 renderer and two-type runtime remain unchanged to avoid overlapping lane writes.
+
+Sources: contract blob 03829b81e2a79e5bbc7febed6d58ca85b960fcae; reconciliation blob a47d146cbb4dedf9d91757f181d9437d6b349cfc.
