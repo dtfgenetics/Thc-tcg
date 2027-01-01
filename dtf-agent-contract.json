@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "repository": "dtfgenetics/Thc-tcg",
+  "controlRepository": "dtfgenetics/Thc",
+  "defaultBranch": "main",
+  "canonicalDomains": [
+    "Genetic Wars TCG",
+    "Genetic Wars deterministic engine and protocol",
+    "Genetic Wars card catalog and print production",
+    "Frozen Genesis migration evidence"
+  ],
+  "sourceRoots": [
+    "games/",
+    "packages/",
+    "catalog/",
+    "db/",
+    "assets/",
+    "docs/",
+    "scripts/",
+    "vendor/",
+    "AGENTS.md",
+    "README.md",
+    "CONTRIBUTING.md"
+  ],
+  "protectedPaths": [
+    ".github/workflows/**",
+    ".env*",
+    "vendor/genesis-1.6/**"
+  ],
+  "verificationProfiles": {
+    "default": {
+      "commands": [
+        "node --test games/genetic-wars/test/*.test.mjs packages/protocol/commands.test.mjs"
+      ],
+      "ciAuthoritative": true
+    },
+    "engine": {
+      "commands": [
+        "node --test packages/engine/runtime-import.test.mjs",
+        "node --test packages/engine/prototype-boundary.test.mjs packages/engine/legal-actions.test.mjs packages/engine/integrated-boundary.test.mjs packages/protocol/commands.test.mjs"
+      ],
+      "ciAuthoritative": true
+    },
+    "provenance": {
+      "commands": [
+        "node games/genetic-wars/content/verify-emblems.mjs vendor/genesis-1.6",
+        "node --test packages/engine/runtime-import.test.mjs"
+      ],
+      "ciAuthoritative": true
+    }
+  },
+  "production": {
+    "directMutation": false,
+    "integrationOwner": "dtfgenetics/Thc-tcg",
+    "notes": "Independent local beta and future release coordinator only. No public route is authorized. Do not alter THC website or Strain Showdown, enable seed purchases, expose raw match state, edit the frozen Genesis subtree, or claim live release before exact-head checks, private two-client acceptance, release gates, and explicit release coordination."
+  }
+}
